@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="342" viewBox="0 0 860 342" role="img" aria-labelledby="title desc">
+  <title id="title">复射影七维空间的稳定平凡复向量丛：每次加一条平凡复线</title>
+  <desc id="desc">每点代表一个同构类。复秩五有四个，全送到复秩六的平凡类。秩六另一类没有原像。两个秩六类都送到秩七的平凡类。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10 2.5 5Z" fill="#50627e"/>
+    </marker>
+  </defs>
+  <rect width="860" height="342" rx="18" fill="#f6f8fa"/>
+  <g font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" fill="#213852">
+    <text x="38" y="37" font-size="21" font-weight="700">CP⁷ 上的稳定平凡复向量丛</text>
+    <text x="818" y="36" text-anchor="end" font-size="16">每个点是一种同构类</text>
+    <path stroke="#c9d5df" d="M36 54 H824"/>
+    <g font-size="18" font-weight="700" text-anchor="middle">
+      <text x="108" y="90">秩 5 · 四类</text><text x="430" y="90">秩 6 · 两类</text><text x="752" y="90">秩 7 · 一类</text>
+    </g>
+    <g font-size="15" text-anchor="middle" fill="#4b617a">
+      <text x="269" y="95">加一条平凡复线</text><text x="591" y="95">加一条平凡复线</text>
+    </g>
+    <g fill="none" stroke="#50627e" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M124 129 H410"/>
+      <path d="M124 174 C220 174 318 143 411 136"/>
+      <path d="M124 219 C238 219 353 171 415 143"/>
+      <path d="M124 264 C257 264 381 203 425 149"/>
+      <path d="M446 129 H732"/>
+      <path d="M446 236 C574 236 680 194 741 146"/>
+    </g>
+    <g fill="#196c66" stroke="#196c66" stroke-width="2"><circle cx="108" cy="129" r="10"/><circle cx="430" cy="129" r="10"/><circle cx="752" cy="129" r="10"/></g>
+    <g fill="#fff" stroke="#824a27" stroke-width="3"><circle cx="108" cy="174" r="10"/><circle cx="108" cy="219" r="10"/><circle cx="108" cy="264" r="10"/><circle cx="430" cy="236" r="10"/></g>
+    <text x="430" y="273" font-size="16" text-anchor="middle" font-weight="700" fill="#824a27">没有来自秩 5 的箭头</text>
+    <path stroke="#c9d5df" d="M36 291 H824"/>
+    <circle cx="54" cy="317" r="6.5" fill="#196c66"/><text x="70" y="322" font-size="15">平凡类</text>
+    <circle cx="177" cy="317" r="6.5" stroke="#824a27" stroke-width="2.5" fill="#fff"/><text x="193" y="322" font-size="15">非平凡类</text>
+    <text x="818" y="322" font-size="14" fill="#4b617a" text-anchor="end">据 Hu 与 Boyde–Taggart 定理 A 图 1 特化</text>
+  </g>
+</svg>
