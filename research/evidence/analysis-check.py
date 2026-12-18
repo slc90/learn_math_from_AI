@@ -53,6 +53,13 @@ def check():
     readings = [arch(Q(i, 4)) for i in range(5)]
     valley = [Q(1, 4) if i % 2 else readings[i // 2] for i in range(9)]
     assert polygon(readings) == Q(5, 8) and polygon(valley) == Q(7, 16)
+    points = [(Q(i, 4), y) for i, y in enumerate(readings)]
+    points.insert(3, (Q(9, 16), Q(17, 16)))
+    slopes = [(v-y)/(u-x) for (x, y), (u, v) in zip(points, points[1:])]
+    assert slopes == [3, 1, 1, Q(-5, 3), -3] and points[3][1] > max(readings)
+    for i in range(65):
+        a = Q(i, 64)
+        assert area([a*a/2, -a, Q(1, 2)]) == Q(1, 24) + (a-Q(1, 2))**2/2
     print('windows:', polygon(readings), polygon(valley))
 
     target = area([0, 4, -4])
