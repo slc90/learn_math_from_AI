@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="195" viewBox="0 0 608 195" role="img" aria-labelledby="t d">
+  <title id="t">甲与乙：下排三块砖已经一致</title>
+  <desc id="d">三行六列的棋盘，甲全横。乙把前两行水平相邻的三对横砖各自转为一对竖砖，底行不变。</desc>
+  <rect width="608" height="195" rx="14" fill="#f7f6f1"/>
+  <defs>
+    <rect id="h" x="2" y="2" width="84" height="40" rx="6" stroke="#275e67" stroke-width="1.5" fill="#c4e5de"/>
+    <rect id="v" x="2" y="2" width="40" height="84" rx="6" stroke="#275e67" stroke-width="1.5" fill="#c4e5de"/>
+    <rect id="gold" x="2" y="90" width="84" height="40" rx="6" stroke="#a96322" stroke-width="1.5" fill="#f5d89c"/>
+    <g id="base"><use href="#gold"/><use href="#gold" x="88"/><use href="#gold" x="176"/></g>
+    <g id="pair"><use href="#h"/><use href="#h" y="44"/></g>
+  </defs>
+  <g transform="translate(18 42)"><use href="#base"/><use href="#pair"/><use href="#pair" x="88"/><use href="#pair" x="176"/></g>
+  <g transform="translate(326 42)"><use href="#base"/><use href="#v"/><use href="#v" x="44"/><use href="#v" x="88"/><use href="#v" x="132"/><use href="#v" x="176"/><use href="#v" x="220"/></g>
+  <g font-size="17" fill="#233849" text-anchor="middle" font-family="sans-serif"><text x="150" y="28">甲 · 现在</text><text x="458" y="28">乙 · 想要</text></g>
+</svg>

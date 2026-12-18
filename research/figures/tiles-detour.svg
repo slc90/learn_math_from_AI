@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="243" viewBox="0 0 650 243" role="img" aria-labelledby="t d">
+  <title id="t">同一张中间铺法上的两条交替圈</title>
+  <desc id="d">第一排横铺。下两排左右各一块竖砖，中间各横铺两块。橙圈是下两排边沿，蓝圈在前两排蛇行，从最右边向下沿底行返回。</desc>
+  <defs>
+    <rect id="h" x="2" y="2" rx="6" width="92" height="44" fill="#dcece6" stroke="#598279"/>
+    <rect id="v" x="2" y="50" rx="6" width="44" height="92" fill="#fcdfbf" stroke="#a96544"/>
+    <g id="mid" stroke-width="1.5">
+      <use href="#h"/><use href="#h" x="96"/><use href="#h" x="192"/>
+      <use href="#v"/><use href="#v" x="240"/>
+      <use href="#h" x="48" y="48"/><use href="#h" x="144" y="48"/>
+      <use href="#h" x="48" y="96"/><use href="#h" x="144" y="96"/>
+      <path stroke="#40605b" stroke-width="1" stroke-dasharray="2 4" fill="none" d="M48 6V42M144 6V42M240 6V42M6 96H42M246 96H282M96 54V90M192 54V90M96 102V138M192 102V138"/>
+    </g>
+  </defs>
+  <rect width="650" height="243" rx="15" fill="#faf8f3"/>
+  <g text-anchor="middle" fill="#233849" font-family="sans-serif" font-size="17">
+    <text x="162" y="29">甲 → 中间 · 12 格</text><text x="488" y="29">中间 → 乙 · 18 格</text>
+    <text x="325" y="222" font-size="15">两边的砖相同。沿实线找一找：哪一段穿过砖缝，哪一段留在砖里？</text>
+  </g>
+  <g transform="translate(18 46)"><use href="#mid"/><path d="M24 72H264V120H24Z" stroke="#b1441f" stroke-linejoin="round" stroke-width="4" fill="none"/></g>
+  <g transform="translate(344 46)"><use href="#mid"/><path d="M24 24H72V72H120V24H168V72H216V24H264V120H24Z" stroke="#26598b" stroke-linejoin="round" stroke-width="4" fill="none"/></g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 215" width="610" height="215" role="img" aria-labelledby="t d">
+  <title id="t">两张连通的六格板</title>
+  <desc id="d">左为两行三列的长方形。右为一排四格 a、b、c、d，b 上接 e，c 下接 f；a、c、e 是深色。</desc>
+  <rect width="610" height="215" fill="#f9f7f1" rx="14"/>
+  <defs><rect id="dark" width="52" height="52" fill="#2f5c6b" stroke="#233849"/><rect id="light" width="52" height="52" fill="#fbebc9" stroke="#233849"/></defs>
+  <g transform="translate(59 57)"><use href="#dark"/><use href="#light" x="52"/><use href="#dark" x="104"/><use href="#light" y="52"/><use href="#dark" x="52" y="52"/><use href="#light" x="104" y="52"/></g>
+  <path stroke="#c4c5bb" d="M285 28V187"/>
+  <g transform="translate(345 82)"><use href="#dark"/><use href="#light" x="52"/><use href="#dark" x="104"/><use href="#light" x="156"/><use href="#dark" x="52" y="-52"/><use href="#light" x="104" y="52"/>
+    <g text-anchor="middle" font-size="24" font-family="Georgia,serif">
+      <g fill="white"><text x="26" y="34">a</text><text x="130" y="34">c</text><text x="78" y="-18">e</text></g>
+      <g fill="#233849"><text x="78" y="34">b</text><text x="182" y="34">d</text><text x="130" y="86">f</text></g>
+    </g>
+  </g>
+</svg>

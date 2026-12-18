@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 674 323" width="674" height="323" role="img" aria-labelledby="t d">
+  <title id="t">同样少两格的两张棋盘</title>
+  <desc id="d">甲删掉第一行最左端和最右端，乙删掉左上角与右下角。右边给出一块可以旋转的砖。</desc>
+  <defs>
+    <pattern id="squares" width="32" height="32" patternUnits="userSpaceOnUse"><rect width="32" height="32" fill="#fffdf5" stroke="#788b93"/></pattern>
+    <g id="base" stroke="#788b93"><rect width="256" height="256" fill="url(#squares)"/><rect width="32" height="32" fill="#f4e3d9"/><path d="M10 10l12 12m0-12L10 22" stroke="#934b24" stroke-width="2.5"/></g>
+    <g id="hole"><rect width="32" height="32" fill="#f4e3d9" stroke="#788b93"/><path d="M10 10l12 12m0-12L10 22" stroke="#934b24" stroke-width="2.5"/></g>
+  </defs>
+  <rect width="674" height="323" rx="14" fill="#f4f6f3"/>
+  <g transform="translate(18,46)"><use href="#base"/><use href="#hole" x="224"/></g>
+  <g transform="translate(298,46)"><use href="#base"/><use href="#hole" x="224" y="224"/></g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" fill="#23394c" font-size="16">
+    <text x="146" y="30">甲 · 同排两头</text><text x="426" y="30">乙 · 斜对角</text>
+    <rect x="582" y="104" width="64" height="32" fill="#9dd5cb" stroke="#1a665f" stroke-width="2" rx="5"/>
+    <text x="614" y="164">31 块</text><text x="614" y="189">可转向</text>
+  </g>
+</svg>
