@@ -67,7 +67,7 @@ $$12(x^2+xy+y^2)-8u^2-3xy(x+y)=0.$$
 
 </details>
 
-<details><summary>真跟一次：从 $(0,1,t,-1,-t)$ 跟到一条没有零格的线</summary>
+<details><summary>真跟一次：从 (0, 1, t, −1, −t) 跟到一条没有零格的线</summary>
 
 先把它写成 $(0,s,t,-s,-t)$，试试对称的两参数变形：
 
