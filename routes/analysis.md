@@ -236,3 +236,13 @@ $$
 - **状态订正。** 初查 [arXiv 版史](https://arxiv.org/abs/2611.08524)只见 v1，暂按预印本记录。交付前按完整题名、作者、Novak's conjecture 与 general domains 再查，[期刊卷目录](https://www.sciencedirect.com/journal/journal-of-complexity/vol/99/suppl/C)已列 *Journal of Complexity* **99**, [102111](https://doi.org/10.1016/j.jco.2026.102111)，文章已定稿可引用，整卷尚在编，标期为 2027 年 4 月。**上面核读的证明仍是 v1**，未核刊稿异同及首次上线日，[复查经过](../research/refresh/local.md)。未见另版、配套代码、勘误、撤回或取代结论。[§6，p. 17](https://arxiv.org/pdf/2611.08524v1#page=17)仍问最佳统一常数及对域取下确界的精确值；三阶以上另加导数界、改随机误差均需新论证。初看时我留下的问题是「两次测点放在两小段的正中是否仍最优？」回访已写在第 6 段，按[一维证据页](../research/evidence/analysis-sharp.md)区分原刊的区间公式和本地变域推演。
 
 **试走边界。** 我用[分数脚本](../research/evidence/analysis-check.py)核对了两条古法的现代复演、四次反例、$1\le n\le64$ 的中点等号和两测点藏丘；一般维数的分层积分与配方推导按论文复算。前两段可单独共同尝试；后面是递进提纲和研究复核，不是已教完的课程，也没有真实学习反馈。若先想玩测量而非几何，可从第 3 段的两把尺子开始，用三角形面积代替积分记号；引入导数前再回第 2 段。暂不和七桥硬并：这里要控制所有未量位置的误差，非判定一条路线是否存在。
+
+<details><summary>研究回访 · 如果连测点的位置都能改变，会怎样？</summary>
+
+先把纸条的正中挖掉一个点。长度没变，原来最好的那次测量却不准做了。「能无限接近」与「有办法做到」还一样吗？[从一维留白的试验重走](../research/evidence/analysis-sharp.md)。
+
+改成一块薄板，先把两测点放在相隔很远的等大圆盘中心。这时它们互不帮忙；把圆盘拉近一些，夹在中间的位置能否同时借两边的读数？先看[两点的截面图](../research/evidence/analysis-pair.md)，再试[同一位置怎样分权、积分后怎样省掉斜率](../research/evidence/analysis-many.md)。
+
+最后分两问。允许的坡度或高度先用完，[分工表要不要留一列空白](../research/evidence/analysis-limits.md)？若只想考验一个不依赖维数的常数，能不能直接在[立方体里散点，再挪点](../research/evidence/analysis-constant.md)？后者不需要先解决所有形状的优化。这里延伸自 Zhang v1 §6；**新增论证都是本项目待审稿**。可把每节最后的失效条件拿来挑错，不能据此对外宣布原问题已有公认解答。
+
+</details>
