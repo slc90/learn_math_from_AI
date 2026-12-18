@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 316" role="img" aria-labelledby="title desc">
+  <title id="title">折起同样长的两节；截面转动而力的方向不转</title>
+  <desc id="desc">左边两节从同高的两端抬起或落下，右端水平内移。右边画的是一个小截面，转动前两支反向的竖箭头共线，转动后不再共线，两个作用点的竖直间距从 h 缩为 h cos a。</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto-start-reverse"><path fill="#b64528" d="M0 0L10 5 0 10Z"/></marker>
+  </defs>
+  <rect width="860" height="316" rx="18" fill="#f8f7f1"/>
+  <g stroke="#c2ccca"><path d="M426 24V292"/><path d="M24 58H836"/></g>
+  <g font-family="system-ui, 'Microsoft YaHei', sans-serif" fill="#1f3943" text-anchor="middle">
+    <g font-size="19" font-weight="600"><text x="211" y="39">两节一样长，端点同高</text><text x="645" y="39">单个截面：两支力始终竖直</text></g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#809698" stroke-width="2" stroke-dasharray="6 6" d="M53 174H373"/>
+      <path stroke="#246b77" stroke-width="6" d="M53 174L191.56 94 330.13 174"/>
+      <path stroke="#246b77" stroke-width="3" stroke-dasharray="6 7" d="M53 174L191.56 254 330.13 174"/>
+      <path stroke="#246b77" stroke-width="2" d="M93 174A40 40 0 0 0 87.64 154M290.13 174A40 40 0 0 1 295.49 154"/>
+      <g stroke-width="3" fill="#f8f7f1" stroke="#246b77"><circle cx="53" cy="174" r="6"/><circle cx="191.56" cy="94" r="6"/><circle cx="330.13" cy="174" r="6"/></g>
+      <circle stroke="#809698" stroke-width="2" cx="373" cy="174" r="5"/>
+      <path stroke="#b64528" stroke-width="2.5" marker-end="url(#tip)" d="M373 193H334"/>
+      <path stroke="#246b77" stroke-width="4" d="M463 174H573M628.37 201.5L723.63 146.5"/>
+      <path stroke="#1f3943" stroke-width="5" d="M518 124V224M651 130.7L701 217.3"/>
+      <path stroke="#809698" stroke-dasharray="4 5" d="M651 130.7H758M701 217.3H758"/>
+      <path stroke="#809698" stroke-width="1.5" d="M752 130.7H764M758 130.7V217.3M752 217.3H764"/>
+      <g stroke="#b64528" stroke-width="3.5" marker-end="url(#tip)"><path d="M518 79V118"/><path d="M518 269V230"/><path d="M651 79V124"/><path d="M701 269V224"/></g>
+    </g>
+    <g font-size="17"><text x="110" y="165">a</text><text x="273" y="165">a</text><text x="191.56" y="82">铰</text><text x="351" y="218" fill="#b64528">内移</text><text x="536" y="156">h</text><text x="801" y="180">h cos a</text></g>
+    <g font-size="16"><text x="211" y="292">虚线是向下折的另一种姿态</text><text x="518" y="292">未转</text><text x="676" y="292">转过 a</text></g>
+  </g>
+</svg>
