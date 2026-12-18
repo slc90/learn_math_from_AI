@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 302" width="680" height="302" role="img" aria-labelledby="title desc">
+  <title id="title">直径与上半圆，两条试路</title>
+  <desc id="desc">从正右方的 P 到正左方的 Q。橙色环半径二至三，渐变带分别在一至二与三至四，蓝色虚线在半径五的圆上，只用来估计时间。</desc>
+  <defs>
+    <radialGradient id="slow">
+      <stop offset="25%" stop-color="#f8f7f0"/><stop offset="50%" stop-color="#e9a55a"/>
+      <stop offset="75%" stop-color="#e9a55a"/><stop offset="100%" stop-color="#f8f7f0"/>
+    </radialGradient>
+  </defs>
+  <rect width="680" height="302" rx="14" fill="#f8f7f0"/>
+  <circle cx="174" cy="152" r="104" fill="url(#slow)"/>
+  <g fill="none" stroke="#a16d41" stroke-width="1.25">
+    <circle cx="174" cy="152" r="52"/><circle cx="174" cy="152" r="78"/>
+    <circle cx="174" cy="152" r="104" stroke-dasharray="2 4"/>
+  </g>
+  <path d="M304 152A130 130 0 0 0 44 152 M360 66H407" stroke="#226d9c" stroke-width="3.4" stroke-dasharray="7 5" fill="none"/>
+  <path d="M304 152H44 M360 110H407" stroke="#2c4148" stroke-width="3.4"/>
+  <path d="M174 152V282" stroke="#697880" stroke-width="1.2"/>
+  <path d="M169 204H179 M169 230H179 M169 256H179 M169 282H179" stroke="#30414a" stroke-width="1.6"/>
+  <g fill="#20394c"><circle cx="174" cy="152" r="4"/><circle cx="304" cy="152" r="5"/><circle cx="44" cy="152" r="5"/></g>
+  <rect x="360" y="145" width="47" height="18" rx="3" fill="#e9a55a"/>
+  <g font-size="18" fill="#20394c" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+    <text x="315" y="159">P</text><text x="18" y="159">Q</text>
+    <text x="185" y="209">2</text><text x="185" y="235">3</text><text x="185" y="261">4</text><text x="185" y="287">5</text>
+    <text x="425" y="72">半径 5 的上半圆</text><text x="425" y="116">穿过圆心的直径</text>
+    <text x="425" y="160">每走 1，花 24</text>
+    <text x="360" y="216" font-size="16">淡色处平滑过渡，内外恢复原速。</text>
+    <text x="360" y="244" font-size="16">两条都是候选，尚未判定光路。</text>
+  </g>
+</svg>

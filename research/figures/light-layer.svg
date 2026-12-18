@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 328" width="620" height="328" role="img" aria-labelledby="title desc">
+  <title id="title">过界点只挪一格</title>
+  <desc id="desc">费马信里的两个候选，按比例重画。蓝灰色直线从左上方 C 经 O 到右下方 G，红色折线经 O 右边一格的 F。C 和 G 离界面都高六格。</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" x="10" y="4" patternUnits="userSpaceOnUse">
+      <path d="M0 20V0H20" fill="none" stroke="#85949b" stroke-opacity=".33" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="620" height="164" fill="#fbf2df"/>
+  <rect y="164" width="620" height="164" fill="#e1f3f4"/>
+  <rect x="110" y="24" width="400" height="280" fill="url(#grid)"/>
+  <path d="M15 164H605" stroke="#6f818c" stroke-width="2"/>
+  <path d="M150 44V164 M470 164V284" stroke="#556c78" stroke-dasharray="3 4" fill="none" stroke-width="1.8"/>
+  <path d="M150 44L470 284" stroke="#234b73" stroke-width="3" stroke-dasharray="8 5"/>
+  <path d="M150 44L330 164L470 284" stroke="#b34328" stroke-width="3" stroke-linejoin="round" fill="none"/>
+  <g fill="#203749">
+    <circle cx="150" cy="44" r="5"/><circle cx="470" cy="284" r="5"/>
+    <circle cx="310" cy="164" r="5" fill="#234b73"/><circle cx="330" cy="164" r="5" fill="#b34328"/>
+  </g>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" fill="#203749">
+    <text x="142" y="37" text-anchor="end">C (−8, 6)</text><text x="482" y="296">G (8, −6)</text>
+    <text x="301" y="188" text-anchor="end" fill="#234b73">O</text><text x="338" y="154" fill="#b34328">F</text>
+    <text x="25" y="105">上层</text><text x="25" y="232">下层</text>
+    <text x="138" y="112" text-anchor="end">6</text><text x="481" y="230">6</text>
+    <text x="230" y="186" text-anchor="middle">8</text><text x="390" y="154" text-anchor="middle">8</text>
+  </g>
+</svg>
