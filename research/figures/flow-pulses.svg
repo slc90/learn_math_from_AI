@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="482" viewBox="0 0 920 482" role="img" aria-labelledby="title desc">
+  <title id="title">同一时刻：气压等效水柱、真实水面与海底压力读数</title>
+  <desc id="desc">线性等深水道的示意图。右行气压峰高五格。水面从左到右依次为左行一格高峰、右行五格低谷、随气压右行的四格高峰。海底仪器把最后的气压和海面相加，报出九格。三处横坐标为负六、六、九。</desc>
+  <rect width="920" height="482" rx="20" fill="#f8fbfd"/>
+  <g font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#173c4e">
+    <text x="32" y="42" font-size="23" font-weight="bold">一个时刻，三种高度</text>
+    <text x="886" y="41" text-anchor="end" font-size="16">同一横向位置对齐 · 向右传播的气压脉冲</text>
+    <g fill="none" stroke="#a8c0cc" stroke-width="1.5">
+      <path d="M202 142H886 M202 242H886 M202 374H886"/>
+      <path d="M269 100V432 M485 100V432 M701 100V432 M809 100V432" stroke-dasharray="4 5"/>
+    </g>
+    <g font-size="18" font-weight="bold">
+      <text x="32" y="124" fill="#a75019">气压折成的水柱</text>
+      <text x="32" y="224" fill="#08678a">海面相对原位</text>
+      <text x="32" y="356" fill="#224e48">海底仪器读数</text>
+    </g>
+    <g font-size="15" fill="#496876">
+      <text x="32" y="150">只算空气的额外重量</text>
+      <text x="32" y="250">正为凸起，负为下凹</text>
+      <text x="32" y="382">同一列上下相加</text>
+    </g>
+    <!-- x = 485 + 36 X. Cross-sections sketched with equal support widths;
+         ordinate scale: 9 SVG units per height unit. -->
+    <g stroke-width="3" stroke-linejoin="round">
+      <path d="M773 142C789 142 793 97 809 97S829 142 845 142" fill="#fde0c4" stroke="#b45723"/>
+      <path d="M233 242C249 242 253 233 269 233S289 242 305 242 M665 242C681 242 685 287 701 287S721 242 737 242 M773 242C789 242 793 206 809 206S829 242 845 242" fill="#c6ebf5" stroke="#08769c"/>
+      <path d="M233 374C249 374 253 365 269 365S289 374 305 374 M665 374C681 374 685 419 701 419S721 374 737 374 M773 374C789 374 793 293 809 293S829 374 845 374" fill="#bcdfd6" stroke="#23675c"/>
+    </g>
+    <g font-size="19" text-anchor="middle" font-weight="bold">
+      <text x="809" y="85" fill="#a75019">+5 →</text>
+      <g fill="#08678a">
+        <text x="269" y="216">← +1</text>
+        <text x="695" y="314">−5 →</text>
+        <text x="809" y="193">+4 →</text>
+      </g>
+      <g fill="#224e48">
+        <text x="269" y="351">+1</text>
+        <text x="647" y="408">−5</text>
+        <text x="809" y="279">+9</text>
+      </g>
+    </g>
+    <path d="M202 438H886" fill="none" stroke="#93b1bc"/>
+    <g font-size="16" text-anchor="middle">
+      <text x="269" y="463">−6</text><text x="485" y="463">0（出发处）</text>
+      <text x="701" y="463">6</text><text x="809" y="463">9</text>
+      <text x="64" y="463">位置 →</text>
+    </g>
+  </g>
+</svg>
