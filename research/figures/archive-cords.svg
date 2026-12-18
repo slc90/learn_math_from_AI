@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 430" role="img" aria-labelledby="title desc">
+  <title id="title">B/8713，f 组的数位核算图</title>
+  <desc id="desc">四根垂绳按洛克表中的次序各读成 89、258、273、38。百位上的结分别有零、二、二、零个，十位分别有八、五、七、三个，个位长结的圈数分别为九、八、三、八。顶绳单列，读成 658。</desc>
+  <defs>
+    <circle id="one" r="4.4" fill="#59412f"/>
+    <g id="two"><use xlink:href="#one" y="-6"/><use xlink:href="#one" y="6"/></g>
+    <g id="three"><use xlink:href="#two" y="-6"/><use xlink:href="#one" y="12"/></g>
+    <g id="five"><use xlink:href="#three" y="-12"/><use xlink:href="#two" y="18"/></g>
+    <g id="six"><use xlink:href="#three" y="-18"/><use xlink:href="#three" y="18"/></g>
+    <g id="seven"><use xlink:href="#five" y="-12"/><use xlink:href="#two" y="30"/></g>
+    <g id="eight"><use xlink:href="#five" y="-18"/><use xlink:href="#three" y="30"/></g>
+    <path id="turn" d="M-8 1.8L8 -1.8" fill="none" stroke="#126e70" stroke-width="4" stroke-linecap="round"/>
+    <g id="coil3"><use xlink:href="#turn" y="-8"/><use xlink:href="#turn"/><use xlink:href="#turn" y="8"/></g>
+    <g id="coil8"><use xlink:href="#coil3" y="-20"/><use xlink:href="#turn" y="-4"/><use xlink:href="#turn" y="4"/><use xlink:href="#coil3" y="20"/></g>
+    <g id="coil9"><use xlink:href="#coil8" y="-4"/><use xlink:href="#turn" y="32"/></g>
+  </defs>
+  <rect width="800" height="430" rx="18" fill="#faf7ef"/>
+  <rect x="602" y="12" width="174" height="371" rx="13" fill="#e0efeb"/>
+  <path d="M92 149H750M92 259H750M92 351H750" fill="none" stroke="#b2b9af" stroke-dasharray="5 5"/>
+  <path d="M156 57V340M270 57V340M384 57V340M498 57V340M675 57V340" stroke="#bb946d" stroke-width="2.8"/>
+  <path d="M114 57H540" stroke="#8a6039" stroke-width="5" stroke-linecap="round"/>
+  <g id="hundreds" transform="translate(0 103)"><use xlink:href="#two" x="270"/><use xlink:href="#two" x="384"/><use xlink:href="#six" x="675"/></g>
+  <g id="tens" transform="translate(0 204)"><use xlink:href="#eight" x="156"/><use xlink:href="#five" x="270"/><use xlink:href="#seven" x="384"/><use xlink:href="#three" x="498"/><use xlink:href="#five" x="675"/></g>
+  <g id="units" transform="translate(0 304)"><use xlink:href="#coil9" x="156"/><use xlink:href="#coil8" x="270"/><use xlink:href="#coil3" x="384"/><use xlink:href="#coil8" x="498"/><use xlink:href="#coil8" x="675"/></g>
+  <g fill="#213f44" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="18" text-anchor="middle">
+    <g font-weight="600"><text x="327" y="36">f 组 · 四根垂绳</text><text x="689" y="36">顶绳另列</text></g>
+    <text x="56" y="109">百</text><text x="56" y="210">十</text><text x="56" y="310">个</text>
+    <g font-variant-numeric="tabular-nums">
+      <g fill="#817665"><text x="183" y="109">0</text><text x="525" y="109">0</text></g>
+      <text x="297" y="109">2</text><text x="411" y="109">2</text><text x="702" y="109">6</text>
+      <text x="183" y="210">8</text><text x="297" y="210">5</text><text x="411" y="210">7</text><text x="525" y="210">3</text><text x="702" y="210">5</text>
+      <text x="183" y="310">9</text><text x="297" y="310">8</text><text x="411" y="310">3</text><text x="525" y="310">8</text><text x="702" y="310">8</text>
+    </g>
+    <g font-size="21" font-weight="600"><text x="156" y="375">89</text><text x="270" y="375">258</text><text x="384" y="375">273</text><text x="498" y="375">38</text><text x="689" y="375">658</text></g>
+    <text x="400" y="411" font-size="16">据 Locke（1912）第 331 页重排。圆点计单结，短斜线计同一个长结的圈数。</text>
+  </g>
+</svg>
