@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 912 336" width="912" height="336" role="img" aria-labelledby="title desc">
+  <title id="title">三个点，一枚圆片和三枚圆片</title>
+  <desc id="desc">三个窗口比例相同。左侧小三角形三个点都在一枚圆片里面；中间同样的点全在三枚相切圆片之间；右边只放大三角形，三个点各进一枚圆片。中图只表示一次未成功的尝试。</desc>
+  <defs>
+    <clipPath id="frame"><rect x="-140" y="-109" width="280" height="218" rx="12"/></clipPath>
+    <circle id="coin" r="100" fill="#C2E1DF" stroke="#387872" stroke-width="1.7"/>
+    <g id="pack">
+      <use xlink:href="#coin" y="-115.470054"/>
+      <use xlink:href="#coin" x="100" y="57.735027"/>
+      <use xlink:href="#coin" x="-100" y="57.735027"/>
+    </g>
+    <g id="tiny" fill="#182D48">
+      <circle cy="-7.216878" r="3.5"/>
+      <circle cx="6.25" cy="3.608439" r="3.5"/>
+      <circle cx="-6.25" cy="3.608439" r="3.5"/>
+    </g>
+  </defs>
+  <rect width="912" height="336" rx="15" fill="#F5F6F8"/>
+  <g fill="#FFF9E9">
+    <rect x="16" y="52" width="280" height="218" rx="12"/>
+    <rect x="316" y="52" width="280" height="218" rx="12"/>
+    <rect x="616" y="52" width="280" height="218" rx="12"/>
+  </g>
+  <g transform="translate(156 161)">
+    <use xlink:href="#coin"/><use xlink:href="#tiny"/>
+  </g>
+  <g transform="translate(456 161)" clip-path="url(#frame)">
+    <use xlink:href="#pack"/><use xlink:href="#tiny"/>
+  </g>
+  <g transform="translate(756 161)" clip-path="url(#frame)" fill="#182D48">
+    <use xlink:href="#pack"/>
+    <circle cy="-28.867513" r="3.5"/>
+    <circle cx="25" cy="14.433757" r="3.5"/>
+    <circle cx="-25" cy="14.433757" r="3.5"/>
+  </g>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="19" text-anchor="middle" fill="#182D48">
+    <text x="156" y="34">边长 1/8 · 一枚</text>
+    <text x="456" y="34">边长 1/8 · 三枚</text>
+    <text x="756" y="34">边长 1/2 · 三枚</text>
+    <text x="156" y="308">一枚全盖</text>
+    <text x="456" y="308">这样摆，三个点全漏了</text>
+    <text x="756" y="308">只改点距，三枚各盖一个</text>
+  </g>
+</svg>

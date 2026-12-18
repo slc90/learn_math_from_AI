@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 920 466" width="920" height="466" role="img" aria-labelledby="title desc">
+  <title id="title">同样的十八个点，转动圆片阵列，点不动</title>
+  <desc id="desc">两个等比例窗口均有十四个深色圆点和四个橙色菱形点。左图水平排列圆片，四个橙点全落在空隙。右图圆片绕中央圆心旋转三十度，四个橙点各进一枚邻片。图只显示两种具体摆法。</desc>
+  <defs>
+    <clipPath id="window"><rect x="-212" y="-168" width="424" height="336" rx="14"/></clipPath>
+    <g id="coins" stroke="#387872" stroke-width="1.7" fill="#D8ECE9">
+      <circle r="120" fill="#C2E1DF"/>
+      <circle cx="240" r="120"/><circle cx="-240" r="120"/>
+      <circle cx="120" cy="207.8461" r="120"/><circle cx="120" cy="-207.8461" r="120"/>
+      <circle cx="-120" cy="207.8461" r="120"/><circle cx="-120" cy="-207.8461" r="120"/>
+      <path d="M-7 0H7M0 -7V7" stroke-width="1.5"/>
+    </g>
+    <g id="marks" fill="#182D48">
+      <circle cx="85.08" r="4.5"/><circle cx="-85.08" r="4.5"/>
+      <circle cy="82.5149" r="4.5"/><circle cy="-82.5149" r="4.5"/>
+      <circle cy="95.6092" r="4.5"/><circle cy="-95.6092" r="4.5"/>
+      <circle cx="36.6" cy="32.424" r="4.5"/><circle cx="-36.6" cy="32.424" r="4.5"/>
+      <circle cx="36.6" cy="-32.424" r="4.5"/><circle cx="-36.6" cy="-32.424" r="4.5"/>
+      <circle cx="66.48" cy="84.1777" r="4.5"/><circle cx="-66.48" cy="84.1777" r="4.5"/>
+      <circle cx="66.48" cy="-84.1777" r="4.5"/><circle cx="-66.48" cy="-84.1777" r="4.5"/>
+      <g fill="#C14B20" stroke="#873216" stroke-width="0.8">
+        <path d="M0 -5.5L5.5 0L0 5.5L-5.5 0Z" transform="translate(112.32 60.6911)"/>
+        <path d="M0 -5.5L5.5 0L0 5.5L-5.5 0Z" transform="translate(-112.32 60.6911)"/>
+        <path d="M0 -5.5L5.5 0L0 5.5L-5.5 0Z" transform="translate(112.32 -60.6911)"/>
+        <path d="M0 -5.5L5.5 0L0 5.5L-5.5 0Z" transform="translate(-112.32 -60.6911)"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="920" height="466" rx="18" fill="#F5F6F8"/>
+  <g transform="translate(234 229)" clip-path="url(#window)">
+    <rect x="-212" y="-168" width="424" height="336" fill="#FFF9E9"/>
+    <use xlink:href="#coins"/><use xlink:href="#marks"/>
+  </g>
+  <g transform="translate(686 229)" clip-path="url(#window)">
+    <rect x="-212" y="-168" width="424" height="336" fill="#FFF9E9"/>
+    <use xlink:href="#coins" transform="rotate(-30)"/><use xlink:href="#marks"/>
+  </g>
+  <g fill="#182D48" font-family="Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+    <g font-size="23" font-weight="600">
+      <text x="234" y="40">水平摆放 · 盖住 14 个点</text>
+      <text x="686" y="40">绕中心转 30° · 盖住 18 个点</text>
+    </g>
+    <g font-size="18">
+      <text x="234" y="436">四个菱形标记的中心都在缝里</text>
+      <text x="686" y="436">四枚邻片各接住一个，中央仍盖住 14 个</text>
+    </g>
+  </g>
+</svg>
