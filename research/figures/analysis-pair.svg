@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 322" width="960" height="322" role="img" aria-labelledby="title desc">
+  <title id="title">二维两次取样：分开与相连</title>
+  <desc id="desc">左图为两块各半单位面积的圆，圆心为测点。右图的两测点靠得更近，外侧是圆弧，两条竖虚线之间是双曲线形的腰部。曲线按正文的根近似绘制，比例尺相同。</desc>
+  <rect width="960" height="322" rx="14" fill="#faf9f5"/>
+  <path d="M480 22V299" stroke="#cfcec7"/>
+  <g fill="#dce9f5" stroke="#456886" stroke-width="2.5">
+    <circle cx="137" cy="158" r="83.778"/><circle cx="343" cy="158" r="83.778"/>
+  </g>
+  <g transform="translate(720 158)">
+    <path fill="#d5ede6" stroke="#25796c" stroke-width="2.5" d="M-42.925 -68.88 C-28.62 -59.97 -14.31 -53.87 0 -53.87 S28.62 -59.97 42.925 -68.88 A81.16 81.16 0 1 1 42.925 68.88 C28.62 59.97 14.31 53.87 0 53.87 S-28.62 59.97 -42.925 68.88 A81.16 81.16 0 1 1 -42.925 -68.88 Z"/>
+    <path d="M-42.925 -68.88V68.88 M42.925 -68.88V68.88" stroke="#25796c" stroke-width="1.7" stroke-dasharray="5 4"/>
+    <path d="M-85.85 0H85.85" stroke="#25796c" stroke-width="1.5"/>
+  </g>
+  <g fill="#993d26" stroke="#fff" stroke-width="2">
+    <circle cx="137" cy="158" r="6"/><circle cx="343" cy="158" r="6"/>
+    <circle cx="634.15" cy="158" r="6"/><circle cx="805.85" cy="158" r="6"/>
+  </g>
+  <g fill="#243c50" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" text-anchor="middle">
+    <text x="240" y="39">各管一半</text><text x="720" y="39">把两次读数放在一起用</text>
+    <g font-size="16"><text x="240" y="282">远离时的误差基准 ≈ 0.019894</text><text x="720" y="282">相同面积下的误差 ≈ 0.018671</text>
+    <text x="720" y="144" fill="#235f55">腰部</text></g>
+  </g>
+</svg>

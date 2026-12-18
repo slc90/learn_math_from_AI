@@ -132,5 +132,5 @@ $$
 - [S. M. Nikol’skii 1950](https://www.mathnet.ru/eng/rm8416)，[俄文 §2，印页 168–171](https://www.mathnet.ru/php/getFT.phtml?jrnid=rm&option_lang=eng&paperid=8416&what=fullt#page=4)：辨清锚定条件；式 (2.9) 后的无锚定例在 $(-1,1)$，取奇数个节点，换回单位区间二阶误差除以 8。
 - [Т. А. Шайдаева，1959](https://www.mathnet.ru/eng/tm1337)，[原刊 pp.313–320，尤其 (2.5)–(2.10)](https://www.mathnet.ru/php/getFT.phtml?jrnid=tm&paperid=1337&what=fullt#page=6)。只界二阶导，故固定线性公式须精确积一次多项式。原文 $\omega_n=h/4$，原文的半隙宽等于这里的 $h/2$。读懂这个记法才能对上两端权和余项 $\omega_n^2/2$。低阶也受限、选点可变、能读函数芽、域可拆的下界不能直接照搬。
 - [Novak 2020 稿，p.8 定理 2 与 p.11 例 2](https://arxiv.org/pdf/1908.05943v2#page=8)：一阶 Lipschitz 问题的等球结论不替二阶类作答。[Borodachov §2，p.6](https://arxiv.org/pdf/2212.11070v1#page=6) 已写出两端值和斜率均为零的同型 Euler 样条；[Bojanov 1975，§3 定理 7、引理 3](https://www.mathnet.ru/php/getFT.phtml?jrnid=mzm&option_lang=rus&paperid=7570&what=fullt#page=10)问给定端点信息后的逐点插值。不能把丘本身当作这里首创，也不能把插值结果直接当积分结果。
-- [Zhang 的信息模型和零输入论证](https://arxiv.org/pdf/2611.08524v1#page=3)提供比较基准。2026-12-18 再检题名和一维、任意开域、最优二阶求积组合，未核到把这里所有量词并写的出处；这不证明没有先例。下一步可试二维两点，在垂直平分线附近检验横纵两个方向能否同时刹住。
+- [Zhang 的信息模型和零输入论证](https://arxiv.org/pdf/2611.08524v1#page=3)提供比较基准。2026-12-18 再检题名和一维、任意开域、最优二阶求积组合，未核到把这里所有量词并写的出处；这不证明没有先例。接着试[二维两点](analysis-pair.md)，在垂直平分线附近检验横纵两个方向能否同时刹住。
 - [离线核算](analysis-sharp.py)用有理数对表示 $a+b\sqrt3$，检查 $n=1,\ldots,64$ 的节点、权和核的绝对积分；按二次段精确积分，检查 4882 个网格留格样本的内外隙差价。没有把有限枚举当作任意域的证明。
