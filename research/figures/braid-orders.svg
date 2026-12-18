@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="234" viewBox="0 0 650 234" role="img" aria-labelledby="title desc">
+  <title id="title">三股辫，两个交叉次序</title>
+  <desc id="desc">沿图从上到下。左图依次交叉左两股、右两股、左两股；右图依次是右、左、右。每次参与的两股中靠左的从上方经过。</desc>
+  <rect width="650" height="234" rx="14" fill="#faf8f3"/>
+  <path d="M325 17V217" stroke="#cac7bf"/>
+  <g fill="#344152" font-size="16" font-family="sans-serif" text-anchor="middle">
+    <text x="53" y="62">1</text><text x="53" y="122">2</text><text x="53" y="182">1</text>
+    <text x="377" y="62">2</text><text x="377" y="122">1</text><text x="377" y="182">2</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="7">
+    <path stroke="#3a648c" d="M277 23V87 C277 113 188 121 188 147 S99 181 99 207V211"/>
+    <path stroke="#faf8f3" stroke-width="16" d="M99 147 C99 173 188 181 188 207"/>
+    <path stroke="#138270" d="M188 23V27 C188 53 99 61 99 87V147 C99 173 188 181 188 207V211"/>
+    <path stroke="#faf8f3" stroke-width="16" d="M99 27 C99 53 188 61 188 87 S277 121 277 147"/>
+    <path stroke="#b65030" d="M99 23V27 C99 53 188 61 188 87 S277 121 277 147V211"/>
+    <path stroke="#3a648c" d="M601 23V27 C601 53 512 61 512 87 S423 121 423 147V211"/>
+    <path stroke="#faf8f3" stroke-width="16" d="M512 27 C512 53 601 61 601 87"/>
+    <path stroke="#138270" d="M512 23V27 C512 53 601 61 601 87V147 C601 173 512 181 512 207V211"/>
+    <path stroke="#faf8f3" stroke-width="16" d="M423 87 C423 113 512 121 512 147 S601 181 601 207"/>
+    <path stroke="#b65030" d="M423 23V87 C423 113 512 121 512 147 S601 181 601 207V211"/>
+  </g>
+</svg>
