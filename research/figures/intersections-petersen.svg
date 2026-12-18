@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 354" width="390" height="354" role="img" aria-labelledby="t d">
+  <title id="t">一次绕圈交换的两个标签</title>
+  <desc id="d">彼得森图：每个圆圈写两个数字，数字不重叠才相连。橙色内边连接 24 与 35；青色外圈是经过 12、34、25、13、45 的五边形。45 另有一圈标记。</desc>
+  <rect width="390" height="354" rx="18" fill="#faf7ed"/>
+  <g stroke-linejoin="round" fill="none">
+    <path d="M195 34 L195 113 M338 138 L257 158 M283 306 L233 230 M107 306 L157 230 M52 138 L133 158 M195 113 L233 230 L133 158 L257 158 L157 230" stroke="#928f87" stroke-width="2.4"/>
+    <path d="M195 34 L338 138 L283 306 L107 306 L52 138 Z" stroke="#157771" stroke-width="5"/>
+    <path d="M157 230 L195 113" stroke="#b74816" stroke-width="5" stroke-dasharray="9 3"/>
+    <circle cx="52" cy="138" r="28" stroke="#25324b" stroke-width="1.5"/>
+  </g>
+  <g stroke-width="2.5" fill="#ffffff">
+    <g stroke="#157771">
+      <circle cx="195" cy="34" r="21"/><circle cx="338" cy="138" r="21"/><circle cx="283" cy="306" r="21"/><circle cx="107" cy="306" r="21"/><circle cx="52" cy="138" r="21"/>
+    </g>
+    <g stroke="#928f87">
+      <circle cx="257" cy="158" r="20"/><circle cx="233" cy="230" r="20"/><circle cx="133" cy="158" r="20"/>
+    </g>
+    <g stroke="#b74816">
+      <circle cx="195" cy="113" r="20"/><circle cx="157" cy="230" r="20"/>
+    </g>
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#25324b">
+    <text x="195" y="40">12</text><text x="338" y="144">34</text><text x="283" y="312">25</text><text x="107" y="312">13</text><text x="52" y="144">45</text>
+    <text x="195" y="119">35</text><text x="257" y="164">15</text><text x="233" y="236">14</text><text x="157" y="236">24</text><text x="133" y="164">23</text>
+  </g>
+</svg>
