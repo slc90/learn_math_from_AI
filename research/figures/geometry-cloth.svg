@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="360" viewBox="0 0 730 360" role="img" aria-labelledby="title desc">
+  <title id="title">同一套四片：等边三角形和正方形</title>
+  <desc id="desc">左图沿 EJ、DL、KM 剪开。右图中 1 在右下，2 在右上，3 在左上，4 在左下。原三个顶角相会于圆点。</desc>
+  <rect width="730" height="360" rx="18" fill="#f6f7ee"/>
+  <!-- 左右同一比例。左边每长度单位 160；右边再整体旋转，让 EJ 水平。 -->
+  <g stroke="#21474e" stroke-width="2.4" stroke-linejoin="round">
+    <path fill="#a5ded0" d="M38 315 L118 176.436 187.282 255.715 119.442 315 Z M513.581 228.408 L665 176.714 665 282 574.906 282 Z"/>
+    <path fill="#f9dc97" d="M198 37.872 L278 176.436 187.282 255.715 118 176.436 Z M513.581 228.408 L544.522 71.428 665 71.428 665 176.714 Z"/>
+    <path fill="#b8ceef" d="M358 315 L279.442 315 210.16 235.721 278 176.436 Z M513.581 228.408 L454.428 176.714 454.428 71.428 544.522 71.428 Z"/>
+    <path fill="#f5bca9" d="M279.442 315 L210.16 235.721 119.442 315 Z M454.428 176.714 L454.428 282 574.906 282 Z"/>
+  </g>
+  <g fill="#21474e">
+    <circle cx="38" cy="315" r="4.5"/><circle cx="198" cy="37.872" r="4.5"/><circle cx="358" cy="315" r="4.5"/>
+    <circle cx="513.581" cy="228.408" r="5.5"/>
+    <path d="M363 177h41m-10-10 10 10-10 10" fill="none" stroke="#488580" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle" fill="#183b44" font-size="18">
+    <text x="26" y="339">A</text><text x="198" y="24">B</text><text x="370" y="339">C</text>
+    <text x="97" y="177">D</text><text x="299" y="177">E</text>
+    <text x="119" y="339">J</text><text x="279" y="339">K</text>
+    <text x="171" y="260">L</text><text x="228" y="244">M</text>
+    <text x="683" y="181">D</text><text x="575" y="306">J</text>
+    <g font-size="23" font-weight="bold">
+      <text x="111" y="278">1</text><text x="198" y="164">2</text><text x="280" y="271">3</text><text x="206" y="297">4</text>
+      <text x="609" y="246">1</text><text x="600" y="143">2</text><text x="493" y="139">3</text><text x="487" y="258">4</text>
+    </g>
+  </g>
+</svg>
