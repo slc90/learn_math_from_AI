@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="304" viewBox="0 0 840 304" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">分十求积二十一：等面积重排</title>
+  <desc id="desc">按解得的三与七回填尺寸。左边长十的长方形中，右端是边三的灰色正方形。其余面积二十一，切成五乘三和二乘三两块。右边把后一块转九十度移到前一块之上，离五乘五还少一个二乘二的正方形。</desc>
+  <rect width="840" height="304" rx="14" fill="#faf8f1"/>
+  <g stroke="#273f4d" stroke-width="2" stroke-linejoin="round">
+    <rect x="52" y="146" width="180" height="108" fill="#a3ddd3"/>
+    <rect x="232" y="146" width="72" height="108" fill="#f6c184"/>
+    <rect x="304" y="146" width="108" height="108" fill="#e1e4e5"/>
+    <rect x="598" y="146" width="180" height="108" fill="#a3ddd3"/>
+    <rect x="598" y="74" width="108" height="72" fill="#f6c184"/>
+    <path d="M706 74 H778 V146" fill="none" stroke="#a44239" stroke-dasharray="6 4"/>
+    <path d="M52 107 V95 M52 101 H412 M412 95 V107 M232 95 V140" fill="none" stroke-width="1.5"/>
+    <path d="M451 182 H557 M546 173 L557 182 L546 191" fill="none" stroke-linecap="round" stroke-width="3"/>
+  </g>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" fill="#18384a" text-anchor="middle">
+    <g font-weight="bold" font-size="20">
+      <text x="232" y="37">平分长边 10</text>
+      <text x="688" y="37">拼入边长 5 的正方形</text>
+    </g>
+    <text x="142" y="87">5</text>
+    <text x="322" y="87">5</text>
+    <text x="29" y="206">3</text>
+    <text x="142" y="206">5 × 3</text>
+    <text x="268" y="206">2 × 3</text>
+    <text x="358" y="206">3 × 3</text>
+    <text x="504" y="161">橙条转 90°</text>
+    <text x="504" y="217" font-size="16">只取彩色部分</text>
+    <text x="652" y="116">3 × 2</text>
+    <text x="742" y="116" fill="#a44239">2 × 2</text>
+    <text x="688" y="206">5 × 3</text>
+    <text x="178" y="285">彩色面积 21</text>
+    <text x="358" y="285">原正方形</text>
+    <text x="688" y="285">缺角面积 25 − 21 = 4</text>
+  </g>
+</svg>
