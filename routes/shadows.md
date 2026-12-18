@@ -121,3 +121,7 @@ $$ (Ah)(x)=\pi\int_x^\infty g(y)\,dy. $$
 </details>
 
 **再往前一步 · 2026**　这五条正好是一种数字线变换（ADRT）最小的一组。大图把短线拼成长线，四组方向一起用。Li 等的刊本把各层倒着解，重点是本来就自洽的读数。Rim 的 12 月修订稿研究怎样挑左逆，让各组少用容易放大误差的部分，拼起来仍能还原正确数据。多大的图都能同样快、同样可靠？还缺关键估计。[原稿、条件、实测和未决处](../research/cases/shadows.md)。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#readings) · [查研究进展](../research/map.md#readings)

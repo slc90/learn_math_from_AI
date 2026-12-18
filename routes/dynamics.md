@@ -87,3 +87,7 @@
 - **反向后。** Yiming Ding、Wolfgang Steiner、Yun Sun，[Open dynamical systems in topologically expansive decreasing Lorenz maps，v1，2026-10-02](https://arxiv.org/abs/2610.03327)，[定理 1.5、推论 3](https://arxiv.org/pdf/2610.03327v1#page=7)。作者对上述负倍增、$0<a\le1/2\le b<1$ 证明：固定 $a$，永不入洞的点集维数随 $b$ 连续、不增，除零测集外局部常值，允许整体为常数。中点恰是端点时按洞外侧补值，空洞另计。此处核过[例 4.4，pp.36–37](https://arxiv.org/pdf/2610.03327v1#page=36)中一段平台；没有以小例代替全定理。
 - **从前沿倒查。** [§2.2–2.3](https://arxiv.org/pdf/2610.03327v1#page=10)另需熵的连续性、恒定伸长率下的维数公式；[命题 4.4](https://arxiv.org/pdf/2610.03327v1#page=37)用遍历性说明固定正长度洞几乎无人永远避开，再把会变动的右端点收进可数多个这样的零测集。我们的图省掉了**端点可能永不重复**与**所有参数一起控制**两道难关。一般分支递减的 Lorenz 映射换坐标后，特殊参数集的原像未必仍零测；[命题 5.2 的条件 (P)、例 5.1](https://arxiv.org/pdf/2610.03327v1#page=41)约束这一点，推广结论说的是熵。下一步先用两种不同斜率的支重画图，看哪一步不能再把区间长统一写成 $2^{-n}$ 倍。
 - **边界。** 按题名、作者、negative doubling / Lorenz maps / survivor / hole 与勘误、撤回词复查 arXiv 和期刊线索，未见 10 月稿更新、刊本、勘误或撤稿；未核齐它引用的全部熵连续性证明，也未找到覆盖上面单支内任意洞的一般结论。限于此次检索，不断言全领域未解。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#changes) · [查研究进展](../research/map.md#changes)

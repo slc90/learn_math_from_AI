@@ -120,3 +120,7 @@ $$
 - 按上述题名、作者、Hunga / DART / Lamb wave / caldera subsidence 以及更正、撤稿词复查期刊和预印本，未见两篇 9 月正式版之后、足以改变上述近场归因的原论文或勘误。未核齐前稿史、补充台站表和原始时序，没重跑海域传播或反演。不把这条窄线当作全部海啸研究。
 - **辨别版本日。** Kiwamu Nishida 等，[Ocean Surface Gravity Waves Excited by the 2022 Eruption of Hunga Tonga-Hunga Ha'apai Volcano，式 (1)、图 2](https://doi.org/10.1029/2024GL111983)早在 2024-10-03 已在线。[2026-07-31 上架的作者接收稿](https://arxiv.org/abs/2607.28973)不是新发现。其 15–40 毫赫兹波段传播有显著色散，不能照搬这里的统一波速。
 - 查漏对应 [MSC 76B15](https://msc2020.org/MSC_2020.pdf#page=189) 水面重力波、[86A05、86A15、86A22](https://msc2020.org/MSC_2020.pdf#page=206) 海洋、海啸建模与地球物理反问题。学的是怎样区分观测量和待推量，不是实地预警方法。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#readings) · [查研究进展](../research/map.md#readings)

@@ -82,3 +82,7 @@
 **隔天回看。** 乙拿来一张二十轮的汇总单，正反各十次。能据此断言第十七轮之前乙打算抛一枚公平硬币吗？先给两种能交出这张单、却让甲在第十七轮作不同判断的安排。若仍把记录当成概率，就回到那张四轮日历。想核真实例子再看[课堂实验第 4 位](../research/evidence/games-check.md#class)。
 
 **还留在这局里。** 下一步只让甲看到轮次和乙累计出的正面数。[把追多数改得温和些](../research/evidence/games-check.md#soft)，看看为什么能少吃亏，却不保证下一轮的概率安定。再让乙也只看甲的总数。此时谁看得到甲偏离一半、谁能让甲下一轮少出一点正？[四轮反馈](../research/evidence/games-check.md#packet)保留了这个难点；从四轮到[长期收敛](../research/cases/games.md)还要补条件概率和累积误差的控制，不是再多玩几轮就算证明。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#records) · [查研究进展](../research/map.md#records)

@@ -123,3 +123,7 @@ $$q\cos(2t)+2xy\sin(2t).$$
 </details>
 
 **留到下次**：球只涂了 $x^2-y^2$。某人声称「图没变，所以没有转」。能用两种不同的转法让他改口吗？若改成一颗红点，问题就解决了吗？
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#move) · [查研究进展](../research/map.md#move)

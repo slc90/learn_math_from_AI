@@ -78,3 +78,7 @@ $$
 </details>
 
 **原型状态**：已独立试走分数、进位、共线和量词；未作真实试学。实际比对时，依赖清单看不出谁能先选下限，展开 `UniformlyEventually` 才看清楚。把这一问独立出来，既不要求先过插值，也不把读懂声明当成复核整篇论文。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#symbols) · [查研究进展](../research/map.md#symbols)

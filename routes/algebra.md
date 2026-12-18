@@ -66,3 +66,7 @@
 - **前沿到底新在哪儿？** [S. J. Wright，报告 §2 式 (10)–(12)、§3](https://ftp.mcs.anl.gov/pub/tech_reports/reports/P266.pdf#page=3)（[1993 刊本](https://doi.org/10.1137/0914013)）已有两点边值问题导出的稀疏坏例，末块列连续累乘。不是 2026 才发现稀疏也会增长。[R. Shah、J. Urschel，*Entry growth in Gaussian elimination*，v4 §2 定理 2.2–2.3、例 2.4，pp.5–7](https://arxiv.org/pdf/2608.19189v4#page=5) 区分**全表非零总数**和**每行每列上限**：作者给出达到最坏值所需的最少总数 $4n-4$（$n\ge2$，用到上段定理 2.2），以及两项上界、三项指数构造。这里复核后两者；未全审总数极值证明。右表保留递推，舍去边值方程来源。
 - **版本会影响照算。** [提交记录](https://arxiv.org/abs/2608.19189v4)：第 1 页式 (1.1) 下方的 $L$ 乘数，[v1 08-19](https://arxiv.org/pdf/2608.19189v1#page=1) 是「主元除以下项」，[v2 08-20](https://arxiv.org/pdf/2608.19189v2#page=1) 已改成反过来，[v3 08-24](https://arxiv.org/pdf/2608.19189v3#page=1) 与 v4 08-31 沿用。拿三批禾立辨：$2-(3/2)3\ne0$，$2-(2/3)3=0$。按 v4 走，不能从这一处改动推断整篇主结论曾撤回。
 - **尚缺。** 查 arXiv 题名、`sparse partial pivoting growth`、[作者论文表](https://math.mit.edu/~rdshah/)及勘误、撤回关键词，能核到上述预印本，未见正式发表或撤回标记。[随机矩阵稿（10-06 初稿，11-03 v2）](https://arxiv.org/abs/2610.08701)问概率，不替代确定性稀疏极值。三项例只给下界；此轮未核到同阶最优上界。下一步先固定并列规则，比较每行每列至多三项时不同非零位置能否比这条递推增长更快。若把重点改为抽象代数，本线还缺群、环、表示等入口，不能以数值线代代替。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#symbols) · [查研究进展](../research/map.md#symbols)

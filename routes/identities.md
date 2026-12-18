@@ -94,3 +94,7 @@ $$
 
 - **同样接上 $D$，结果还能倒过来。** Ma–Yue 的 [2026-10-17 第二稿，定理 4.5–4.6](https://arxiv.org/pdf/2610.21605v2#page=14) 给出一个十元素例子，本来无有限基，接上 $D$ 反而有。原因之一是 $D$ 不允许原先靠奇圈添入的单字母项。[试一个三角形](../research/evidence/identities-first-step.md)。
 - **接上 $M$ 则两向都保留。** [Gao 的 2026-12-14 预印本，定理 1.2、推论 1.3](https://arxiv.org/pdf/2612.22149v1#page=3) 把这一支推进到不要求加法幂等、仍要求加法交换的半环。光把删掉变量的规则划掉不够：起点终点字母相同，中途却可能先丢再添。作者先暂存删下的项，再反向走原推导，逐份消去；不幂等时两份不能当一份。[证据与未复核处](../research/cases/identities.md)。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#symbols) · [查研究进展](../research/map.md#symbols)

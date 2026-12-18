@@ -142,3 +142,7 @@ $$\pi^2 K_\gamma(0,t)=\frac{1+(\gamma-1)t}{\gamma t(1-t)^2}.$$
 </details>
 
 **隔天回访。** 改成 $\gamma=5/3$，固定 $t=2^{-25}$。如果只在 $|v|<4$ 里数，和数遍所有允许的 $v$，会差几个？先算大盘半径，再看[两把尺子的答案](../research/evidence/several-kernel.md#3--按真实半径再数一遍)。若只走了前两步，换成 $\gamma=1/2$，试试这次 $1/z_2^2$ 的平方总量，再问它能否连续补尖点。哪条判断真的改变了？
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#limit) · [查研究进展](../research/map.md#limit)

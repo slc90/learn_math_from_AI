@@ -158,3 +158,7 @@ $$F(u)\ge\frac{\sqrt{4008316}-2/\sqrt3}{2000}>1.$$
 - Takuto Nakai、Shuya Bundo，[A 44-Point Configuration Not Coverable by Disjoint Unit Disks，EuroCG 2026，3 月 26 日 Session 6B](https://eurocg26.fernuni-hagen.de/program-thursday.html)。核到会议摘要，不当作全文。前稿的 44 点反例给 $\sigma\le43$。
 - Shuya Bundo、Takuto Nakai，[Improved Bounds for Two Unit Disk Covering Problems](https://arxiv.org/abs/2612.13642v1)，2026-12-08 v1，表 1、定理 1 和 3、§5、附录 C。改为 43 点反例，另补独立的十二点证明，报告 **$12\le\sigma\le42$**，精确值未知。允许空白处重叠时的定理 2、4 是另一问题。以题名、作者、Inaba、disjoint unit disks 复查 arXiv 及会议页，未见更新稿、期刊发表、正式勘误或撤稿；[补充材料](https://doi.org/10.5281/zenodo.24749021)链接据论文，未能读取，未独立验证两个主界。[Perrault 12-10 的另一份证明](../research/refresh/local.md)允许转动，核过的形式化目标还是闭盘，不能顶替固定方向的开盘平移检验。下一项可核查的是图 9(a) 的最紧权重证书，而非提高任意网格的分辨率。
 - 本线对应 MSC [52C15](https://zbmath.org/static/msc2020.pdf#page=138) 平面堆积与覆盖；[90C05](https://zbmath.org/static/msc2020.pdf#page=207) 线性规划和 [90C27](https://zbmath.org/static/msc2020.pdf#page=208) 组合优化是方法入口，不是给论文另填的分类。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#table) · [查研究进展](../research/map.md#table)

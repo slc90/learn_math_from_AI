@@ -136,3 +136,7 @@ Gushchin 换一条围住中心的曲线。上半圆周虚部除以 $\sin t$ 是�
 按三稿题名、作者、`Koebe radius / univalent polynomials / quartic / correction` 查 arXiv、期刊及 GitHub、Zenodo 线索，含 12 月 8 日后的检索；未检到三稿的后续版本、期刊记录、勘误或撤回，不据此断言不存在。一般复系数的精确公式仍未在本次材料中找到。下一步优先查四次全局排除的可复核证书。以上为独立试算，非真实学习反馈。
 
 **回访。** 若有人展示一张复四次图，标出很近的圆周像点，先问两句：他证明盘内没撞吗？那个点比**四次**实系数的保证线更近吗？
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#limit) · [查研究进展](../research/map.md#limit)

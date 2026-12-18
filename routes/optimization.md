@@ -116,3 +116,7 @@ D. Cortild、L. Ketels，[*Exact Worst-Case Rates for (Proximal) Gradient Descen
 </details>
 
 按题名、`silver / signed / anytime / sharp / erratum` 及 [12 月 math.OC 目录](https://arxiv.org/list/math.OC/2026-12?show=2000)（只取截至 12-18 的提交）检索，核对版本页、PDF、期刊和题单；未检到所列三篇 2026 预印本的正式刊本、撤回或相应勘误，未独立审完整个证明。**改判**：不再把固定预算负步问题直接列为无人回答。仍要查的是每个有限预算在**所有表**上的最优常数与构造；固定某一张表的精确常数不是这一问。下次先按 Jeong–Hong v2 §4.1 检查两段轨迹能否来自同一个函数，再追新版本。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#changes) · [查研究进展](../research/map.md#changes)

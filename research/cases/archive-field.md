@@ -26,3 +26,7 @@
 
 - [Vandendriessche，*Understanding the underlying systems of sand drawing practice*](https://shs.cairn.info/article/JSO_162_0146/pdf?lang=en)，*Journal de la Société des Océanistes* 162 (2026)，146–179，英文。p.146 注 1 将合作画师视为共同作者；p.153 还谈到习惯上的知识权属。[p.157 注 8](https://shs.cairn.info/article/JSO_162_0146/pdf?lang=en#page=15)明确邀请读者在纸上试这两种画法。这里只对读公开片段，不转存图像，不涉及受限仪式，也不把邀请当成再传播许可。
 - 重读法文稿图 38、42–43 和英文稿 pp.156–168。英文[第 167 页可检索文本](https://shs.cairn.info/article/JSO_162_0146/pdf?lang=en#page=25)有一句说奇数时做不完，和同页举例、[前页结论](https://shs.cairn.info/article/JSO_162_0146/pdf?lang=en#page=24)及法文稿相反。按题名、*poar*、*Ambrym* 加勘误及后续研究检索，未见正式订正；保留疑点，不把它当画师改口。核了法文稿照片和两篇文字，未逐帧核视频或独译访谈；离线逐段核了四、五、六列，不代替一般证明。
+
+---
+
+[回史料索引](../index.md) · [对照其他传统的证据](../coverage.md)

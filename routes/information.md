@@ -149,3 +149,7 @@ W 定理 4.1 式 (17) 对半阶容量 $C_{1/2}>0$ 的离散无记忆信道给出
 按题名、编号、作者、非对称压缩块长与信道后续查 arXiv、期刊及[作者研究页](https://www.dpmms.cam.ac.uk/~ik355/research.html)。所见未有 K 式 (18) 官方更正、V 的非对称匹配界、W 的刊本或更新版，未见相关撤回、配套公开代码仓库；不保证穷尽。V 的通用分布族与一般马尔可夫链仍有改进界的问题，未在此复证。原型已独立试走，无真实学习反馈。
 
 [复算脚本](../research/evidence/information-bits.py)：仓库根目录运行 `python -B research/evidence/information-bits.py`。精确整数与分数判定，短串逐项对照到六字；信道枚举四消息的 1、70、1820 张码表，更多消息用上界排除。只验证这些例子，不代替一般定理的证明。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#records) · [查研究进展](../research/map.md#records)

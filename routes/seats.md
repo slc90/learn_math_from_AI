@@ -75,3 +75,7 @@
 **回访题**：回到三家，若先发 $(2,1,1)$，能否再发一张，仍让各家在上、下整数之间？这检验你是否还记得自己究竟放弃了哪个条件。
 
 </details>
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#table) · [查研究进展](../research/map.md#table)

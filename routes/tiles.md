@@ -118,3 +118,7 @@
 </details>
 
 到这里再读[史料、实测与前沿](../research/cases/tiles.md)：为什么容易找到任意一条路，却很难保证离最短路不太远？在那里把 18 格拆成 90 个点，看看哪一种步数能保存下来。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#table) · [查研究进展](../research/map.md#table)

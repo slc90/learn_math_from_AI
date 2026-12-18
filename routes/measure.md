@@ -127,3 +127,7 @@ $$m^*(S)\ge \sum_{j=1}^n m^*(S\cap E_j)+m^*(S\setminus U).$$
 [Behmanush 与 Küçükaslan 的 2026-04-15 预印本 v1](https://arxiv.org/abs/2604.13626) 给出让两种标准逐点一致的充分条件；原例只需验一个点。上面是我们的另验。[同作者 11 月 17 日发表的另一篇](https://link.springer.com/article/10.1007/s40590-026-00983-1) 把问题换成只看一列尺度。**若只每隔很久拍一张，能错过一大块缺口吗？** [复算页](../research/evidence/measure-windows.md) 留了这个反例、充分条件的反向试验和截至 2026-12-18 的核查范围。
 
 **隔天回访。** 拿 $Q$、它在 $[0,1]$ 中的补集和 $F$，分别问「含完整小段吗、长多少、在自己的点上都能从窗口认出来吗」。若又把「处处碰到」当「占得多」，回到那 32 格，别急着学新尺。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#limit) · [查研究进展](../research/map.md#limit)

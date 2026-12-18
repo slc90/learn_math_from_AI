@@ -98,3 +98,7 @@ $aa$ 变 $bb$，$bb$ 变 $aa$。于是 $aa0$ 一路经 $bb0,b0b$ 到 $0bb$，另
 </details>
 
 [问题来历与研究卡](../research/cases/braid.md)
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#move) · [查研究进展](../research/map.md#move)

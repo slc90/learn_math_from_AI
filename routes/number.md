@@ -98,3 +98,7 @@ $$
 - **从整除到分组。** [Locus、Wagner，*Congruences for powers of the partition function*，定理 1(1)，pp.1–2](https://arxiv.org/pdf/1604.07495v1#page=2) 取 $\ell=5,s=2,r=4$，颜色数 $t=5\times2-4=6$，得到总数的整除（文中写 $p_{-6}$；[2017 刊录](https://arxiv.org/abs/1604.07495)）。Rolen、Tripp、Wagner、Wilson 的 [2026-12-03 在线刊本，§1 (1.7)、(1.9)、定理 1.2–1.3](https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/cranks-for-ramanujantype-congruences-of-boldsymbolkcoloured-partitions/FBF837E8D7BA10ACB4F7BBEE5A9439AC) 在附加条件下改问**记分多项式**能否被分圆多项式整除。此例 $k+14=20$ 有因子 5，故走 (1.9)；$5$ 不整除 $k+8=14$，又非模 12 余 11，满足两条限制。
 - **版本与疑点。** [2020-06-29 v1 p.4 定理 1.2](https://arxiv.org/pdf/2006.16195v1#page=4) 已有这一方向，并非 2026 年 12 月才提出。[提交记录](https://arxiv.org/abs/2006.16195) 经 v2、v3 到 2026-09-03 v4，主结果改编号 1.3。对照 [v4 pp.2–4](https://arxiv.org/pdf/2006.16195v4#page=2) 和刊本，(1.1) 前写 $M(0,1)=1$，但乘积一次项要求 **−1**；(1.7) 后的逐色解释也须处理单色总和为 1 的例外。保留上表作为对该读法的反例，不据此否定乘积整除定理。查题名、作者、`coloured partition crank`、`erratum`、`withdrawal` 与后续版本，未见撤回、正式勘误或取代此特例的新稿。
 - **一般情形还差什么？** [v4 §2 首段、§§3–4](https://arxiv.org/pdf/2006.16195v4#page=6) 把补因子和消失的指数推广到多种模数。接受现成恒等式可以先验算；要自己找出那些乘积组合（theta blocks），还要补格上的双线性型、Jacobi 形式的变换和展开。没有独立复核全族证明。[定理 1.3 后说明及 §1.1](https://arxiv.org/pdf/2006.16195v4#page=5) 提到 $h=26$ 缺所需的 Macdonald 型恒等式；[§5.4](https://arxiv.org/pdf/2006.16195v4#page=19) 的 33 色，多组权重无法同时补齐若干模数。作者没找到统一规则，不是证明任何规则都不可能。下一步可先复算该节第一组余数，区分限制了权重与限制了分法本身。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#symbols) · [查研究进展](../research/map.md#symbols)

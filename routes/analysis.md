@@ -246,3 +246,7 @@ $$
 最后分两问。允许的坡度或高度先用完，[分工表要不要留一列空白](../research/evidence/analysis-limits.md)？若只想考验一个不依赖维数的常数，能不能直接在[立方体里散点，再挪点](../research/evidence/analysis-constant.md)？后者不需要先解决所有形状的优化。这里延伸自 Zhang v1 §6；**新增论证都是本项目待审稿**。可把每节最后的失效条件拿来挑错，不能据此对外宣布原问题已有公认解答。
 
 </details>
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#limit) · [查研究进展](../research/map.md#limit)

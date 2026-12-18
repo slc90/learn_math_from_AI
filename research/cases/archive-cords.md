@@ -40,3 +40,7 @@
 [离线核算](../evidence/archive-cords-check.py)：仓库根执行 `python -I -S -B -X utf8 research/evidence/archive-cords-check.py`。输入是原表各数位及 KFG 两行，逐列进位再与整项加法互检，不读图猜数。
 
 **2026-12-18 初查及交前复查。** 用 B/8713、B8713、KH0405、UR166、两项差数检索馆藏、重读与订正，重看 KFG 两表。其[概述页](https://www.khipufieldguide.com/notebook/analyses/sum_top_cords.html)把 Locke 发现系于 1926，且容许一位差异；前者与 1912 原刊冲突，后者不能当精确相等。未找到能裁定 b、c 分歧的逐结新照或勘误；下一步查入藏卡和附绳记录，再比对 c 第二、四根的近照。只纳入数位与小计对读，不拿此件代表全部安第斯计数实践。
+
+---
+
+[回史料索引](../index.md) · [对照其他传统的证据](../coverage.md)

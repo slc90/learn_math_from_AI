@@ -114,3 +114,7 @@ C.-H. Yang、M. C. Messner、T. Hu，[*An Efficient FFT–Woodbury Shifted Inter
 </details>
 
 按题名、`Sherman–Morrison / MSM / backward stability / iterative refinement / erratum` 与 [12 月 math.NA 目录](https://arxiv.org/list/math.NA/2026-12?show=2000)（只取截至 12-18 的提交）查 arXiv 和期刊，未见另列撤回、勘误或两篇 2026 预印本的正式刊本。尚未核实 MSM 的一般后向稳定性证明或反例；作者也把它列为未决。下一步在参照节点和原节点之间也接上支路，保留分数真值，检查舍入误差沿两个方向传播时哪一项先放大。大型稀疏网的速度与高秩更新的稳定性另查。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#changes) · [查研究进展](../research/map.md#changes)

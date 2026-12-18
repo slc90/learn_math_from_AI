@@ -62,3 +62,7 @@ $$T'(x)=\frac{8+x}{2a}-\frac{8-x}{b},\qquad T''(x)=\frac{18}{a^3}+\frac{36}{b^3}
 这给出[一个静态时空的精确对应，再换到引力场算两次到达](../research/evidence/light-check.md#clock)。另一个问题留给[近期论文](../research/evidence/light-check.md#papers)：把慢环加厚或加慢，能保证多少条光路？若有些方向根本不能走，原来的绕圈办法先在哪一步失效？
 
 [史料与判断](../research/cases/light.md) · 选这一对图，是为了拆开两次容易混淆的推断：试赢一条路，和通过所有微小扰动的检验，各自究竟能说明什么？
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#readings) · [查研究进展](../research/map.md#readings)

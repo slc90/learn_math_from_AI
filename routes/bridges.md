@@ -77,3 +77,7 @@
 </details>
 
 **回到河边。** 原题只问有没有，什么值得先丢掉？若改问有几种，哪些区别必须捡回来？[原刊与实算](../research/cases/bridges.md) · [核对前沿](../research/evidence/trails.md)
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#table) · [查研究进展](../research/map.md#table)

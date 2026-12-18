@@ -79,3 +79,7 @@
 - Christopher D. Long，[*Optimal coupon packages and stochastic improvement of uniform group drawings*](https://hexagonmath.org/2611.00814v2)（**Hexagon，不是 arXiv 同号**）。实对 [v1 §8 p.16](https://hexagonmath.org/pdf/2611.00814v1#page=16)（稿面 2026-11-17，平台 11-21；[TeX 776–786](https://github.com/long-mathematics/optimal-coupon-packages/blob/f11c52cc42b82575fff5ed1c699717976c8546d0/paper/optimal_coupon_packages.tex#L776-L786)）与 [v2 同页](https://hexagonmath.org/pdf/2611.00814v2#page=16)（12-01；[TeX 775–791](https://github.com/long-mathematics/optimal-coupon-packages/blob/89e00019d9f21f1b3c0abc839b2b6e6fb452b597/paper/optimal_coupon_packages.tex#L775-L791)，核查时与仓库 HEAD 该文件相同）。8.1 从猜想变推论：v1 用随机到包时间的比较，不能逐项推出固定包数；v2 **引入上篇定理 5.1**，把不足 $s$ 张的每种包按固定规则补满，保持独立同分布、只增不减覆盖范围，便推广至每包**至多** $s$ 张。作者声明人机混写、部分人工检查；不当作独立验证上篇。
 
 按篇名、编号、作者与七种卡问题检索 arXiv、Hexagon、期刊及上述仓库；后两篇在所查页面未见正式发表、更晚修订、勘误或撤回，未检到七种卡的一般解。已独立试走有限例；不是同行评审或真实学习反馈。熟悉「规则给定」后，另一天可以把概率表藏起来，试[统计推断](statistics.md)。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#records) · [查研究进展](../research/map.md#records)

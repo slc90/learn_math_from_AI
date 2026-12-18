@@ -131,3 +131,7 @@ $$
 - **尚待追问。** 固定主星相位，能振荡的初值在四维位置速度空间中占不占正体积？不可数、某紧集的正拓扑熵都回答不了。按新旧题名、作者、oscillatory motions / measure / elliptic restricted three-body、勘误及撤回词检索，未找到此一般问题的定论，也未见该 12 月预印本的更新版、正式刊本或撤回。版本页另指 [Zenodo 前稿](https://doi.org/10.5281/zenodo.25247789)，参考文献 [30] 列[度量熵伴随稿](https://doi.org/10.5281/zenodo.25247865)，本次均未读到全文；不能把后者题名当作振荡集正体积的证明。
 
 **查漏说明。** 对照 [ICM 2026 结构报告 §18，p.22](https://www.mathunion.org/fileadmin/IMU/Publications/CircularLetters/2023/IMU%20AO%20CL%208_2023_StructureCommitteeReport2023.pdf#page=22)，这条试走涉及确定性微分建模、简化与离散近似，不代表随机建模。常微分方程和质点力学分别落在 MSC 34、70；[MSC 2020，p.205](https://msc2020.org/MSC_2020.pdf#page=205)在 85 项下特地把天体力学指到 70F15。星历是天文学接口，不能因此算已覆盖恒星结构、辐射输运或统计天文学。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#changes) · [查研究进展](../research/map.md#changes)

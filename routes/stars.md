@@ -109,3 +109,7 @@ $$H(u)=\frac{2}{\pi}\left(\arcsin u+u\sqrt{1-u^2}\right).$$
 停下来给朋友留一道题：只改变 b 面前的一格，让比值多出一个颜色特征；怎样给他一条额外信息，让他有办法发现这不是 e 的变化？
 
 [实测卡](../research/cases/stars.md) · [论文、观测档案与 2026-12-18 二刷](../research/evidence/stars-sources.md) · [离线算账](../research/evidence/stars-check.py)
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#readings) · [查研究进展](../research/map.md#readings)

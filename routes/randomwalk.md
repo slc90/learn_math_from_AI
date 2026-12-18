@@ -130,3 +130,7 @@ $$
 </details>
 
 **还可接哪里？** 一条单向延伸的灯带，从端点起步，首返和直线相同（把左右距离折起来）。在主路旁加一盏死胡同的灯，绕进去只能耗时；如果支路能从另一处接回主路呢？[研究卡](../research/cases/randomwalk.md)区分了能证明的特例和文献追问。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#records) · [查研究进展](../research/map.md#records)

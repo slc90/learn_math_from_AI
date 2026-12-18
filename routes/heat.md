@@ -194,3 +194,7 @@ $$
 3. **本次找到的最新直接推进。** Shiyu Xie，[Observability inequalities for heat equations with critical log-type Hausdorff content，2026-12-06 v1](https://arxiv.org/abs/2612.09649v1)，仅按预印本记录。[pp. 2–4，定理 1.1、注 1.2](https://arxiv.org/pdf/2612.09649v1#page=2)：$d\ge1$，有界连通、边界光滑，零 Dirichlet 条件，实对称一致椭圆矩阵 $A(x)$ 可实解析延拓到闭域的邻域，初温属于 $L^2$。紧集 $E$ 距边界至少 $\rho>0$，若某个 $\beta>1/2$ 的 $h_\beta$ 含量为正，则任意 $T>0$ 有「观测」；常数依赖时间、区域、系数、距离、指数及含量。相对旧文，改善高维集合条件并纳入解析变系数；一维常系数不要抹掉旧文更细的双对数结果。[定理 3.1，p. 14](https://arxiv.org/pdf/2612.09649v1#page=14) 的**谱估计**适用 $\beta>0$，不是说所有这些指数都有热观测。下次先查纯 $h_{1/2}$ 端点能否改进等待预算或给出反例，再查有无弱化解析性的同尺度结果。
 
 **回到环上。** 隔天只问一句：若有人说「装满四支，迟一拍开始也行」，你要先问他用的是哪个模型？能用 $Z$ 解释区别，再尝试说清为何棒上「每份都没变成零」仍救不了带噪声的逆算。以上为推演和脚本试走，未取得学习者反馈。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#readings) · [查研究进展](../research/map.md#readings)

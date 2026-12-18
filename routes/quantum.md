@@ -41,3 +41,7 @@
 **隔天回访。** 把第一格减到其余的四分之一。四个期望符号的矛盾还在，换成投影就一定能多得分吗？[核对临界点](../research/evidence/quantum-geometry.md#threshold)。再回头说说：单独一格的概率本来没有矛盾，当初多要求了什么？
 
 **试走记录。** 已独立试算，非真实学习反馈。先用四个乘积均值做完上界，回头才发现它们通常恢复不了整张表；因此把「还剩四个数」单独放在第三步，不从八维凸集起讲。[史料、修订与范围](../research/evidence/quantum-geometry.md#sources)。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#records) · [查研究进展](../research/map.md#records)

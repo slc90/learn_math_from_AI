@@ -133,3 +133,7 @@ $$
 **别把除法顺序换了。** 若先算每一圈的占比，再对东起点的圈等权平均，一步就回来的占比为 1，其余全为 0，结果是 $1/2$，不是 $1/6$。长圈包含更多步。为什么按步数才会得到不随切口改变的频率，还能量出增长倍数对单格变化的反应？见[两个公式的独立复核](../research/evidence/cohorts-return.md)和[原文与版本](../research/cases/cohorts.md)。
 
 </details>
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#changes) · [查研究进展](../research/map.md#changes)

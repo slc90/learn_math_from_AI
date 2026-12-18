@@ -68,3 +68,7 @@ $$2[(a-b)^2+(2b)^2+(b-a)^2]-9\left(1-\frac{\cos a+\cos b}{2}\right).$$
 </details>
 
 [研究卡与复算](../research/cases/elastic.md)接着查：为什么两节和连续杆给出相反判断？若材料有厚度，先把力合并、再研究变形会丢掉什么？
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#changes) · [查研究进展](../research/map.md#changes)

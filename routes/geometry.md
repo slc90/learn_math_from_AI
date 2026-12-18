@@ -51,3 +51,7 @@
 - **新线索，未当作已确认推广。** Kaito Ariga 提交的 [aiXiv:2612.04409v1](https://aixiv.online/abs/2612.04409)（非 arXiv，2026-12-13，平台标 AI 撰写），[§1 定理 1.1–1.2、§§6–10](https://aixiv.online/pdf/2612.04409)声称：不同边数的正多边形，即使各片可独立翻面，只要仍是多边形片且片与内部都连通，至少四片。它另对简单片给出数值下界。代入三角形与正方形，式 (1.1) 只给 $4k\ge 3+4+6-3=10$，仍容许三片；关键是还要追踪相对运动，不能靠这个式子宣告问题解决。[1.0.0](https://github.com/kanicoro0/regular-polygon-dissection/tree/db791691dcbcafdbe956aa5180030a7655a14638) → [1.1.0 的声明 `three`](https://github.com/kanicoro0/regular-polygon-dissection/blob/757b4a18eea87584707afe09edc34cd3d36325cd/research/regular-polygons/paper/Statements.lean#L17-L20)（12-14）；[核验说明](https://github.com/kanicoro0/regular-polygon-dissection/blob/757b4a18eea87584707afe09edc34cd3d36325cd/VERIFICATION.md)说更新英日文解说，沿用旧证明检查。仅查了声明、记录和算例，未审定义等价性、未运行 Lean 4.19.0 与 Mathlib，仓库注明待同行评议。
 
 **边界与回访。** 以题名、翻面、曲边及勘误查 arXiv、会议版和上述项目，未见发表版撤回或另勘；未找到能核实的任意曲边三片结论。曲线没有现成的有限边匹配表，距离下界却原样保留。下次只改一片的朝向，拿 §3.4 检查「顺时针下一个端点」在哪一步掉头，再对照新稿 §9 怎样绕开它。若要继续审核，先核 `InteriorConnectedPolygon` 的精确定义，再复跑声明依赖。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#table) · [查研究进展](../research/map.md#table)

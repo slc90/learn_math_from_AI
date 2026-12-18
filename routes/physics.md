@@ -79,3 +79,7 @@ $$
 </details>
 
 **还缺什么。** 按两篇题名、作者、Ising / nested CLE / reconstruction / conditional law 与勘误、撤回词查 arXiv 及期刊线索，未见两项 2026 工作的更新版本、正式刊本、勘误或撤稿；新逆向结果按预印本主张记录。另有[正向稿 §8 开放问题 3](https://arxiv.org/pdf/2610.02064v2#page=36)：给定正负界面后，带色 FK 图的离散条件分布是否收敛到相应的连续条件分布？本次没查到解决；能复原磁化场不等于恢复额外的开路随机性。下一步可以只看一条同号边：界面已知，再抽两次开路图，哪部分答案还会变？
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#changes) · [查研究进展](../research/map.md#changes)

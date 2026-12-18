@@ -61,3 +61,7 @@
 </details>
 
 再回到原题：只把末尾 $+1$ 换成任意整数，排除有理根后，还有几个常数项能让「一张够用」？这是近作中可以手查的一小行。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#symbols) · [查研究进展](../research/map.md#symbols)

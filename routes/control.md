@@ -136,3 +136,7 @@ Ferudun 表 1 把 $(3,4)$ 列为未决。Zeping Hao，[*Failure of static output
 </details>
 
 **核查日 2026-12-18。** 按题名、`static output feedback / generic stabilizability / delay / correction / withdrawn` 查版本页、出版页及 12 月 [eess.SY](https://arxiv.org/list/eess.SY/2026-12?show=2000)、[math.OC](https://arxiv.org/list/math.OC/2026-12?show=2000)（只取截至当日的提交）。未见上述三份 2026 研究预印本的正式刊本、撤回或另列勘误；题单的正负号差异是另文指出和本地复算所得。把 $(3,4)$ 从「10 月表中待解」改记为「已有否定预印本，证书复算通过」。完整分类、如 $(2,9)$ 与 $(5,5)$ 的状态仍待追查。下次先查有无新稿，再把光标的恒定晚报改成逐帧变化，检验差分第一步在哪里失效。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#readings) · [查研究进展](../research/map.md#readings)

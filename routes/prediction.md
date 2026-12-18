@@ -49,3 +49,7 @@
 **另一个入口：换一块没有矩形保证的屏。** 只剩六个按钮，厂家列出了全部可能的亮灭图。若提前排好一张优先表，每次拿第一条能用的摘要，能否和灵活地选一样省？会读缺格的 0/1 表、比较子集，就可[手拆一份新稿的反例](../research/evidence/prediction-stable.md#six)；没有必要先学概率界。最后再读[新版本改了什么](../research/evidence/prediction-stable.md#versions)。
 
 **回访。** 当初死记也全对，凭什么信最小框？试各说一个理由：一个不依赖怎么抽样，另一个少了独立抽样就不行。选这块屏是因为同一张图能检验两件事；只练把已知亮灭分开，会漏掉第二件。[出处与取舍](../research/cases/prediction.md)
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#records) · [查研究进展](../research/map.md#records)

@@ -123,3 +123,7 @@ $$
 </details>
 
 **隔天回看**：把“单红局不合法”和“每个输入只需大概率判对”分开讲。再问一般全布尔函数的指数能否压到 2。若打算只把最后的 $0.5148$ 磨得更精，先去[研究卡](../research/cases/queries.md)看看这个办法究竟在哪一步损失了什么。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#table) · [查研究进展](../research/map.md#table)

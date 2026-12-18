@@ -75,3 +75,7 @@ $$
 **隔天回看。** 若把每张纸最后报的圆周都多写 $0.01$，纸与纸的距离不变，刚才哪句话失效了？不记三个公式也能回答，就可以先停。若卡在分母运算，重回两张纸，直接在数线上比较 $1/9$ 和两个和。
 
 **再往下走。** 留在同一个圆上：用[有限等比和及积分](../research/evidence/series-check.md#bounds)还清开场借的事实；把 $d+4/d$ 里的除数再改一层，试[固定纸张、逐层夹逼](../research/evidence/series-check.md#depth)。有了两种花力气的地方，再问[七步花在多写一项还是多改一层](../research/evidence/series-check.md#budget)。七步保留了两者的取舍，删去了大数的成本和预算增大时的极限。它是一次实际复算，不是真实学习反馈。
+
+---
+
+[另选一道题](../LEARNING.md#choose) · [这组题的先修与回访](../research/trials.md#limit) · [查研究进展](../research/map.md#limit)
