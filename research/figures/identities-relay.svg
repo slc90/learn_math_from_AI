@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="182" viewBox="0 0 552 182" role="img" aria-labelledby="title desc">
+  <title id="title">受同一开关控制的两个触点</title>
+  <desc id="desc">从左端先过 x，接着分成两路，上路仍由 x 控制，下路由独立的 y 控制，两路合到右端。</desc>
+  <rect width="552" height="182" rx="18" fill="#faf7ef"/>
+  <g fill="none" stroke="#33465c" stroke-width="3" stroke-linejoin="round">
+    <path d="M46 91H103 M155 91H225V46H303 M355 46H430V91H506 M225 91V140H303 M355 140H430V91"/>
+    <g fill="#33465c"><circle cx="46" cy="91" r="4"/><circle cx="225" cy="91" r="4"/><circle cx="430" cy="91" r="4"/><circle cx="506" cy="91" r="4"/></g>
+    <g stroke="#146d76" fill="#fff">
+      <path d="M103 91l47 -19M303 46l47 -19"/>
+      <circle cx="103" cy="91" r="5"/><circle cx="155" cy="91" r="5"/><circle cx="303" cy="46" r="5"/><circle cx="355" cy="46" r="5"/>
+    </g>
+    <g stroke="#aa5325" fill="#fff"><path d="M303 140l47 -19"/><circle cx="303" cy="140" r="5"/><circle cx="355" cy="140" r="5"/></g>
+  </g>
+  <g font-family="Georgia, serif" font-size="24" font-style="italic" text-anchor="middle" fill="#146d76"><text x="130" y="120">x</text><text x="330" y="75">x</text><text fill="#aa5325" x="330" y="166">y</text></g>
+  <g font-family="sans-serif" font-size="15" fill="#33465c"><text x="16" y="97">左</text><text x="521" y="97">右</text></g>
+</svg>
