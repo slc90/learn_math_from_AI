@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 904 416" role="img" aria-labelledby="title desc">
+  <title id="title">哪些评分还让同一张量子表获胜？</title>
+  <desc id="desc">在两种单边加分的系数 r,s 平面内，四个半平面围成绝对值之和不大于一的菱形。内部唯一，边界有预填牌并列，外部有牌超过它。</desc>
+  <rect width="904" height="416" rx="16" fill="#fcfaf4"/>
+  <g font-family="'Segoe UI','Noto Sans CJK SC','Microsoft YaHei',sans-serif" fill="#203745">
+    <path d="M235 66 379 210 235 354 91 210Z" fill="#d5eee6"/>
+    <path d="M42 210H454 M235 389V30" fill="none" stroke="#6b8590" stroke-width="1.5"/>
+    <path d="M456 210l-10 -5v10Z M235 26l-5 10h10Z" fill="#6b8590"/>
+    <path d="M235 66 379 210 235 354 91 210Z" fill="none" stroke="#a55031" stroke-width="3.5"/>
+    <g font-size="18" text-anchor="middle">
+      <text x="468" y="216" font-style="italic">r</text><text x="250" y="31" font-style="italic">s</text>
+      <text x="235" y="201">0</text><text x="418" y="186">J + H</text><text x="57" y="240">J − H</text>
+      <text x="278" y="56">J + K</text><text x="278" y="374">J − K</text>
+      <text transform="translate(324 127) rotate(45)" fill="#974128">r + s = 1</text>
+      <text transform="translate(324 308) rotate(-45)" fill="#974128">r − s = 1</text>
+    </g>
+    <g fill="#a55031"><circle cx="235" cy="66" r="5"/><circle cx="235" cy="354" r="5"/><circle cx="379" cy="210" r="6"/><circle cx="91" cy="210" r="5"/></g>
+    <circle cx="307" cy="210" r="6" fill="#106e62"/>
+    <path d="M409 204l12 12m0 -12-12 12" stroke="#73518e" stroke-width="3"/>
+    <path d="M493 55V361" stroke="#c2cdc8"/>
+    <text x="522" y="69" font-size="23" font-weight="600">分数 J + rH + sK</text>
+    <text x="522" y="104" font-size="17">沿横轴走，固定 s = 0</text>
+    <circle cx="535" cy="150" r="6" fill="#106e62"/>
+    <circle cx="535" cy="219" r="6" fill="#a55031"/>
+    <path d="M529 282l12 12m0 -12-12 12" stroke="#73518e" stroke-width="3"/>
+    <g font-size="19">
+      <text x="556" y="157">r = 1/2　目标表独胜</text>
+      <text x="556" y="226">r = 1　两种预填牌也拿满分</text>
+      <text x="556" y="295">r = 5/4　全正号牌已能超过它</text>
+    </g>
+    <text x="522" y="362" font-size="16" fill="#50666c">图中一点是一种计分法，不是一次读数。</text>
+  </g>
+</svg>
