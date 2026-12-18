@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="710" height="320" viewBox="0 0 710 320" role="img" aria-labelledby="title desc">
+  <title id="title">两张闭绳图：三次扭转和分三区的十次扭转</title>
+  <desc id="desc">左边两股绳连续交叉三次，圆圈标出中间一次。右边自左至右有五、一、四个交叉。每个斜交处不断的线在上。</desc>
+  <rect width="710" height="320" rx="18" fill="#f6f7ee"/>
+  <defs>
+    <g id="twist" fill="none" stroke="#216462" stroke-width="6" stroke-linecap="round">
+      <path d="M0 0 C0 15 44 25 44 40"/>
+      <path d="M44 0 C44 15 0 25 0 40" stroke="#f6f7ee" stroke-width="15"/>
+      <path d="M44 0 C44 15 0 25 0 40"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#216462" stroke-width="6" stroke-linecap="round">
+    <path d="M113 85 C113 23 43 23 43 85 V205 C43 267 113 267 113 205 M157 85 C157 23 227 23 227 85 V205 C227 267 157 267 157 205"/>
+    <path d="M359 45 Q359 20 384 20 H616 Q641 20 641 45 V65 M359 245 Q359 270 384 270 H616 Q641 270 641 245 V225"/>
+    <path d="M403 45 C403 19 478 19 478 53 V125 M403 245 C403 271 478 271 478 237 V165 M522 125 V53 C522 19 597 19 597 65 M522 165 V237 C522 271 597 271 597 225"/>
+  </g>
+  <use xlink:href="#twist" x="113" y="85"/><use xlink:href="#twist" x="113" y="125"/><use xlink:href="#twist" x="113" y="165"/>
+  <circle cx="135" cy="145" r="18" fill="none" stroke="#a35a31" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <path d="M281 42 V265" stroke="#bdcec5" stroke-width="2"/>
+  <use xlink:href="#twist" x="359" y="45"/><use xlink:href="#twist" x="359" y="85"/><use xlink:href="#twist" x="359" y="125"/><use xlink:href="#twist" x="359" y="165"/><use xlink:href="#twist" x="359" y="205"/>
+  <use xlink:href="#twist" x="478" y="125"/>
+  <use xlink:href="#twist" x="597" y="65"/><use xlink:href="#twist" x="597" y="105"/><use xlink:href="#twist" x="597" y="145"/><use xlink:href="#twist" x="597" y="185"/>
+  <g font-family="sans-serif" font-size="23" text-anchor="middle" fill="#21474e" font-weight="bold">
+    <text x="135" y="301">3</text><text x="381" y="301">5</text><text x="500" y="301">1</text><text x="619" y="301">4</text>
+  </g>
+</svg>
