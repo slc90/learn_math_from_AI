@@ -17,4 +17,4 @@ $ ceil(5/2) + 3 ceil(3/2) = 9 > 8 $
 
 #text(fill: accent, weight: "bold")[再想一步]　要排除所有走法，为什么知道每块地接多少座桥就够了？如果要保证能走完呢？
 #v(1fr)
-#text(size: 8pt)[据 Euler，E53，§§3–8 改写 · 非原文翻译]
+#text(size: 8pt)[据 Euler，E53，§§3–9 改写 · 非原文翻译]
