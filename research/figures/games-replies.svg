@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="438" viewBox="0 0 940 438" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">猜同异：输家换面会转圈，随机出正的保底分在二分之一处最高</title>
+  <desc id="desc">左图每格先甲后乙。正正、正反、反反、反正依次由输家换面，最后回到正正。右图横轴是甲出正的概率，乙出正和出反时甲的期望分分别为二倍概率减一、一减二倍概率。两线的较低者最高为零。</desc>
+  <defs>
+    <marker id="endA" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 0,8 2,4Z" fill="#007067"/></marker>
+    <marker id="endB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 0,8 2,4Z" fill="#ab471c"/></marker>
+    <style>
+      text{font-family:"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;fill:#172e43;font-size:18px;text-anchor:middle}
+      .heading{font-size:23px;font-weight:700}.small{font-size:16px;fill:#41596a}.state{font-size:24px;font-weight:700}
+      .a{fill:#007067;font-weight:600}.b{fill:#ab471c;font-weight:600}
+    </style>
+  </defs>
+  <rect width="940" height="438" rx="20" fill="#f6f8fa"/>
+  <rect x="13" y="13" width="421" height="412" rx="14" fill="#fff"/>
+  <rect x="447" y="13" width="480" height="412" rx="14" fill="#fff"/>
+  <text x="224" y="51" class="heading">每次只让输家换面</text>
+  <text x="224" y="79" class="small">每格左边是甲，右边是乙</text>
+  <g fill="#fff2e8" stroke="#edb890" stroke-width="1.5">
+    <rect x="55" y="124" width="115" height="66" rx="13"/>
+    <rect x="278" y="284" width="115" height="66" rx="13"/>
+  </g>
+  <g fill="#e3f5f2" stroke="#91cfc6" stroke-width="1.5">
+    <rect x="278" y="124" width="115" height="66" rx="13"/>
+    <rect x="55" y="284" width="115" height="66" rx="13"/>
+  </g>
+  <text x="112" y="166" class="state">正　正</text>
+  <text x="336" y="166" class="state">正　反</text>
+  <text x="336" y="326" class="state">反　反</text>
+  <text x="112" y="326" class="state">反　正</text>
+  <g fill="none" stroke-width="3">
+    <path d="M180 157H267" stroke="#ab471c" marker-end="url(#endB)"/>
+    <path d="M336 199V273" stroke="#007067" marker-end="url(#endA)"/>
+    <path d="M268 317H181" stroke="#ab471c" marker-end="url(#endB)"/>
+    <path d="M112 275V201" stroke="#007067" marker-end="url(#endA)"/>
+  </g>
+  <text x="224" y="140" class="b">乙换</text>
+  <text x="372" y="244" class="a">甲换</text>
+  <text x="224" y="347" class="b">乙换</text>
+  <text x="76" y="244" class="a">甲换</text>
+  <text x="224" y="399" class="small">四种确定搭配，没有一种能停住。</text>
+  <text x="687" y="51" class="heading">改选甲出正的概率</text>
+  <text x="687" y="79" class="small">纵轴：甲每轮的期望得分</text>
+  <g fill="none" stroke="#cbd8e1" stroke-width="1.4">
+    <path d="M526 124H864M526 224H864M526 324H864M526 124V324"/>
+    <path d="M695 124V324M864 124V324" stroke-dasharray="5 5"/>
+  </g>
+  <text x="498" y="130">+1</text><text x="498" y="230">0</text><text x="498" y="330">−1</text>
+  <text x="526" y="352">0</text><text x="695" y="352">1/2</text><text x="864" y="352">1</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M526 124L864 324" stroke="#ab471c" stroke-width="3" stroke-dasharray="7 6"/>
+    <path d="M526 324L864 124" stroke="#007067" stroke-width="3"/>
+    <path d="M526 324L695 224 864 324" stroke="#172e43" stroke-width="6"/>
+  </g>
+  <text x="586" y="120" class="b">乙出反</text>
+  <text x="804" y="120" class="a">乙出正</text>
+  <circle cx="695" cy="224" r="7" fill="#172e43" stroke="#fff" stroke-width="2"/>
+  <text x="695" y="273" style="font-weight:600">保底分</text>
+  <text x="687" y="399" class="small">取两条线较低的一条，最高点是 0。</text>
+</svg>
