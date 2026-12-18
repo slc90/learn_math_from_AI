@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="872" height="432" viewBox="0 0 872 432" role="img" aria-labelledby="name desc">
+  <title id="name">双圆盘去一个点和 Hartogs 三角域的半径图</title>
+  <desc id="desc">横轴是第一个复数的模，纵轴是第二个复数的模。左图为两模都小于一、去掉原点的方形，右图仅在对角线上方。固定横坐标三分之一，左边纵坐标从零开始，右边必须严格大于三分之一。两图上端都不含一。</desc>
+  <rect width="872" height="432" rx="15" fill="#faf9f5"/>
+  <g font-family="system-ui, 'Microsoft YaHei', sans-serif" fill="#213b51" font-size="18">
+    <g text-anchor="middle" font-size="21" font-weight="600">
+      <text x="222" y="34">甲 · 只去原点</text>
+      <text x="648" y="34">乙 · 只留斜线上方</text>
+    </g>
+    <g transform="translate(84 340)">
+      <path d="M0 0V-276H276V0Z" fill="#d9ede9"/>
+      <path d="M0 -276H276V0" stroke="#325e75" stroke-width="2.4" stroke-dasharray="7 5" fill="none"/>
+      <path d="M0 -276V0H276" stroke="#325e75" stroke-width="3.2" fill="none"/>
+      <path d="M92 -276V0" stroke="#b53b26" stroke-width="4"/>
+      <circle r="6" stroke="#325e75" fill="#faf9f5" stroke-width="3"/>
+      <circle cx="92" r="5.5" fill="#b53b26"/>
+      <circle cx="92" cy="-276" r="5.5" fill="#faf9f5" stroke="#b53b26" stroke-width="3"/>
+      <text x="-24" y="6">0</text><text x="-24" y="-270">1</text>
+      <text x="-50" y="-139">|z₂|</text><text x="78" y="26" fill="#9c331c">1/3</text>
+      <text x="270" y="26">1</text><text x="294" y="6">|z₁|</text>
+    </g>
+    <g transform="translate(510 340)">
+      <path d="M0 0V-276H276Z" fill="#d9ede9"/>
+      <path d="M0 0H276M0 -92H92V0" stroke="#9eaaa9" stroke-width="1.7" fill="none"/>
+      <path d="M0 -276H276L0 0" stroke="#325e75" stroke-width="2.4" stroke-dasharray="7 5" fill="none"/>
+      <path d="M0 -276V0" stroke="#325e75" stroke-width="3.2"/>
+      <path d="M92 -276V-92" stroke="#b53b26" stroke-width="4"/>
+      <circle r="6" stroke="#325e75" fill="#faf9f5" stroke-width="3"/>
+      <circle cx="92" cy="-92" r="5.5" fill="#faf9f5" stroke="#b53b26" stroke-width="3"/>
+      <circle cx="92" cy="-276" r="5.5" fill="#faf9f5" stroke="#b53b26" stroke-width="3"/>
+      <text x="-24" y="6">0</text><text x="-24" y="-270">1</text>
+      <text x="-50" y="-139">|z₂|</text><text x="78" y="26" fill="#9c331c">1/3</text>
+      <text x="-37" y="-86" fill="#9c331c">1/3</text>
+      <text x="270" y="26">1</text><text x="294" y="6">|z₁|</text>
+    </g>
+    <text x="436" y="407" text-anchor="middle" font-size="17">红线：固定 z₁ = 1/3 后，z₂ 可取的半径。空心点和蓝色虚线不取。</text>
+  </g>
+</svg>
