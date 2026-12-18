@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 314" width="810" height="314" role="img" aria-labelledby="title desc">
+  <title id="title">位置窗不动，动量窗旋转九十度</title>
+  <desc id="desc">三个小方格图使用同一比例。位置窗沿一号、二号方向宽二、高四，甲动量窗宽二、高六，乙动量窗宽六、高二。</desc>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 30V0H30" fill="none" stroke="#93a3af" stroke-width="1.2"/>
+    </pattern>
+    <g id="axes">
+      <rect x="-90" y="-90" width="180" height="180" fill="url(#grid)" stroke="#b1bdc9"/>
+      <path d="M-102 0H103m-6 -4 6 4 -6 4M0 102V-103m-4 6 4 -6 4 6" fill="none" stroke="#496071" stroke-width="1.6"/>
+      <circle r="3" fill="#243d51"/>
+    </g>
+  </defs>
+  <rect width="810" height="314" rx="16" fill="#faf9f4"/>
+  <g font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="19" fill="#243d51" text-anchor="middle">
+    <text x="135" y="32" font-weight="bold">位置窗 K</text>
+    <text x="405" y="32" font-weight="bold">甲 · 动量窗</text>
+    <text x="675" y="32" font-weight="bold">乙 · 动量窗</text>
+    <g transform="translate(135 162)">
+      <rect x="-30" y="-60" width="60" height="120" fill="#b6e0d7"/>
+      <use href="#axes"/>
+      <rect x="-30" y="-60" width="60" height="120" fill="none" stroke="#006754" stroke-width="3"/>
+      <text x="118" y="6">q₁</text><text x="18" y="-102">q₂</text>
+      <text y="131" fill="#006754">2 × 4</text>
+    </g>
+    <g transform="translate(405 162)">
+      <rect x="-30" y="-90" width="60" height="180" fill="#ffddbc"/>
+      <use href="#axes"/>
+      <rect x="-30" y="-90" width="60" height="180" fill="none" stroke="#a84a11" stroke-width="3"/>
+      <text x="118" y="6">p₁</text><text x="18" y="-102">p₂</text>
+      <text y="131" fill="#a84a11">2 × 6</text>
+    </g>
+    <g transform="translate(675 162)">
+      <rect x="-90" y="-30" width="180" height="60" fill="#ffddbc"/>
+      <use href="#axes"/>
+      <rect x="-90" y="-30" width="180" height="60" fill="none" stroke="#a84a11" stroke-width="3"/>
+      <text x="118" y="6">p₁</text><text x="18" y="-102">p₂</text>
+      <text y="131" fill="#a84a11">6 × 2</text>
+    </g>
+  </g>
+</svg>

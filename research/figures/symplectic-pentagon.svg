@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="355" viewBox="0 0 750 355" role="img" aria-labelledby="name desc">
+ <title id="name">五边形的位置窗和动量窗</title>
+ <desc id="desc">左图三条着色边分别是十二、四零、三四，A、B、C 在这些边上。右图顺时针旋转九十度；标出正、反向两个下界用到的四个向量端点。星号是内部点。</desc>
+ <rect width="750" height="355" rx="14" fill="#faf9f4"/>
+ <g stroke-linejoin="round" stroke-width="2.5">
+   <path d="M292 159 211.846 48.677 82.154 90.816 82.154 227.184 211.846 269.323Z" fill="#e1efea" stroke="#91aba7"/>
+   <path d="M211.846 48.677 82.154 90.816 M82.154 227.184 211.846 269.323 292 159" fill="none" stroke="#006754" stroke-width="5"/>
+   <path d="M147 69.746 243.908 225.194 185.908 260.895Z" fill="none" stroke="#006754" stroke-dasharray="7 5"/>
+   <g fill="#006754" stroke="#faf9f4">
+    <circle cx="147" cy="69.746" r="6"/><circle cx="243.908" cy="225.194" r="6"/><circle cx="185.908" cy="260.895" r="6"/>
+   </g>
+   <path d="M560 275 670.323 194.846 628.184 65.154 491.816 65.154 449.677 194.846Z" fill="#ffead4" stroke="#a84a11"/>
+   <path d="M491.816 65.154 560 275 M449.677 194.846 602.139 145.308" stroke="#bc8657" stroke-dasharray="6 4"/>
+   <g fill="#a84a11" stroke="#faf9f4"><circle cx="491.816" cy="65.154" r="6"/><circle cx="560" cy="275" r="6"/><circle cx="449.677" cy="194.846" r="6"/><circle cx="602.139" cy="145.308" r="6"/></g>
+ </g>
+ <g fill="#243d51" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="19" text-anchor="middle">
+   <text x="316" y="165">v₀</text><text x="218" y="32">v₁</text><text x="62" y="82">v₂</text><text x="62" y="237">v₃</text><text x="215" y="295">v₄</text>
+   <text x="560" y="300">w₀</text><text x="697" y="202">w₁</text><text x="634" y="46">w₂</text><text x="486" y="46">w₃</text><text x="423" y="202">w₄</text>
+   <g fill="#006754" font-weight="bold"><text x="140" y="51">A</text><text x="263" y="243">B</text><text x="175" y="285">C</text><text x="178" y="332">位置 q · 三处接触</text></g>
+   <g fill="#a84a11" font-weight="bold"><text x="625" y="149">w*</text><text x="560" y="332">动量 p · 检验用的点</text></g>
+ </g>
+</svg>
