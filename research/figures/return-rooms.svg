@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="222" viewBox="0 0 800 222" role="img" aria-labelledby="t d">
+  <title id="t">两间方屋，门开在哪里？</title>
+  <desc id="d">每张板由左右两个三乘三正方形和隔开它们的一条长二宽一的横廊组成。甲的廊在中间一行，乙的廊在第一行。</desc>
+  <defs>
+    <g id="room" stroke="#2e4b59" stroke-width="1.7" fill="#fffdf6">
+      <path d="M0 0H126V126H0Z"/>
+      <path d="M0 42H126 M0 84H126 M42 0V126 M84 0V126" fill="none"/>
+    </g>
+    <g id="passage" stroke="#2e4b59" stroke-width="1.7" fill="#fffdf6">
+      <path d="M126 0H210V42H126Z M168 0V42"/>
+    </g>
+  </defs>
+  <rect width="800" height="222" rx="16" fill="#f3f0e9"/>
+  <g text-anchor="middle" fill="#284452" font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="18" font-weight="bold">
+    <text x="204" y="37">甲 · 中间一排</text><text x="596" y="37">乙 · 最上一排</text>
+  </g>
+  <g transform="translate(36 62)"><use href="#room"/><use href="#room" x="210"/><use href="#passage" y="42"/></g>
+  <g transform="translate(428 62)"><use href="#room"/><use href="#room" x="210"/><use href="#passage"/></g>
+</svg>

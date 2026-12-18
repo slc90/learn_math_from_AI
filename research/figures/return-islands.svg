@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="224" viewBox="0 0 760 224" role="img" aria-labelledby="t d">
+  <title id="t">三张桥图，六块陆地</title>
+  <desc id="d">甲沿着 A B C D E F A 有六座桥；乙是 A B C 与 D E F 两个分开的三角；丙在乙的 C D 间添了两座不同的桥。</desc>
+  <rect width="760" height="224" rx="16" fill="#eaf2f3"/>
+  <defs>
+    <g id="lands" fill="#fffdf6" stroke="#356960" stroke-width="1.6">
+      <circle cx="34" cy="86" r="17"/><circle cx="34" cy="174" r="17"/><circle cx="86" cy="130" r="17"/>
+      <circle cx="162" cy="130" r="17"/><circle cx="214" cy="174" r="17"/><circle cx="214" cy="86" r="17"/>
+      <g stroke="none" fill="#173e38" font-family="sans-serif" font-size="18" text-anchor="middle">
+        <text x="34" y="92">A</text><text x="34" y="180">B</text><text x="86" y="136">C</text>
+        <text x="162" y="136">D</text><text x="214" y="180">E</text><text x="214" y="92">F</text>
+      </g>
+    </g>
+    <path id="rings" d="M34 86V174L86 130Z M214 86V174L162 130Z"/>
+  </defs>
+  <g fill="none" stroke="#87532f" stroke-width="4" stroke-linecap="round">
+    <g transform="translate(5)"><path d="M34 86V174L86 130H162L214 174V86Z"/><use href="#lands"/></g>
+    <g transform="translate(256)"><use href="#rings"/><use href="#lands"/></g>
+    <g transform="translate(507)"><use href="#rings"/><path d="M86 130Q124 99 162 130 M86 130Q124 161 162 130"/><use href="#lands"/></g>
+  </g>
+  <g text-anchor="middle" fill="#284452" font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="19" font-weight="bold">
+    <text x="129" y="39">甲</text><text x="380" y="39">乙</text><text x="631" y="39">丙</text>
+  </g>
+  <path d="M254 34V191 M506 34V191" stroke="#b8cccf" stroke-dasharray="4 5"/>
+</svg>
