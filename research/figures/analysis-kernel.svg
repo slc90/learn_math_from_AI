@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="534" viewBox="0 0 960 534" role="img" aria-labelledby="title desc">
+  <title id="title">测点之间能藏下多大一片坡？</title>
+  <desc id="desc">内隙左右测点都要接平，端隙只接一头。下方拿掉内隙中央三分之一。即使只算留下的两翼，按真实间距做出的实线仍比虚线多一块面积。</desc>
+  <rect width="960" height="534" rx="18" fill="#faf8f1"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" fill="#213f4d">
+    <g font-weight="bold" font-size="21"><text x="40" y="41">内隙 · 两头都得接平</text><text x="516" y="41">端隙 · 只须接平一头</text></g>
+    <path d="M480 26v184 M36 229H924" stroke="#d5d5c9"/>
+    <path d="M64 166Q110 166 156 126Q248 46 340 126Q386 166 432 166Z" fill="#c4e6da"/>
+    <path d="M64 166Q110 166 156 126Q248 46 340 126Q386 166 432 166" fill="none" stroke="#126955" stroke-width="3.5"/>
+    <path d="M548 166Q622 166 696 119Q770 72 844 72H902V166Z" fill="#fae0bd"/>
+    <path d="M548 166Q622 166 696 119Q770 72 844 72H902" fill="none" stroke="#ae5129" stroke-width="3.5"/>
+    <g stroke="#748681" stroke-width="1.5" stroke-dasharray="4 4"><path d="M156 126V166M340 126V166M696 119V166M844 72V166"/></g>
+    <g stroke="#213f4d" stroke-width="2"><path d="M48 166H448M532 166H918"/></g>
+    <g fill="#213f4d"><circle cx="64" cy="166" r="5"/><circle cx="432" cy="166" r="5"/><circle cx="548" cy="166" r="5"/></g>
+    <g text-anchor="middle"><text x="110" y="197">加速</text><text x="248" y="197">减速，再向下</text><text x="386" y="197">刹住</text><text x="622" y="197">加速</text><text x="770" y="197">减速</text><text x="880" y="197">封顶</text></g>
+    <text x="40" y="270" font-size="21" font-weight="bold">中间挖空，余下的两段都贴着测点</text>
+    <path d="M536 265h42" stroke="#126955" stroke-width="3" stroke-dasharray="7 4"/><text x="589" y="270" font-size="17">只按余长做丘</text>
+    <path d="M738 265h42" stroke="#ae5129" stroke-width="3"/><text x="791" y="270" font-size="17">按点距做丘</text>
+    <rect x="380" y="300" width="200" height="151" fill="#e6e6de"/>
+    <path d="M180 450Q255 450 330 393.75Q355 375 380 362.5V450Z M780 450Q705 450 630 393.75Q605 375 580 362.5V450Z" fill="#edaa6e"/>
+    <path d="M180 450Q230 450 280 425Q330 400 380 400V450Z M780 450Q730 450 680 425Q630 400 580 400V450Z" fill="#c4e6da"/>
+    <path d="M180 450Q255 450 330 393.75Q480 281.25 630 393.75Q705 450 780 450" fill="none" stroke="#ae5129" stroke-width="3.5"/>
+    <path d="M180 450Q230 450 280 425Q330 400 380 400H580Q630 400 680 425Q730 450 780 450" fill="none" stroke="#126955" stroke-width="3" stroke-dasharray="7 4"/>
+    <path d="M180 450H380M580 450H780" stroke="#213f4d" stroke-width="4"/>
+    <circle cx="180" cy="450" r="5"/><circle cx="780" cy="450" r="5"/>
+    <path d="M107 361H240L359 394" fill="none" stroke="#ae5129" stroke-width="1.6"/><circle cx="359" cy="394" r="3.5" fill="#ae5129"/>
+    <text x="102" y="349" fill="#94401c">多付的面积</text>
+    <g text-anchor="middle"><text x="280" y="483">留下 m / 2</text><text x="480" y="483">这段不计面积</text><text x="680" y="483">留下 m / 2</text></g>
+    <text x="480" y="517" text-anchor="middle" font-size="15" fill="#576965">黑点是测点。上排两图各自缩放；下图两条曲线使用同一把尺。</text>
+  </g>
+</svg>
