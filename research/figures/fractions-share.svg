@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" width="860" height="260" role="img" aria-labelledby="t d" xml:lang="zh-CN">
+  <title id="t">两张饼的十六个八分之一怎样分给十三人</title>
+  <desc id="d">第一张八格和第二张前五格直接分掉。余下相连的两格合并为四分之一，横分成十三条；最后一格同样分成十三条。每人取蓝绿色的一格以及橙色和紫色各一条。</desc>
+  <rect width="860" height="260" rx="14" fill="#fbf9f2"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#17374a" font-size="18">
+    <text x="221" y="33">第一张 · 八格</text><text x="639" y="33">第二张 · 五格，另余三格</text>
+    <g stroke="#244755" stroke-width="1.5">
+      <rect x="29" y="55" width="384" height="117" fill="#abdcd4"/>
+      <rect x="447" y="55" width="240" height="117" fill="#abdcd4"/>
+      <rect x="687" y="55" width="96" height="117" fill="#f4c07d"/>
+      <rect x="783" y="55" width="48" height="117" fill="#cbbbe0"/>
+      <path d="M77 55v117 M125 55v117 M173 55v117 M221 55v117 M269 55v117 M317 55v117 M365 55v117 M495 55v117 M543 55v117 M591 55v117 M639 55v117"/>
+      <path stroke-width="1" d="M687 64h144 M687 73h144 M687 82h144 M687 91h144 M687 100h144 M687 109h144 M687 118h144 M687 127h144 M687 136h144 M687 145h144 M687 154h144 M687 163h144"/>
+      <path d="M29 182v6h658v-6 M735 177v11l-56 28h-23 M807 177v37" fill="none"/>
+    </g>
+    <text x="323" y="224" font-size="20">13 格 · 每人取 1 格，得 1/8</text>
+    <text x="580" y="222" fill="#7e4615">每人一条 1/52</text>
+    <text x="777" y="240" fill="#5c3989">每人一条 1/104</text>
+  </g>
+</svg>
