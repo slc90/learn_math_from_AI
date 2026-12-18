@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 356" width="984" height="356" role="img" aria-labelledby="title desc" lang="zh-CN">
+  <title id="title">同一棵三张牌的询问树，先知道 A 和先知道 B 的效果不同</title>
+  <desc id="desc">先问 A，若为 0 就问 B，否则问 C。左图四个叶子都深二；中央图固定 A 为零，剩下两个叶子都深一。右图固定 B 为零，三个叶子分别深一、二、二，最大深度仍是二。边上的数字是答案，方框内数字是最终输出。</desc>
+  <style>
+    text { font-family: 'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',sans-serif; fill:#182e42; font-size:17px; text-anchor:middle }
+    .head { font-size:20px; font-weight:600 }
+    .edge { stroke:#8799a2; stroke-width:2.1; fill:none }
+    .node { fill:#d8eee9; stroke:#197165; stroke-width:1.6 }
+    .out { fill:#f8ebce; stroke:#a26a1a; stroke-width:1.6 }
+    .val { font-size:15px; fill:#566877 }
+    .end { font-size:16px; fill:#375266 }
+    .letter { font-weight:600 }
+  </style>
+  <rect width="984" height="356" rx="15" fill="#f6f8f9"/>
+  <path d="M328 19V299M656 19V299M24 311H960" stroke="#c6d5db" stroke-width="1.4"/>
+  <g transform="translate(164 0)">
+    <text class="head" y="33">原来的问法</text>
+    <path class="edge" d="M0 78L-74 150L-112 222M0 78L74 150L112 222M-74 150L-36 222M74 150L36 222"/>
+    <g class="val"><text class="val" x="-47" y="108">0</text><text class="val" x="47" y="108">1</text>
+    <text class="val" x="-106" y="187">0</text><text class="val" x="-42" y="187">1</text><text class="val" x="42" y="187">0</text><text class="val" x="106" y="187">1</text></g>
+    <g class="node"><circle cy="78" r="21"/><circle cx="-74" cy="150" r="21"/><circle cx="74" cy="150" r="21"/></g>
+    <text class="letter" y="84">A</text><text class="letter" x="-74" y="156">B</text><text class="letter" x="74" y="156">C</text>
+    <g class="out"><rect x="-132" y="205" width="40" height="34" rx="4"/><rect x="-56" y="205" width="40" height="34" rx="4"/><rect x="16" y="205" width="40" height="34" rx="4"/><rect x="92" y="205" width="40" height="34" rx="4"/></g>
+    <text x="-112" y="228">0</text><text x="-36" y="228">1</text><text x="36" y="228">0</text><text x="112" y="228">1</text>
+    <text class="end" y="269">叶深 2、2、2、2</text><text y="294">最深 2　权重 4b²</text>
+  </g>
+  <g transform="translate(492 0)">
+    <text class="head" y="33">已知 A = 0</text>
+    <path class="edge" d="M-63 150L0 78L63 150"/>
+    <text class="val" x="-44" y="108">0</text><text class="val" x="44" y="108">1</text>
+    <circle class="node" cy="78" r="21"/><text class="letter" y="84">B</text>
+    <g class="out"><rect x="-83" y="133" width="40" height="34" rx="4"/><rect x="43" y="133" width="40" height="34" rx="4"/></g>
+    <text x="-63" y="156">0</text><text x="63" y="156">1</text>
+    <text class="end" y="269">叶深 1、1</text><text y="294">最深 1　权重 2b</text>
+  </g>
+  <g transform="translate(820 0)">
+    <text class="head" y="33">已知 B = 0</text>
+    <path class="edge" d="M-74 150L0 78L74 150L112 222M74 150L36 222"/>
+    <text class="val" x="-47" y="108">0</text><text class="val" x="47" y="108">1</text>
+    <text class="val" x="42" y="187">0</text><text class="val" x="106" y="187">1</text>
+    <g class="node"><circle cy="78" r="21"/><circle cx="74" cy="150" r="21"/></g>
+    <text class="letter" y="84">A</text><text class="letter" x="74" y="156">C</text>
+    <g class="out"><rect x="-94" y="133" width="40" height="34" rx="4"/><rect x="16" y="205" width="40" height="34" rx="4"/><rect x="92" y="205" width="40" height="34" rx="4"/></g>
+    <text x="-74" y="156">0</text><text x="36" y="228">0</text><text x="112" y="228">1</text>
+    <text class="end" y="269">叶深 1、2、2</text><text y="294">最深 2　权重 b + 2b²</text>
+  </g>
+  <text class="end" x="492" y="340">圆形：要问的牌　　边旁数字：看到的牌面　　方框：报出的答案　　每个深度为 d 的叶子计 b 的 d 次方</text>
+</svg>
