@@ -49,6 +49,7 @@
 - [加倍没丢数，只记奇偶以后呢？](routes/exactness.md)
 - [两点碰成一点，除了重数，还留下了什么？](routes/scheme.md)
 - [两段曲线，哪边先多出一个点？](routes/definable.md)
+- [穿过圆盘一次，升一维后还能认出来吗？](routes/homotopy.md)
 
 </details>
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 226" width="750" height="226" role="img" aria-labelledby="title">
+  <title id="title">黑点出发，三条路径分别为下、斜向左上、右；下、右、上、左；以及右、上再虚线返回</title>
+  <rect width="750" height="226" rx="14" fill="#f9fbfd"/>
+  <g stroke-width="4" stroke-linejoin="round">
+    <path d="M184 40 V160 L64 40 Z" fill="#d7eeea" stroke="#006557"/>
+    <path d="M315 40 V160 H435 V40 Z" fill="#fae5d8" stroke="#a93825"/>
+    <path d="M564 160 H684 V40" fill="none" stroke="#4b5775"/>
+    <path d="M684 40 L564 160" stroke="#7e8baa" stroke-dasharray="6 7"/>
+  </g>
+  <path d="M177 95 l7 14 7 -14z M119 105 l-4 -14 14 4z M119 33 l14 7 -14 7z" fill="#006557"/>
+  <path d="M308 95 l7 14 7 -14z M370 153 l14 7 -14 7z M428 105 l7 -14 7 14z M380 33 l-14 7 14 7z" fill="#a93825"/>
+  <path d="M619 153 l14 7 -14 7z M677 105 l7 -14 7 14z" fill="#4b5775"/>
+  <g fill="#1c2435"><circle cx="184" cy="40" r="6"/><circle cx="315" cy="40" r="6"/><circle cx="564" cy="160" r="6"/></g>
+  <g font-family="sans-serif" font-size="17" text-anchor="middle" fill="#223754">
+    <text x="124" y="202">H · 下、左上、右</text><text x="375" y="202">W · 下、右、上、左</text><text x="624" y="202">R · 右、上（虚线另补）</text>
+  </g>
+</svg>

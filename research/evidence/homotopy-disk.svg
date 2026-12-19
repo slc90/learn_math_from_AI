@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" aria-labelledby="name desc">
+  <title id="name">一条直线穿过圆盘，另一条在盘外</title>
+  <desc id="desc">空间斜视图，直线两端在无穷远接上。左边盘下面的线用虚线；右边整条线在盘外。</desc>
+  <defs>
+    <g id="disk">
+      <ellipse cx="0" cy="0" rx="114" ry="42" fill="#d7eeea" stroke="#006557" stroke-width="4"/>
+      <path d="M-45 -38 Q-36 -40 -24 -41" stroke="#006557" stroke-width="4"/>
+      <path d="M-22 -49 L-40 -39 L-20 -33Z" fill="#006557"/>
+    </g>
+    <g id="line">
+      <path d="M0 -102 V100" stroke="#a93825" stroke-width="4"/>
+      <path d="M-8 -69 L0 -88 L8 -69Z" fill="#a93825"/>
+    </g>
+  </defs>
+  <rect width="760" height="250" fill="#f9fbfd" rx="16"/>
+  <path d="M368 26 V224" stroke="#cdd5df" stroke-width="2"/>
+  <g transform="translate(184 116)">
+    <use href="#line"/><use href="#disk"/>
+    <path d="M0 0 V-65" stroke="#a93825" stroke-width="4"/>
+    <path d="M0 0 V39" stroke="#a93825" stroke-width="3" stroke-dasharray="5 5"/>
+    <circle r="5" fill="#a93825"/>
+  </g>
+  <use href="#disk" x="526" y="116"/>
+  <use href="#line" x="682" y="116"/>
+  <g font-family="sans-serif" font-size="17" text-anchor="middle" fill="#223754">
+    <text x="184" y="238">甲 · 直线过圆心</text>
+    <text x="561" y="238">乙 · 直线移到盘外</text>
+  </g>
+</svg>

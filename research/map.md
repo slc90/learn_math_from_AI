@@ -79,6 +79,7 @@
 | [加倍与奇偶](../routes/exactness.md) | [同调代数](cases/exactness.md)；从整数加倍到连接映射、自由解消与高次 Tor | 19 日核 · Böhmler–Marczinzik 08-10 v1 以五维局部环否掉 2004 年一般猜想，标准分次定理仍在 | 哪一步依赖分次？能否只看一次 Tor？ |
 | [相遇的探头](../routes/scheme.md) | [概形与点簇](cases/scheme.md)；从差商到测试环、平坦族与嵌套点簇的切空间 | 19 日核 · Graffeo–Lella 01-23 v1 → 11-20 v2，区分两层与三层旗标的同时拆分 | 单个切空间何时能排除拆分，何时仍不足？复对例 4.6 的维数项 |
 | [两段有理点名单](../routes/definable.md) | [模型论](cases/definable.md)；分母限额、半代数弧与 o-极小结构 | 19 日核 · 实指数情形已有 2024 刊本；09-17 v1 定理 B 按格式、次数统一，定理 C 给覆盖 | 换语言后，统一常数是否还在？实数投影不等于有理筛 |
+| [穿盘再悬挂](../routes/homotopy.md) | [同伦论](cases/homotopy.md)；从穿盘次数到 Whitehead 平方和第一个稳定茎 | 19 日核 · Cagne 12-04 v1 把 James–Hopf 运算落到格路面积；固定代码另核 | 换掉对角步为什么同得偶数？别把一般面积公式都算进形式化 |
 
 <a id="move"></a>
 

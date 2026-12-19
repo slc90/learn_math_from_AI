@@ -15,7 +15,7 @@
 | 3 数论 | [单位分数](../routes/fractions.md)的限额、[分拆](../routes/number.md)的余数、[长素数间隙](../routes/primes.md)的覆盖；[算术几何](../routes/heights.md)数有理点投影的像；[代数数论](../routes/ideal.md)从非主理想到类群；[模形式与基变换](../routes/modular.md)核对 Hecke 作用及素点 | 已算一例局部基变换，未证明一般自守提升和互反律 |
 | 4 代数与复几何 | [曲面上的直线](../routes/intersections.md)随参数绕圈后是否换位；[双圆盘](../routes/several.md)的孤立缺口能否填；[概形与点簇](../routes/scheme.md)看碰撞保留的方向；[层上同调](../routes/sheaf.md)查局部表达能否拼合 | 只在具体域看函数延拓，不代表一般复流形 |
 | 5 几何 | [剪拼](../routes/geometry.md)、[曲率](../routes/curvature.md)、[凸集覆盖](../routes/convex.md)与[位置和动量的窗口](../routes/symplectic.md)：局部数据能否担保整图，体积能否判嵌入 | 辛容量只做具体凸体；接触几何仍薄 |
-| 6 拓扑 | [邻域与序列](../routes/neighborhoods.md)、[绳结换交叉](../routes/topology.md)、[洞的延续](../routes/persistence.md)、[添一维后消去](../routes/stable.md) | 一般拓扑另有入口；稳定等价只及向量丛小例，不含高阶同伦分类 |
+| 6 拓扑 | [邻域与序列](../routes/neighborhoods.md)、[绳结换交叉](../routes/topology.md)、[洞的延续](../routes/persistence.md)、[添一维后消去](../routes/stable.md)；[同伦论](../routes/homotopy.md)追 Hopf 类升维后剩什么 | 向量丛的稳定消去与球面的稳定同伦是两问；算到首个正稳定茎，不是一般分类 |
 | 7 李理论及推广 | [转盘](../routes/symmetry.md)的权与[异轴旋转](../routes/rotations.md)的括号、矩阵块：何时只乘标量不够 | 非紧群表示未走 |
 | 8 分析 | [求积](../routes/analysis.md)、[测度](../routes/measure.md)、[单叶映射](../routes/complex.md)、[级数修正](../routes/series.md)、[可和法](../routes/averages.md)、[最近点](../routes/spaces.md)、[交换关系的修复](../routes/operators.md)：逐点表现能否给统一保证 | 酉对的提升问题不代表一般算子代数分类 |
 | 9 动力系统 | [带出口的翻倍](../routes/dynamics.md)：存活比例和永不逃逸的集合各怎样变 | 不是一般遍历定理或刚性问题 |
