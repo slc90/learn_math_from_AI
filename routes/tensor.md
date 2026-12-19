@@ -120,6 +120,8 @@ $$
 
 按 OpenAI 的[预印本与证据卡](../research/cases/tensor.md)，即使两种错同时出现，只要表数也满足上面的限制，**最贵的那张**费用除以 n 的下极限仍至少是 $3/2$。不是每张都贵，也没有说三位就能精确做好两份。要读懂这一步，得解释为什么一张大表不能靠几张各有所长的小表拼出来；把切割结果平均一下恰好会在这里出错。
 
+想自己证到哪一步？[让三个人各选一种切法，再把不同方向的片一起数](../research/evidence/tensor-slices.md)。从 64 色开始，分母有界时，连多张表和两种误差都能一起处理。
+
 还想往数论走？[为什么取一次迹，会同时需要两种误差？](../research/evidence/tensor-places.md) 先算五个整数，再看两处素数怎样给同一个矩阵记账。
 
 [看另一个两色反例、分清原稿与后续稿](../research/evidence/tensor-status.md) · [试走记录](../research/trials.md#table) · [研究地图](../research/map.md#table) · [换个问题](../LEARNING.md#choose)
