@@ -107,6 +107,7 @@
 - [海底报涨九格，海面真的升了九格吗](routes/flow.md)
 - [光要穿过一条分界线，从哪里过](routes/light.md)
 - [行星明明只遮一格，挡住了多少光](routes/stars.md)
+- [温度计报了 2 和 6，暗流让水升温多少？](routes/filtering.md)
 
 </details>
 
