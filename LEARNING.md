@@ -94,6 +94,7 @@
 - [两边各看一格，四张小表能共用一副牌吗](routes/quantum.md)
 - [走回原点，为什么还差半格？](routes/variation.md)
 - [只剩三晚，值得拿一晚来修灯吗？](routes/policy.md)
+- [多知道一个价，区间就会变窄吗？](routes/pricing.md)
 
 </details>
 

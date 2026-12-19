@@ -21,7 +21,7 @@
 | 9 动力系统 | [带出口的翻倍](../routes/dynamics.md)：存活比例和永不逃逸的集合各怎样变 | 不是一般遍历定理或刚性问题 |
 | 10 偏微分方程 | [热环与细棒](../routes/heat.md)：换边界会抹掉哪种模式，单点能否看见；[守恒律与激波](../routes/shocks.md)比较弱解和熵解；[随机热方程](../routes/noise.md)查模式叠加能否逐点读 | 标量熵解不等于一般系统的正则性；随机热方程只及加性例 |
 | 11 数学物理 | [磁铁分界](../routes/physics.md)辨计数漏项、[成对测量](../routes/quantum.md)辨经典与量子界、[光路](../routes/light.md)辨驻定与最快；[格点规范场](../routes/gauge.md)看双环的关联；[动理学极限](../routes/kinetic.md)追从粒子到方程的相关 | 格点问题只开了量子场论的一扇窗；不含一般连续极限和引力场方程求解 |
-| 12 概率 | [集卡](../routes/probability.md)看相关、[随机游走](../routes/randomwalk.md)分清首返、重访和等待；[随机分析](../routes/variation.md)比较分割下的二次变差 | 已有布朗运动与符号桥，不涵盖一般半鞅和跳过程 |
+| 12 概率 | [集卡](../routes/probability.md)看相关、[随机游走](../routes/randomwalk.md)分清首返、重访和等待；[随机分析](../routes/variation.md)比较分割下的二次变差；[金融数学](../routes/pricing.md)算离散鞅与复制界 | 已有布朗运动与符号桥，不涵盖一般半鞅和跳过程 |
 | 13 组合 | [接桥路](../routes/bridges.md)、[挪砖](../routes/tiles.md)、[偏序排队](../routes/order.md)：局部改动能否完成或排除整份方案 | 不替代随机图与极值结构 |
 | 14 计算机科学的数学 | [翻牌](../routes/queries.md)比查询成本、[编码](../routes/information.md)比可解码与节省 | 查询次数不等于一般运行时间 |
 | 15 数值分析与科学计算 | [支路更新](../routes/numerics.md)：代回去查残差，区分病态与舍入 | 不是大规模计算的性能测试 |
@@ -54,7 +54,7 @@
 
 - **有落点**：LO、CO、NT；AC、AG、CT、GR、QA、RA、RT；AT、DG、GN、GT、KT、MG、SG；AP、CA、CV、DS、FA、OA；IT、MP、NA、OC、PR、ST。这里 AC 包括多项式与局部环的同调，CV 落在一元与二元，KT 是拓扑侧。IT 是 `cs.IT` 的别名，MP 是 `math-ph` 的别名；反过来 `cs.NA`、`stat.TH` 分别指 NA、ST，不能重复计数。
 - **接或旁**：SP 看热棒的特征模式，尚未独立追谱；HO 看史料与教育旁证。GM 是一般入口，不评分。
-- **目录看不见的空白**：只搜 `math.*` 会错过 `stat.ML`、`eess.IV`、`eess.SP`、`physics.geo-ph`、`astro-ph.EP` 等入口；金融建模亦不能靠硬币博弈补上。
+- **目录看不见的空白**：只搜 `math.*` 会错过 `stat.ML`、`eess.IV`、`eess.SP`、`physics.geo-ph`、`astro-ph.EP` 等入口；金融数学另从离散鞅找证据，不能靠硬币博弈补上。
 
 <a id="changes"></a>
 
