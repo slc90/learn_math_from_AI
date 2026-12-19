@@ -71,6 +71,7 @@
 - [小块都画得清楚，整张地图会重叠吗](routes/complex.md)
 - [只缺一个点，和只剩一个尖角，有什么不同](routes/several.md)
 - [两只旋钮总能调得更接近，就有最好的设置吗](routes/spaces.md)
+- [擦掉第四个坐标，还剩多少点？](routes/heights.md)
 
 </details>
 
