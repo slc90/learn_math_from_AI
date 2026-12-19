@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="213" viewBox="0 0 730 213" role="img" aria-labelledby="t d">
+  <title id="t">同一阶梯，两张编号表</title>
+  <desc id="d">三格阶梯顶行依次填二三、三二，底层都是一。六格阶梯顶行四五六与六五四，第二行二三与三二，末行都是一。</desc>
+  <rect x="1" y="1" width="728" height="211" rx="14" fill="#fcfaf6" stroke="#d6dce5"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#293953">
+    <path d="M314 20V192" stroke="#cbd5de" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="50" y="24" width="46" height="46" rx="0" fill="#e4f4f0" stroke="#086d66" stroke-width="2"/>
+    <text x="73" y="55" font-size="23" fill="#293953">2</text>
+    <rect x="96" y="24" width="46" height="46" rx="0" fill="#ffffff" stroke="#405aa3" stroke-width="2"/>
+    <text x="119" y="55" font-size="23" fill="#293953">3</text>
+    <rect x="50" y="70" width="46" height="46" rx="0" fill="#e4f4f0" stroke="#086d66" stroke-width="2"/>
+    <text x="73" y="101" font-size="23" fill="#293953">1</text>
+    <rect x="184" y="24" width="46" height="46" rx="0" fill="#e4f4f0" stroke="#086d66" stroke-width="2"/>
+    <text x="207" y="55" font-size="23" fill="#293953">3</text>
+    <rect x="230" y="24" width="46" height="46" rx="0" fill="#ffffff" stroke="#405aa3" stroke-width="2"/>
+    <text x="253" y="55" font-size="23" fill="#293953">2</text>
+    <rect x="184" y="70" width="46" height="46" rx="0" fill="#e4f4f0" stroke="#086d66" stroke-width="2"/>
+    <text x="207" y="101" font-size="23" fill="#293953">1</text>
+    <rect x="360" y="24" width="46" height="46" rx="0" fill="#e4f4f0" stroke="#086d66" stroke-width="2"/>
+    <text x="383" y="55" font-size="23" fill="#293953">4</text>
+    <rect x="406" y="24" width="46" height="46" rx="0" fill="#ffffff" stroke="#405aa3" stroke-width="2"/>
+    <text x="429" y="55" font-size="23" fill="#293953">5</text>
+    <rect x="452" y="24" width="46" height="46" rx="0" fill="#ffffff" stroke="#405aa3" stroke-width="2"/>
+    <text x="475" y="55" font-size="23" fill="#293953">6</text>
+    <rect x="360" y="70" width="46" height="46" rx="0" fill="#e4f4f0" stroke="#086d66" stroke-width="2"/>
+    <text x="383" y="101" font-size="23" fill="#293953">2</text>
+    <rect x="406" y="70" width="46" height="46" rx="0" fill="#ffffff" stroke="#405aa3" stroke-width="2"/>
+    <text x="429" y="101" font-size="23" fill="#293953">3</text>
+    <rect x="360" y="116" width="46" height="46" rx="0" fill="#e4f4f0" stroke="#086d66" stroke-width="2"/>
+    <text x="383" y="147" font-size="23" fill="#293953">1</text>
+    <rect x="546" y="24" width="46" height="46" rx="0" fill="#e4f4f0" stroke="#086d66" stroke-width="2"/>
+    <text x="569" y="55" font-size="23" fill="#293953">6</text>
+    <rect x="592" y="24" width="46" height="46" rx="0" fill="#ffffff" stroke="#405aa3" stroke-width="2"/>
+    <text x="615" y="55" font-size="23" fill="#293953">5</text>
+    <rect x="638" y="24" width="46" height="46" rx="0" fill="#ffffff" stroke="#405aa3" stroke-width="2"/>
+    <text x="661" y="55" font-size="23" fill="#293953">4</text>
+    <rect x="546" y="70" width="46" height="46" rx="0" fill="#e4f4f0" stroke="#086d66" stroke-width="2"/>
+    <text x="569" y="101" font-size="23" fill="#293953">3</text>
+    <rect x="592" y="70" width="46" height="46" rx="0" fill="#ffffff" stroke="#405aa3" stroke-width="2"/>
+    <text x="615" y="101" font-size="23" fill="#293953">2</text>
+    <rect x="546" y="116" width="46" height="46" rx="0" fill="#e4f4f0" stroke="#086d66" stroke-width="2"/>
+    <text x="569" y="147" font-size="23" fill="#293953">1</text>
+    <text x="156" y="184" font-size="19" fill="#293953">三格</text>
+    <text x="522" y="194" font-size="19" fill="#293953">六格</text>
+  </g>
+</svg>
