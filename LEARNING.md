@@ -124,6 +124,7 @@
 - [后面的追上前面的，下一秒怎么画？](routes/shocks.md)
 - [热板上的温度计，能缩成一个点吗？](routes/noise.md)
 - [四支箭头一样，碰完也一样吗？](routes/kinetic.md)
+- [两种树各占一半，偏一点还能回来吗？](routes/population.md)
 
 </details>
 

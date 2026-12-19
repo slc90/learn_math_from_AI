@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="428" viewBox="0 0 930 428" role="img" aria-labelledby="title desc">
+  <title id="title">三种拥挤规则下，第一种树的份额怎么变？</title>
+  <desc id="desc">每行从左到右，第一种的份额由零增至一。甲的箭头都朝向一半，乙的箭头都背离一半。两种压力系数相同的第三行，每个份额都静止。端点份额固定。</desc>
+  <rect width="930" height="428" fill="#faf9f5"/>
+  <g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#223649">
+    <text x="34" y="42" font-size="25" font-weight="bold">第一种的份额 p = x / (x + y)</text>
+    <g font-size="17" fill="#485c68">
+      <text x="34" y="87">自己 / 对方的系数</text>
+      <g text-anchor="middle"><text x="250" y="87">0</text><text x="490" y="87">1/2</text><text x="730" y="87">1</text></g>
+      <text x="775" y="87">正起点</text>
+    </g>
+    <path d="M250 102V344 M490 102V344 M730 102V344" stroke="#cad2d5" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <g font-size="21">
+      <text x="34" y="154">甲　2 / 1</text><text x="34" y="245">乙　1 / 2</text><text x="34" y="336">丙　1.5 / 1.5</text>
+      <text x="775" y="154" fill="#146956">回到一半</text><text x="775" y="245" fill="#973921">偏得更远</text><text x="775" y="336">保持原样</text>
+    </g>
+    <g stroke="#146956" stroke-width="4" fill="#faf9f5">
+      <path d="M265 146H466 M452 136L466 146L452 156 M715 146H514 M528 136L514 146L528 156" fill="none"/>
+      <circle cx="250" cy="146" r="7"/><circle cx="490" cy="146" r="8" fill="#146956"/><circle cx="730" cy="146" r="7"/>
+    </g>
+    <g stroke="#973921" stroke-width="4" fill="#973921">
+      <path d="M475 237H274 M288 227L274 237L288 247 M505 237H706 M692 227L706 237L692 247" fill="none"/>
+      <circle cx="250" cy="237" r="8"/><circle cx="490" cy="237" r="7" fill="#faf9f5"/><circle cx="730" cy="237" r="8"/>
+    </g>
+    <path d="M250 328H730" stroke="#475b73" stroke-width="5" stroke-linecap="round"/>
+    <text x="34" y="397" font-size="17" fill="#485c68">箭头只表示方向。甲、乙的实心点吸引，空心点排斥；恰好在点上，份额不变。丙整条线都不动。</text>
+  </g>
+</svg>
