@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="458" viewBox="0 0 950 458" role="img" aria-labelledby="title desc">
+<title id="title">把两张透明计数卡的中格叠在一起</title>
+<desc id="desc">一横一竖各五格。每张卡有十二个角点和五个格心。虚线框中的两个中格重合，四个角点和一个格心各数重一次。灰色网格只为数点，与沙画曲线无关。</desc>
+<defs>
+ <g id="strip">
+  <rect width="290" height="58" fill="#fff" stroke="#8899a2" stroke-width="1.6"/>
+  <path d="M58 0V58M232 0V58" stroke="#8899a2" stroke-width="1.6"/>
+  <rect x="116" width="58" height="58" fill="#ffedbd" stroke="#93662b" stroke-width="2.6" stroke-dasharray="6 4"/>
+  <g fill="#175a6a">
+   <circle r="6"/><circle cx="58" r="6"/><circle cx="116" r="6"/><circle cx="174" r="6"/><circle cx="232" r="6"/><circle cx="290" r="6"/>
+   <circle cy="58" r="6"/><circle cx="58" cy="58" r="6"/><circle cx="116" cy="58" r="6"/><circle cx="174" cy="58" r="6"/><circle cx="232" cy="58" r="6"/><circle cx="290" cy="58" r="6"/>
+  </g>
+  <path d="M29 22l7 7-7 7-7-7Z M87 22l7 7-7 7-7-7Z M145 22l7 7-7 7-7-7Z M203 22l7 7-7 7-7-7Z M261 22l7 7-7 7-7-7Z" fill="#b64925"/>
+ </g>
+</defs>
+<rect width="950" height="458" fill="#f8f8f3"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#233946">
+<text x="31" y="40" font-size="24" font-weight="bold">透明计数卡</text><text x="193" y="39" font-size="17">只把两张卡的黄格完全叠齐</text>
+<use href="#strip" transform="translate(44 186)"/>
+<use href="#strip" transform="translate(486 70) rotate(90)"/>
+<g font-size="17" text-anchor="middle">
+ <text x="189" y="142">横卡 · 6 列角点，5 个格心</text>
+ <text x="189" y="285">每一排都有 6 个角点</text>
+ <text x="457" y="392">竖卡 · 同样多</text>
+</g>
+<path d="M546 64V395" stroke="#c2cdc9" stroke-width="2"/>
+<g font-size="18">
+  <text x="579" y="95" font-size="21" font-weight="bold">哪些位置会数重？</text>
+  <circle cx="587" cy="140" r="6" fill="#175a6a"/><text x="610" y="147">角点 · 共用黄格四角</text>
+  <text x="610" y="183" font-size="23" fill="#175a6a">12 + 12 − 4 = 20</text>
+  <path d="M587 218l7 7-7 7-7-7Z" fill="#b64925"/><text x="610" y="232">格心 · 共用黄格中心</text>
+  <text x="610" y="268" font-size="23" fill="#a03a19">5 + 5 − 1 = 9</text>
+  <path d="M580 300H900" stroke="#96a9ac"/>
+  <text x="580" y="340" font-size="21">不同位置</text>
+  <text x="580" y="381" font-size="26" font-weight="bold">20 + 9 = 29</text>
+</g>
+<text x="31" y="432" font-size="16">本页自拟的分组工具。方格不是沙画里的线，颜色和形状也不是原图标记。</text>
+</g></svg>
