@@ -50,7 +50,7 @@ I. Altaf，[On the measure of Neighborhoods of Kakeya and Truncated Nikodym Sets
 
 **下界要管住所有摆法。** 记 $A$ 为 $K_\delta:L^n(\mathbb R^n)\to L^n(S^{n-1})$ 的范数。用邻域指示函数得 $|E_\delta|\ge c_n A^{-n}$。上面的构造反过来逼出 $A\ge c'_nD^{(n-1)/n}$。
 
-**为什么上面偏偏盯着三次幂？** 设 $N$ 根三维管的方向相隔至少 $\delta$，各有 $\lambda$ 比例涂在 $F$ 里。方向稍动 $\delta/4$，绕同一中心旋转并把半径放大到 $2\delta$，仍能包住原管，平均值至少 $c\lambda$。这些小角帽不交，每帽面积至少 $c'\delta^2$。因此 $c''N\delta^2\lambda^3\le \|K_{2\delta}1_F\|_3^3\le A(2\delta)^3 |F|$。若 $A(2\delta)\le C_\varepsilon\delta^{-\varepsilon/3}$，便给 $|F|\ge c_\varepsilon\delta^\varepsilon\lambda^3 N\delta^2$。这里只推从函数估计到分向管涂色的方向，不外推给任意凸密度条件。
+**为什么上面偏偏盯着三次幂？** 设 $N$ 根三维管的方向相隔至少 $\delta$，各有 $\lambda$ 比例涂在 $F$ 里。这里的管取单位线段的 $\delta$ 邻域，包括圆头。方向转过至多 $\delta/4$ 弧度，绕中点旋转使轴上各点移动不超过 $\delta/8$。新线段的 $2\delta$ 邻域仍能包住原管，体积至多增至常数倍，平均值至少 $c\lambda$。这些小角帽不交，每帽面积至少 $c'\delta^2$。因此 $c''N\delta^2\lambda^3\le \|K_{2\delta}1_F\|_3^3\le A(2\delta)^3 |F|$。若 $A(2\delta)\le C_\varepsilon\delta^{-\varepsilon/3}$，便给 $|F|\ge c_\varepsilon\delta^\varepsilon\lambda^3 N\delta^2$。这里只推从函数估计到分向管涂色的方向，不外推给任意凸密度条件。
 
 以下是待区分的研究主张，不当刊本定论：
 
