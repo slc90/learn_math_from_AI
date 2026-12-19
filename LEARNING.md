@@ -95,6 +95,7 @@
 - [走回原点，为什么还差半格？](routes/variation.md)
 - [只剩三晚，值得拿一晚来修灯吗？](routes/policy.md)
 - [多知道一个价，区间就会变窄吗？](routes/pricing.md)
+- [两张纸条的平均数都是零，下一笔能照抄吗？](routes/bayes.md)
 
 </details>
 
