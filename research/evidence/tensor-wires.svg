@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 344" width="900" height="344" role="img" aria-labelledby="t d">
+  <title id="t">两种接线，哪些人看得见同一张牌？</title>
+  <desc id="d">左边的两条线分别带 i 和 j，只有 B 看见两张牌。右边补上 AC 上的 k，三个顶点各看见两张不同的牌。细虚线只表示距离。</desc>
+  <rect x="1" y="1" width="898" height="342" rx="16" fill="#faf9f5" stroke="#d2d8df"/>
+  <path d="M450 24V320" stroke="#d2d8df" stroke-width="2"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#233451">
+    <g font-size="21" font-weight="bold">
+      <text x="225" y="38">两条线 · 每条各拿一张牌</text>
+      <text x="675" y="38">加上第三条线</text>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M125 256H325" stroke="#95a2b2" stroke-width="2" stroke-dasharray="6 7"/>
+      <path d="M125 256L225 83M575 256L675 83" stroke="#086964" stroke-width="6"/>
+      <path d="M225 83L325 256M675 83L775 256" stroke="#b34a23" stroke-width="6"/>
+      <path d="M575 256H775" stroke="#674a98" stroke-width="6"/>
+    </g>
+    <g fill="#fff" stroke="#233451" stroke-width="2.5">
+      <circle cx="125" cy="256" r="23"/><circle cx="225" cy="83" r="23"/><circle cx="325" cy="256" r="23"/>
+      <circle cx="575" cy="256" r="23"/><circle cx="675" cy="83" r="23"/><circle cx="775" cy="256" r="23"/>
+    </g>
+    <g font-size="22" font-weight="bold">
+      <text x="125" y="264">A</text><text x="225" y="91">B</text><text x="325" y="264">C</text>
+      <text x="575" y="264">A</text><text x="675" y="91">B</text><text x="775" y="264">C</text>
+    </g>
+    <g font-size="25" font-style="italic" font-weight="bold" font-family="Georgia,serif">
+      <g fill="#086964"><text x="151" y="170">i</text><text x="601" y="170">i</text></g>
+      <g fill="#b34a23"><text x="298" y="170">j</text><text x="748" y="170">j</text></g>
+      <text x="675" y="235" fill="#674a98">k</text>
+    </g>
+    <g font-size="19">
+      <text x="225" y="175">(i, j)</text><text x="675" y="175">(i, j)</text>
+      <text x="125" y="311">只见 i</text><text x="325" y="311">只见 j</text>
+      <text x="575" y="311">(i, k)</text><text x="775" y="311">(j, k)</text>
+      <text x="225" y="232" fill="#566579" font-size="16">不传牌</text>
+    </g>
+  </g>
+</svg>
