@@ -14,7 +14,7 @@
 | 2 代数 | [消元](../routes/algebra.md)、[恒等式](../routes/identities.md)、[换根](../routes/roots.md)、[配方](../routes/polynomials.md)；[编辫](../routes/braid.md)要两条交叉路径给同一张表；[算术张量几何](../routes/tensor.md)从接线追问逐点线性变换的代价；[范畴论](../routes/gluing.md)合图能否唯一接下相容委托；[同调代数](../routes/exactness.md)张量后缺哪一项；[有限群表示](../routes/characters.md)看阶梯张量平方的成分 | 局部环反例不替代一般模的结构理论；编辫不替代全部量子群 |
 | 3 数论 | [单位分数](../routes/fractions.md)的限额、[分拆](../routes/number.md)的余数、[长素数间隙](../routes/primes.md)的覆盖；[算术几何](../routes/heights.md)数有理点投影的像；[代数数论](../routes/ideal.md)从非主理想到类群；[模形式与基变换](../routes/modular.md)核对 Hecke 作用及素点 | 已算一例局部基变换，未证明一般自守提升和互反律 |
 | 4 代数与复几何 | [曲面上的直线](../routes/intersections.md)随参数绕圈后是否换位；[双圆盘](../routes/several.md)的孤立缺口能否填；[概形与点簇](../routes/scheme.md)看碰撞保留的方向；[层上同调](../routes/sheaf.md)查局部表达能否拼合 | 只在具体域看函数延拓，不代表一般复流形 |
-| 5 几何 | [剪拼](../routes/geometry.md)、[曲率](../routes/curvature.md)、[凸集覆盖](../routes/convex.md)与[位置和动量的窗口](../routes/symplectic.md)：局部数据能否担保整图，体积能否判嵌入；[几何流](../routes/curves.md)比较面积消耗与奇点 | 辛容量只做具体凸体；接触几何仍薄 |
+| 5 几何 | [剪拼](../routes/geometry.md)、[曲率](../routes/curvature.md)、[凸集覆盖](../routes/convex.md)与[位置和动量的窗口](../routes/symplectic.md)：局部数据能否担保整图，体积能否判嵌入；[几何流](../routes/curves.md)比较面积消耗与奇点；[整体分析](../routes/paths.md)用路径空间读临界点 | 辛容量只做具体凸体；接触几何仍薄 |
 | 6 拓扑 | [邻域与序列](../routes/neighborhoods.md)、[绳结换交叉](../routes/topology.md)、[洞的延续](../routes/persistence.md)、[添一维后消去](../routes/stable.md)；[同伦论](../routes/homotopy.md)追 Hopf 类升维后剩什么 | 向量丛的稳定消去与球面的稳定同伦是两问；算到首个正稳定茎，不是一般分类 |
 | 7 李理论及推广 | [转盘](../routes/symmetry.md)的权与[异轴旋转](../routes/rotations.md)的括号、矩阵块：何时只乘标量不够 | 非紧群表示未走 |
 | 8 分析 | [求积](../routes/analysis.md)、[测度](../routes/measure.md)、[单叶映射](../routes/complex.md)、[级数修正](../routes/series.md)、[可和法](../routes/averages.md)、[最近点](../routes/spaces.md)、[交换关系的修复](../routes/operators.md)：逐点表现能否给统一保证 | 酉对的提升问题不代表一般算子代数分类 |
@@ -42,7 +42,7 @@
 | 逻辑、离散与史料 | 03 选择与可计算性；05 图与分拆；06 线性扩张；08 恒等式有限基 | 01 旁：档案互证；97 旁：教学实验解读 |
 | 数与代数 | 11 分拆余数、筛、理想类与有理点高度；12 三次扩张；13 商环与限定分母；14 曲面直线；15 消元；16 [半环](https://msc2020.org/MSC_2020.pdf#page=46)；17 李括号；18 图的推出、改写与高次 Tor；19 [拓扑 K 理论](https://msc2020.org/MSC_2020.pdf#page=56)的稳定消去；20 根的置换；22 旋转群 | 图的推出不自动给出任意接口的删改规则 |
 | 函数、极限与方程 | 26 光滑度与误差；28 外测度；30 单叶；32 双圆盘与尖角；34 轨道初值；35 热方程；37 开放系统；39 首返差分边值；40 可和性；41 最佳逼近；42 正弦展开；43 群上傅里叶块；44 直线积分变换；45 Abel 方程；46 函数空间与交换关系的提升；47 强收敛与算子范数；49 驻定与极小 | 31 接：灯带的邻居平均已到[离散调和](https://msc2020.org/MSC_2020.pdf#page=73)，未追容量；33 接：[二次球谐](https://msc2020.org/MSC_2020.pdf#page=82)随轴混合，未追特殊函数族的递推 |
-| 空间与形变 | 51 剪拼；52 凸覆盖；53 球面角盈；54 闭包；55 持久同调；57 结 | 58 旁：[绕行类与光路变分](evidence/light-check.md#barrier)确及 [58E10](https://msc2020.org/MSC_2020.pdf#page=157)，尚未从路径空间独立起步 |
+| 空间与形变 | 51 剪拼；52 凸覆盖；53 球面角盈；54 闭包；55 持久同调与高阶同伦；57 结；58 路径空间的指标和临界层 | 原先只旁及[绕行与光路](evidence/light-check.md#barrier)，现另有 [58E10](https://msc2020.org/MSC_2020.pdf#page=157) 的固定端点问题 |
 | 随机、计算与决策 | 60 首返；62 未见质量；65 舍入与求积；68 查询；90 最坏步长、离散选取；91 博弈与配额；93 反馈；94 信源编码与信道 | 控制中的可观测性不是统计中的可估性 |
 | 运动与观测 | 70 质点；74 屈曲；76 浅水波；78 折射；80 热传递；81 量子相关；82 统计力学；83 零测地线；85 凌星测光；86 海底压力与海面 | 92 接：[年龄结构](cases/cohorts.md)与[种群更新](https://msc2020.org/MSC_2020.pdf#page=214)共用递推，不能由此认领整体数学生物学 |
 

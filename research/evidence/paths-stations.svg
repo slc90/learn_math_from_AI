@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="286" viewBox="0 0 808 286" role="img" aria-labelledby="title desc">
+  <title id="title">沿赤道走四段，每段六十度；三站单挪与联动</title>
+  <desc id="desc">从北极上空看，甲在右下，乙在左下。实线逆时针经一、二、三站，虚线抄短路。右图只画各站北移量，不是站间实际路线。</desc>
+  <rect width="808" height="286" rx="16" fill="#f7fafc"/>
+  <circle cx="156" cy="133" r="99" fill="#dcefee" stroke="#94a6b6" stroke-dasharray="6 6" stroke-width="3"/>
+  <path d="M241.736 182.5 A99 99 0 1 0 70.264 182.5" fill="none" stroke="#016959" stroke-width="5"/>
+  <path d="M246 140 l9 -19 9 19z M66 126 l-9 19 -9 -19z" fill="#016959"/>
+  <g fill="#164860">
+    <circle cx="241.736" cy="182.5" r="6"/><circle cx="70.264" cy="182.5" r="6"/>
+    <circle cx="241.736" cy="83.5" r="5"/><circle cx="156" cy="34" r="5"/><circle cx="70.264" cy="83.5" r="5"/>
+    <circle cx="156" cy="133" r="3"/>
+  </g>
+  <path d="M241.736 83.5 l-26 15 M156 34 v30 M70.264 83.5 l26 15" stroke="#b04420" stroke-width="2.6"/>
+  <path d="M215 98l6 -11 6 11z M156 64l-6 -11h12z M97 98l-12 0 6 -11z" fill="#b04420"/>
+  <path d="M318 25V258 M426 101H754 M426 203H754" stroke="#becbd7" stroke-width="2"/>
+  <path d="M590 101V59 M508 203V161 M590 203V161 M672 203V161" stroke="#b04420" stroke-width="3"/>
+  <g fill="#164860">
+    <circle cx="426" cy="101" r="5"/><circle cx="508" cy="101" r="5"/><circle cx="672" cy="101" r="5"/><circle cx="754" cy="101" r="5"/>
+    <circle cx="426" cy="203" r="5"/><circle cx="754" cy="203" r="5"/>
+  </g>
+  <g fill="#b04420">
+    <circle cx="590" cy="59" r="6"/><circle cx="508" cy="161" r="6"/><circle cx="590" cy="161" r="6"/><circle cx="672" cy="161" r="6"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle" fill="#183653" font-size="17">
+    <text x="266" y="198">甲</text><text x="265" y="80">1</text><text x="156" y="22">2</text><text x="47" y="80">3</text><text x="47" y="198">乙</text>
+    <text x="156" y="156">北极</text><text x="156" y="267">北极上空看赤道</text>
+    <text x="367" y="95">单挪</text><text x="367" y="197">联动</text>
+    <text x="426" y="232">甲</text><text x="508" y="232">1</text><text x="590" y="232">2</text><text x="672" y="232">3</text><text x="754" y="232">乙</text>
+    <text x="590" y="36">各站往北挪多少</text><text x="590" y="267">只标站位，站间另走球面短弧</text>
+  </g>
+</svg>
