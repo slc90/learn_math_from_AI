@@ -44,6 +44,7 @@
 - [想解开绳结，换哪一个交叉](routes/topology.md)
 - [两张图合起来，过河的船有几班？](routes/gluing.md)
 - [加倍没丢数，只记奇偶以后呢？](routes/exactness.md)
+- [两点碰成一点，除了重数，还留下了什么？](routes/scheme.md)
 
 </details>
 
