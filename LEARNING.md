@@ -64,6 +64,7 @@
 - [把球上的三根绳带回平地，角度呢](routes/curvature.md)
 - [把动量窗口转个直角，能多装些东西吗](routes/symplectic.md)
 - [三盏灯换位置，能拼出所有对称方式吗？](routes/characters.md)
+- [从绳上出发，再碰到它，就一定换了个点吗？](routes/contact.md)
 
 </details>
 

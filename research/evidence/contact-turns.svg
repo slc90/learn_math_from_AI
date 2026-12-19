@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 362" role="img" aria-labelledby="title desc">
+  <title id="title">两只指针各走几圈？</title>
+  <desc id="desc">正方形从左下角起步，横纵轴分别是两针走的圈数。三条轨迹首次碰到圈数和为一的斜线，依次在二分之一与二分之一、四分之三与四分之一、一与零。只有最后一个点也是起点。</desc>
+  <rect width="700" height="362" rx="16" fill="#f7f9fa"/>
+  <g font-family="sans-serif" fill="#203550" font-size="17">
+    <text x="21" y="27">第二针 / 圈</text><text x="213" y="346">第一针 / 圈</text>
+    <path d="M56 50H312V306H56Z" fill="white" stroke="#95a7b4" stroke-width="2"/>
+    <path d="M120 50V306 M184 50V306 M248 50V306 M56 114H312 M56 178H312 M56 242H312" fill="none" stroke="#c9d4da" stroke-dasharray="4 5"/>
+    <path d="M56 50L312 306" stroke="#116b71" stroke-width="5"/>
+    <path d="M56 306L184 178 M56 306L248 242 M56 306H312" stroke="#bd4e27" stroke-width="3.5" fill="none"/>
+    <g fill="#bd4e27" stroke="white" stroke-width="1.5">
+      <circle cx="184" cy="178" r="6.5"/><circle cx="248" cy="242" r="6.5"/><circle cx="312" cy="306" r="6.5"/>
+    </g>
+    <circle cx="56" cy="306" r="6" fill="#203550"/>
+    <text x="35" y="55">1</text><text x="18" y="183">1/2</text><text x="35" y="323">0</text>
+    <text x="171" y="327">1/2</text><text x="307" y="327">1</text>
+    <g fill="#963919" font-size="19" font-weight="bold">
+      <text x="193" y="165">A</text><text x="257" y="229">B</text><text x="321" y="293">C</text>
+    </g>
+    <g font-size="20" font-weight="bold">
+      <text x="356" y="53" fill="#116b71">绿线：两针合走一圈</text>
+      <text x="356" y="86" fill="#963919">橙线：三种走法</text>
+    </g>
+    <text x="356" y="143">A　各走半圈，都反向。</text>
+    <text x="356" y="183">B　走 3/4 和 1/4 圈，都换了位置。</text>
+    <text x="356" y="223">C　走 1 和 0 圈，读数都没变。</text>
+    <text x="356" y="286">表盘读数只认小数部分：</text>
+    <text x="356" y="317">方框左右边对齐，上下边也对齐。</text>
+  </g>
+</svg>
