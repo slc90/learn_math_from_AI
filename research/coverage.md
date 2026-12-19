@@ -25,7 +25,7 @@
 | 13 组合 | [接桥路](../routes/bridges.md)、[挪砖](../routes/tiles.md)、[偏序排队](../routes/order.md)：局部改动能否完成或排除整份方案 | 不替代随机图与极值结构 |
 | 14 计算机科学的数学 | [翻牌](../routes/queries.md)比查询成本、[编码](../routes/information.md)比可解码与节省 | 查询次数不等于一般运行时间 |
 | 15 数值分析与科学计算 | [支路更新](../routes/numerics.md)：代回去查残差，区分病态与舍入 | 不是大规模计算的性能测试 |
-| 16 控制理论与优化 | [光标](../routes/control.md)辨可见信息、[步长](../routes/optimization.md)辨单步与末步保证 | 随机控制、强化学习空 |
+| 16 控制理论与优化 | [光标](../routes/control.md)辨可见信息、[步长](../routes/optimization.md)辨单步与末步保证；[随机控制与强化学习](../routes/policy.md)比知道转移和只能查记录 | 有限状态与离线覆盖有例；未走一般连续时间控制 |
 | 17 统计、机器学习、图像与信号处理 | [未见质量](../routes/statistics.md)比风险、[触摸屏](../routes/prediction.md)比训练与新样本、[墨量反演](../routes/shadows.md)比唯一与稳定 | 三个问题各有入口；一般含噪信号估计仍薄 |
 | 18 随机与微分建模 | [轨道](../routes/orbits.md)、[水波](../routes/flow.md)、[凌星](../routes/stars.md)、[年级更新](../routes/cohorts.md)、[弹性杆](../routes/elastic.md)：校对观测、离散化或平衡假设 | 强在确定性与离散模型；纸上年级、杆件不是现场数据，未串起随机模型与数据同化 |
 | 19 数学教育与普及 | **旁**：[教学研究](evidence/learning-evidence.md)对照先试、讲解、延时测验到底操纵了什么 | 不能从别人的班级推出本项目有效；公众传播的比较研究空 |

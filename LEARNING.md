@@ -93,6 +93,7 @@
 - [只有一排 0 和 1，在哪里断开](routes/information.md)
 - [两边各看一格，四张小表能共用一副牌吗](routes/quantum.md)
 - [走回原点，为什么还差半格？](routes/variation.md)
+- [只剩三晚，值得拿一晚来修灯吗？](routes/policy.md)
 
 </details>
 
