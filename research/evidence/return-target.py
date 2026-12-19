@@ -29,7 +29,7 @@ def springs():
 
 def grids():
     # Try half-units, independently imposing both row averages.
-    after = {}
+    before, after = {}, {}
     for raw in product(range(13), repeat=4):
         if sum(raw) != 24:
             continue
@@ -42,14 +42,16 @@ def grids():
                 for y, v in enumerate(r))/24
         u = sum(row[:2])
         assert p == (36-2*u)/24
-        if row == (5, 2, 3, 2):
-            assert p == Q(11, 12)
+        before[row] = p
         if u == 8:
             assert p == Q(5, 6)
             d = row[3]
             assert row == (4+d, 4-d, 4-d, d)
             assert d not in after
             after[d] = min(min(r) for r in grid) > 0
+    # An infeasible example must fail even when it never reaches the loop body.
+    sample = tuple(Q(x, 2) for x in (11, 3, 9, 1))
+    assert before[sample] == Q(11, 12) and (5, 2, 3, 2) not in before
     assert after == {Q(i, 2): 0 < i < 4 for i in range(5)}
     print('grids: score 5/6; last cell from 0 to 2, strict inside')
 
