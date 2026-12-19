@@ -86,4 +86,6 @@ $$
 
 把目标换成固定 Y 的 n 份，$w(Y^{\otimes n})=nw(Y)$。若 $b/q\to0,\varepsilon\to0$，右边损失趋于 0，连每份归一化都还没做。可是换成多张表相加，各刀可能各有赢家。回到[两张直和的反例](../cases/tensor.md)看哪一步不再成立。
 
+**还想让各张表分别挑一刀？** 若目标是一个全员共享的指标，可以改数[两组各报一次的乘积](tensor-partition.md)，不再把同一把刀用在所有图上。
+
 **来路。** 2026-12-19 对读 OpenAI [*Arithmetic tensor geometry* §2，逐刀估计与积分](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L401-L521)。原稿用标准高斯向量投影，把每个方向的宽乘上随机半径。这里改用单位方向；若想核对系数，二维标准高斯的方向均匀、平均半径 $\sqrt{\pi/2}$，乘原稿的 $\sqrt{2\pi}/2$ 再除以半圈的 $\pi$，正好留下 $1/2$。矩阵因子沿用 Feng 的改进；五点题和逐格试算是本页所作。
