@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="212" viewBox="0 0 810 212" role="img" aria-labelledby="title desc">
+  <title id="title">圆、椭圆和有一个交点的八字</title>
+  <desc id="desc">左边圆和中间椭圆同面积，标记了椭圆右端和上端。右边两瓣的绕向相反，红点是交点。</desc>
+  <rect width="810" height="212" rx="16" fill="#f8fafc"/>
+  <g fill="#d7eeea" stroke="#006557" stroke-width="3.6">
+    <circle cx="113" cy="94" r="70.71"/>
+    <ellipse cx="373" cy="94" rx="100" ry="50"/>
+    <path d="M666 94 C627 133 562 181 562 94 C562 7 627 55 666 94"/>
+    <path d="M666 94 C705 55 770 7 770 94 C770 181 705 133 666 94" fill="#fae5d8" stroke="#a93825"/>
+  </g>
+  <path d="M113 94 H183 M373 44 V94 H473" stroke="#657388" stroke-dasharray="5 4" fill="none" stroke-width="2"/>
+  <g fill="#223754"><circle cx="473" cy="94" r="5"/><circle cx="373" cy="44" r="5"/></g>
+  <path d="M552 86 l10 19 10 -19Z" fill="#006557"/>
+  <path d="M760 86 l10 19 10 -19Z" fill="#a93825"/>
+  <circle cx="666" cy="94" r="5" fill="#bd381d"/>
+  <g font-family="sans-serif" font-size="17" text-anchor="middle" fill="#223754">
+    <text x="147" y="85">√2</text><text x="389" y="76">1</text><text x="424" y="114">2</text>
+    <text x="493" y="100">P</text><text x="373" y="30">Q</text>
+    <text x="113" y="195">圆</text><text x="373" y="195">椭圆</text><text x="666" y="195">8 字 · 另用比例</text>
+  </g>
+</svg>

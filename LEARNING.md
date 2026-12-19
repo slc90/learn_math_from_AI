@@ -111,6 +111,7 @@
 - [两端对着压，为什么会向旁边弯](routes/elastic.md)
 - [擦掉磁铁，只留边界，能画回去吗](routes/physics.md)
 - [三个年级，同一张表能藏住两种未来吗](routes/cohorts.md)
+- [圆和椭圆圈地一样多，谁先缩完？](routes/curves.md)
 
 </details>
 
