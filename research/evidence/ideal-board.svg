@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 396" width="820" height="396" role="img" aria-labelledby="title desc">
+  <title id="title">同一张系数棋盘，试用 1 加根号生成黑格</title>
+  <desc id="desc">两个坐标均取负三到三。同奇偶处为黑格。左图平方为负一时所有黑格都能到；右图平方为负五时只有主对角线和另两个角能到，二、零是漏点。</desc>
+  <defs>
+    <g id="line"><path d="M-126 0H126" stroke="#d8e0df"/></g>
+    <g id="lines">
+      <use href="#line" y="-108"/><use href="#line" y="-72"/><use href="#line" y="-36"/>
+      <use href="#line" y="36"/><use href="#line" y="72"/><use href="#line" y="108"/>
+    </g>
+    <g id="grid">
+      <use href="#lines"/><use href="#lines" transform="rotate(90)"/>
+      <path d="M-133 0H133M0 133V-133" stroke="#778b92" stroke-width="1.5"/>
+      <path d="M133 0l-7 -4v8zM0 -133l-4 7h8z" fill="#778b92"/>
+      <g fill="#425b64" font-size="15"><text x="145" y="5">x</text><text x="14" y="-127">y</text><text x="-12" y="17">0</text></g>
+    </g>
+    <g id="odd"><circle cx="-108" r="6"/><circle cx="-36" r="6"/><circle cx="36" r="6"/><circle cx="108" r="6"/></g>
+    <g id="even"><circle cx="-72" r="6"/><circle r="6"/><circle cx="72" r="6"/></g>
+    <g id="marks">
+      <use href="#odd" y="-108"/><use href="#even" y="-72"/><use href="#odd" y="-36"/><use href="#even"/>
+      <use href="#odd" y="36"/><use href="#even" y="72"/><use href="#odd" y="108"/>
+    </g>
+  </defs>
+  <rect width="820" height="396" rx="14" fill="#fbfaf5"/>
+  <g font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif" fill="#1d3940" text-anchor="middle">
+    <g font-weight="600" font-size="20">
+      <text x="205" y="34">θ² = −1</text><text x="608" y="34">θ² = −5</text>
+    </g>
+    <g transform="translate(205 197)">
+      <path d="M0 0L36 -36 0 -72 -36 -36Z" fill="#d2ebe2" stroke="#218578" stroke-width="2"/>
+      <use href="#grid"/><use href="#marks" fill="#096a61"/>
+    </g>
+    <g transform="translate(608 197)">
+      <use href="#grid"/>
+      <use href="#marks" stroke="#a94724" stroke-width="2" fill="#fbfaf5"/>
+      <g fill="#096a61" stroke="#fbfaf5" stroke-width="1">
+        <circle cx="-108" cy="-108" r="8"/><circle cx="108" cy="108" r="8"/>
+        <circle cx="-108" cy="108" r="8"/><circle cx="-72" cy="72" r="8"/><circle cx="-36" cy="36" r="8"/>
+        <circle r="8"/><circle cx="36" cy="-36" r="8"/><circle cx="72" cy="-72" r="8"/><circle cx="108" cy="-108" r="8"/>
+      </g>
+      <path d="M79 6l16 16h18" stroke="#a94724" fill="none"/>
+      <text x="144" y="28" fill="#a94724" font-size="16">(2, 0)</text>
+    </g>
+    <path d="M410 58V335" stroke="#d8e0df"/>
+    <g font-size="17">
+      <circle cx="131" cy="366" r="6" fill="#096a61"/><text x="251" y="372">能写成 (1 + θ) 的倍数</text>
+      <circle cx="468" cy="366" r="6" fill="none" stroke="#a94724" stroke-width="2"/><text x="588" y="372">同奇偶，却不是它的倍数</text>
+    </g>
+  </g>
+</svg>
