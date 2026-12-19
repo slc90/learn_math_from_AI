@@ -17,6 +17,8 @@ ROUTES = {p.stem for p in (ROOT / 'routes').glob('*.md')}
 CASES = {p.stem for p in (RESEARCH / 'cases').glob('*.md')}
 ALIASES = {'analysis': 'quadrature', 'formalization': 'revisions'}
 ARCHIVES = {'archive', 'archive-algebra', 'archive-cords', 'archive-field'}
+SCRIPTS = sorted((RESEARCH / 'evidence').glob('*.py'))
+CONTROL = RESEARCH / 'evidence' / 'control-certificate.py'
 FILES = {p.relative_to(ROOT).as_posix() for folder in (ROOT, ROOT / 'routes', RESEARCH)
          for p in (folder.rglob('*') if folder == RESEARCH else folder.glob('*'))
          if p.is_file() and p.suffix in {'.md', '.svg', '.py', '.pdf', '.typ'}}
@@ -160,6 +162,9 @@ def check_collection():
     require(Counter(index) == Counter(CASES), 'evidence index')
     require(f'**{len(ROUTES)} 个问题，{len(ARCHIVES)} 份档案。**' in DOCS['research/index.md'],
             'stale route/archive counts in evidence index')
+    require(CONTROL in SCRIPTS, 'missing control certificate')
+    require(f'第一条应报告 {len(SCRIPTS) - 1} 份通过' in DOCS['research/checks.md'],
+            'stale offline replay count in checks.md')
     for s in ROUTES:
         card = f'research/cases/{ALIASES.get(s, s)}.md'
         route = f'routes/{s}.md'
@@ -173,9 +178,9 @@ def check_collection():
 def replay(table):
     """Only on request. Read the project scripts before opting in; no Markdown is executed."""
     done = 0
-    for path in sorted((RESEARCH / 'evidence').glob('*.py')):
+    for path in SCRIPTS:
         args = [sys.executable, '-I', '-B', '-S', '-X', 'utf8', str(path)]
-        if path.name == 'control-certificate.py':
+        if path == CONTROL:
             if table is None:
                 print('Skipped control-certificate.py: requires --table (see checks.md)')
                 continue
