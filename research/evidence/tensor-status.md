@@ -8,14 +8,14 @@
 
 1. **上游，11 月 24 日版**：[Euclidean geometry in the asymptotic spectrum of tensors](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/README.md)。后面原稿 §1.1 引其定理 1.1、5.3 的平面情形，处理**精确**变换。这里核到的是被引版及引用位置，未逐版比对上游证明。
 2. **原稿，family 382**：[Arithmetic tensor geometry，PDF](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf)。[正文署期](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L30-L32) 12 月 9 日，[目录与引文版](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/README.md) 12 月 11 日，[PR #8](https://github.com/openai/math/pull/8) 于 12 月 12 日合入 [0a7d702](https://github.com/openai/math/commit/0a7d702ba75db81ba09de7600adeefcd637588c1)。三个日期不等于三次修订。新增难点在两种误差下的稳定性，见下。
-3. **同批伴随稿**：[Adelic comparison for tensors and Hodge filtrations](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/README.md)，同为 12 月 11 日版。[引言及定理 A.1 概述](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L159-L192)：用原稿的几何，在固定全虚数域上，对每个正尺度在各位取局部泛函的分布，以张量的高度控制加权期望差额；标量情形回到乘积公式。这是另一篇论文，不是原稿副标题。
-4. **新稿，family 385**：[Simultaneous adelic comparison and arithmetic tensor geometry，PDF](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf)，[版次及发布史](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/README.md)记 12 月 14 日；[PR #9](https://github.com/openai/math/pull/9) 于 12 月 15 日合入 [d8a83e9](https://github.com/openai/math/commit/d8a83e95f2784780115951f4e26343f0de305676)。[定理 1.3 及其后说明](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L196-L235)明确回指伴随稿 A.1。新意在量词：同一个几何泛函、每个素数一份概率律，经缩放同时服务于所有非零代数整数系数张量及一切正尺度，可在取期望前用同一次实现比较不同张量。**不是 12 月 11 日原稿的 v2 或勘误。**
+3. **同批伴随稿**：[Adelic comparison for tensors and Hodge filtrations](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/README.md)，同为 12 月 11 日版。[引言及定理 A.1 概述](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L161-L203)：用原稿的几何，在固定全虚数域上，对每个正尺度在各位取局部泛函的分布，以张量的高度控制加权期望差额；标量情形回到乘积公式。这是另一篇论文，不是原稿副标题。
+4. **新稿，family 385**：[Simultaneous adelic comparison and arithmetic tensor geometry，PDF](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf)，[版次及发布史](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/README.md)记 12 月 14 日；[PR #9](https://github.com/openai/math/pull/9) 于 12 月 15 日合入 [d8a83e9](https://github.com/openai/math/commit/d8a83e95f2784780115951f4e26343f0de305676)。[定理 1.3 及其后说明](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L187-L254)明确回指伴随稿 A.1。新意在量词：同一个几何泛函、每个素数一份概率律，经缩放同时服务于所有非零代数整数系数张量及一切正尺度，可在取期望前用同一次实现比较不同张量。**不是 12 月 11 日原稿的 v2 或勘误。**
 
 ## 不靠大定理，可以验到哪里？
 
-先看原稿 [§1.1](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L117-L191)。每个点可对自己手里的指标合在一起做线性变换，不可把别处的指标拿来一起算。两点距离 1，共享一个二值指标是 $e_1\otimes e_1+e_2\otimes e_2$，也就是矩阵 $I_2$。再让单位正三角形的第三点共享**同一个**指标，得到 $Y=e_{111}+e_{222}$，其中 $e_{ijk}=e_i\otimes e_j\otimes e_k$。按「凸包半周长 × 指标取值数的以 2 为底的对数」定义，线段按长度计，费用从 1 变成 $3/2$。这一步只是代定义，未证明任何下界。
+先看原稿 [§1.1](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L125-L204)。每个点可对自己手里的指标合在一起做线性变换，不可把别处的指标拿来一起算。两点距离 1，共享一个二值指标是 $e_1\otimes e_1+e_2\otimes e_2$，也就是矩阵 $I_2$。再让单位正三角形的第三点共享**同一个**指标，得到 $Y=e_{111}+e_{222}$，其中 $e_{ijk}=e_i\otimes e_j\otimes e_k$。按「凸包半周长 × 指标取值数的以 2 为底的对数」定义，线段按长度计，费用从 1 变成 $3/2$。这一步只是代定义，未证明任何下界。
 
-**试过最便宜的检验：把三阶数组摊成矩阵。** 取原稿 [§1.2 末的例子](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L285-L314) 的 $d=2$，另一张量 $U=e_{122}+e_{212}+e_{221}$。按第一指标分行，列按 $11,12,21,22$ 排：
+**试过最便宜的检验：把三阶数组摊成矩阵。** 取原稿 [§1.2 末的例子](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L310-L334) 的 $d=2$，另一张量 $U=e_{122}+e_{212}+e_{221}$。按第一指标分行，列按 $11,12,21,22$ 排：
 
 $$
 Y_{1|23}=\begin{pmatrix}1&0&0&0\\0&0&0&1\end{pmatrix},\qquad
@@ -35,13 +35,13 @@ $$
 
 **同价仍不能替代换元检验。** [单灯表与补角](tensor-lamps.md)从这里反方向发问。按同时比较稿的相容计价条件，两张表都能恰好取到半周长乘 $\log 2$（自然对数）。沿三点预印本的合并思路，还能试到任意有限平面灯集。这里不据同价断言存在转换。
 
-**真正跨出去的一步。** 在上述三角形上，每条「线」只在两点间共享一个指标。取若干独立的线做张量积，再逐点线性变换，算一项。原稿 [§1.2 定理 1.1 及其推论](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L220-L287) 给出以下主张。设 $Y^{\otimes n}=Z_n+G_n+L_n$，其中：
+**真正跨出去的一步。** 在上述三角形上，每条「线」只在两点间共享一个指标。取若干独立的线做张量积，再逐点线性变换，算一项。原稿 [§1.2 定理 1.1 及其推论](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L217-L301) 给出以下主张。设 $Y^{\otimes n}=Z_n+G_n+L_n$，其中：
 
 - $Z_n$ 是 $2^{o(n)}$ 个这样的项之和，且每个坐标属于 $2^{-b_n}\mathbb Z$；
 - $G_n$ 每个坐标属于 $2^{q_n}\mathbb Z$，整数 $b_n\ge0,q_n\ge1$ 满足 $b_n/q_n\to0$；
 - $\|L_n\|_F/\|Y\|_F^n\to0$，这里用所有坐标的欧氏范数。
 
-那么**至少一项**的加权线长不低于 $3n/2-o(n)$。这不是单份恰花 1.5 比特、不是每项都有此下界，也不是任意通信模型的上界。上一段行列式证明不能处理张量幂、求和和两种误差。若继续读，先追问[域迹怎样同时产生这两种误差](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L315-L343)，不要直接跳到下游猜想。
+那么**至少一项**的加权线长不低于 $3n/2-o(n)$。这不是单份恰花 1.5 比特、不是每项都有此下界，也不是任意通信模型的上界。上一段行列式证明不能处理张量幂、求和和两种误差。若继续读，先追问[域迹怎样同时产生这两种误差](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L336-L366)，不要直接跳到下游猜想。
 
 ## 同名、质疑和核验边界
 

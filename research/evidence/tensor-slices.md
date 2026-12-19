@@ -142,4 +142,4 @@ $$
 
 ## 这一步读到了哪里？
 
-2026-12-19 核对。开头的三张表据 [OpenAI 原稿 §1，取 d 为 64](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L290-L313)。切片的定义、同色下界及消掉一组向量的做法，对读 [Tao，2016-05-18，引理 1](https://terrytao.wordpress.com/2016/05/18/a-symmetric-formulation-of-the-croot-lev-pach-ellenberg-gijswijt-capset-bound/)与 [Tao–Sawin，2016-08-24，引理 1](https://terrytao.wordpress.com/2016/08/24/notes-on-the-slice-rank-of-tensors/)。上面的整数消元、混合误差特例和尺寸检验是本题推演，不当作原稿的证明，也不主张新颖性。它只处理**三人共享同一指标**，还没有处理分母可随 n 任意增长而 $b/q\to0$ 的情形。
+2026-12-19 核对。开头的三张表据 [OpenAI 原稿 §1，取 d 为 64](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L310-L334)。切片的定义、同色下界及消掉一组向量的做法，对读 [Tao，2016-05-18，引理 1](https://terrytao.wordpress.com/2016/05/18/a-symmetric-formulation-of-the-croot-lev-pach-ellenberg-gijswijt-capset-bound/)与 [Tao–Sawin，2016-08-24，引理 1](https://terrytao.wordpress.com/2016/08/24/notes-on-the-slice-rank-of-tensors/)。上面的整数消元、混合误差特例和尺寸检验是本题推演，不当作原稿的证明，也不主张新颖性。它只处理**三人共享同一指标**，还没有处理分母可随 n 任意增长而 $b/q\to0$ 的情形。

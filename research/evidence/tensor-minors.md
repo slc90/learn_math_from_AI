@@ -38,7 +38,7 @@ $$
 
 ## 把同一关写成一般的秩界
 
-写 $I_r=Z+G+L$，逐格有 $Z\in2^{-b}\mathbb Z,\ G\in2^q\mathbb Z$，$b\ge0, q\ge1$ 为整数。设 $\|L\|_F\le\varepsilon\sqrt r$，$0\le\varepsilon<1$；记 $R=\operatorname{rank}Z$。以下按 [OpenAI 原稿定理 2.1 与证明](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L401-L482) 走一次，最后一处换用 [Feng v1 §4.3](https://arxiv.org/html/2612.21913v1) 的改进。核对日 2026-12-19。
+写 $I_r=Z+G+L$，逐格有 $Z\in2^{-b}\mathbb Z,\ G\in2^q\mathbb Z$，$b\ge0, q\ge1$ 为整数。设 $\|L\|_F\le\varepsilon\sqrt r$，$0\le\varepsilon<1$；记 $R=\operatorname{rank}Z$。以下按 [OpenAI 原稿定理 2.1 与证明](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L432-L518) 走一次，最后一处换用 [Feng v1 §4.3](https://arxiv.org/html/2612.21913v1) 的改进。核对日 2026-12-19。
 
 **先找一块不能全消掉的子式。** 设 $B=I_r-L=Z+G$，秩为 s。在 B 的核上，L 是恒等映射。选一组正交归一基，先列核的基，计算 L 在这些方向上的平方和就花掉 $r-s$。故 $s\ge(1-\varepsilon^2)r>0$。挑 B 一个非零的 s 阶子式 D。注意 s 不是 R，G 自己就可能满秩。
 

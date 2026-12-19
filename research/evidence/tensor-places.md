@@ -45,7 +45,7 @@ $$
 
 </details>
 
-这组数是为说明正负号和分母**另造**的。来源是 [OpenAI 12 月 11 日版 §1.3](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L314-L364)：若迹给 $G=Y+A+R$，则应以 $-A$ 作近似，$-R$ 加上替换误差才是 L。原稿有许多嵌入，乘子既要在目标处保留读数，又要压住一些读数，还可能把另一些读数的误差放大。复嵌入成共轭对进入迹，目标一对各取接近 $1/2$ 的权重。上例只有两个实嵌入，没处理这些选择，也没有产生谱值上的节省。
+这组数是为说明正负号和分母**另造**的。来源是 [OpenAI 12 月 11 日版 §1.3](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L336-L391)：若迹给 $G=Y+A+R$，则应以 $-A$ 作近似，$-R$ 加上替换误差才是 L。原稿有许多嵌入，乘子既要在目标处保留读数，又要压住一些读数，还可能把另一些读数的误差放大。复嵌入成共轭对进入迹，目标一对各取接近 $1/2$ 的权重。上例只有两个实嵌入，没处理这些选择，也没有产生谱值上的节省。
 
 ## 一张表不能逐格圆整吗？
 
@@ -68,7 +68,7 @@ $$
 T=\begin{pmatrix}2&6\\4&0\end{pmatrix}.
 $$
 
-第二行减两倍第一行，第二列减三倍第一列，再翻转第二行的符号，就剩 $\operatorname{diag}(2,12)$。每步的正逆都是整数操作。若只看模 p 的秩，模 2 是 0，模 3 是 1。若还想知道**被整除了几层**，固定一个正尺度 $\lambda$，按 [12 月 14 日版引言的矩阵式](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L81-L113) 计算
+第二行减两倍第一行，第二列减三倍第一列，再翻转第二行的符号，就剩 $\operatorname{diag}(2,12)$。每步的正逆都是整数操作。若只看模 p 的秩，模 2 是 0，模 3 是 1。若还想知道**被整除了几层**，固定一个正尺度 $\lambda$，按 [12 月 14 日版引言的矩阵式](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L85-L113) 计算
 
 $$
 L_p(\lambda)=\log\frac{2}{|2|_p^\lambda+|12|_p^\lambda}.
@@ -85,7 +85,7 @@ $$
 
 ## 「同时」究竟多要求了什么？
 
-- [12 月 11 日版伴随稿，引言及 §A.1](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L166-L191) 先固定一个全虚数域 K，用同一个几何泛函 H。对每个正尺度，在各位选局部泛函的分布。局部上界含系数范数；把上界与局部值的期望之差按局部次数加权求和，用高度控制。**同一域、同一尺度内已经是对许多张量一起说的。**
+- [12 月 11 日版伴随稿，定理 A.1](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/build/main.tex#L367-L414) 先固定一个全虚数域 K，用同一个几何泛函 H。对每个正尺度，在各位选局部泛函的分布。局部上界含系数范数；把上界与局部值的期望之差按局部次数加权求和，用高度控制。**同一域、同一尺度内已经是对许多张量一起说的。**
 - [12 月 14 日版同时比较稿，§1.2](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L174-L243) 在 $\overline{\mathbb Q}$ 上取一个 H，每个素数取一份关于位 v 和尺度一泛函 $P_1$ 的联合分布。任意数域上的位有相应的局部次数权重。对同一次抽到的对象，将位置先除以尺度，再将值乘回来：$P_\lambda(T;\mathbf x)=\lambda P_1(T;\mathbf x/\lambda)$。所有非零代数整数张量及正尺度同时满足支撑上的 $P_\lambda(T)\le H(T)$，而各素数的**期望**损失之和至多是 $\lambda h_\infty(T)$，其中 $h_\infty$ 是各嵌入的对数 Frobenius 范数的平均。后一个限制不是说任意一次抽样的损失之和都在界内。
 
 若桌上有两种量法，对甲乙的评分分别为 $(2,0)$ 和 $(0,2)$，逐人取上确界会写出 $(2,2)$，却没有哪一次选择给过这一对。这个小表只解释量词，不能拿来反驳前一篇。新稿特意区分了以往的局部上确界表述与把分布本身带到代数闭包。矩阵的分数能验算，真正困难的是构造相容的整套选择。

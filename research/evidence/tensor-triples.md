@@ -44,4 +44,4 @@
 
 这里连一般谱系统都没用到。构造用的是三处各验一步或半个总步长的办法，可对读 [Feng 2026-12-14 v1，§§3.5、3.7](https://arxiv.org/html/2612.21913v1)。原文在整数区间里限制起点和步长；这里改成奇数圈，自行检查绕回、步长 0 及任意 n 的取整。球层构造也不追求最好的有限常数。脚本对小圈枚举原始三元组，大维只计算保证值，不虚构巨型枚举。
 
-若独立且均匀地发三张牌，删去多余标记之前，能留下的比例只有 $M|S|/M^3\le1/M$；删后是 $2^n/M^3$。合计表上恰好做成，不代表每次发牌都成功。若允许把很多张表叠起来，且同时有两类误差，上界仍可沿用这个零误差构造；**下界**才是 [OpenAI 原稿引言](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L182-L191) 新增的挑战。不能把本页的上下夹逼当作那个下界的证明。
+若独立且均匀地发三张牌，删去多余标记之前，能留下的比例只有 $M|S|/M^3\le1/M$；删后是 $2^n/M^3$。合计表上恰好做成，不代表每次发牌都成功。若允许把很多张表叠起来，且同时有两类误差，上界仍可沿用这个零误差构造；**下界**才是 [OpenAI 原稿引言](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L195-L204) 新增的挑战。不能把本页的上下夹逼当作那个下界的证明。

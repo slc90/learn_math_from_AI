@@ -26,12 +26,12 @@ $$
 
 ## 价签上需要哪几条约定？
 
-沿用 OpenAI [12 月 14 日稿 §1.1–1.2](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L114-L220) 的一份几何价 H 和一份满足比较的有限处价 P。同一段证明里固定一份，记作 $\Pi$。以下统一用 $V=\Pi/\log 2$，把原稿自然对数换成二进制单位。点集 S 非空，凸包半周长写作 $w(S)$；线段算长度，一个点算零。
+沿用 OpenAI [12 月 14 日稿 §1.1–1.2](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L121-L243) 的一份几何价 H 和一份满足比较的有限处价 P。同一段证明里固定一份，记作 $\Pi$。以下统一用 $V=\Pi/\log 2$，把原稿自然对数换成二进制单位。点集 S 非空，凸包半周长写作 $w(S)$；线段算长度，一个点算零。
 
 - 单点取值按标量的最高价算；添加或删掉无用的一维因子不改价。两张表独立制作，重合处由同一个人拿两份输入，价相加。一份表局部做线性变换，价不升。几何侧可用代数数；有限处只用该处整数，包括本页的 $0,1,-1$。单个非零数的几何价为 0；整数 1 的两种价都是 0。
 - 有至少两个不同点时，把 m 份同价表放进互不相交的块，**每一点**都标出块号，价多 $w(S)\log_2 m$。不同价时不超过最高价再加这么多。把块号在各处抹掉，得到普通和，所以它也服从这个上界。特别地，全员共享一个二值号的表 $D_S$ 恰值 $w(S)$。
 - 以下有限处 P 限于**对所有非零整表都有 $P\le H$** 的情形，例如上述定理的支撑内、同一次抽取、任意固定正尺度。这里只用比较把几何上界交给有限处，不另选使每张表最便宜的 P。
-- 还有一条不显然的工具：固定一张非零表，让每一条腿的位置各自匀速直线移动，价格随时间是**凸函数**，即两时刻之间的价不高于直线插值。采用原稿[引理 2.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L765-L798)；运动途中重合的腿交给同一人。**结论以这些性质为条件**，不在这里重证凸性或存在性。
+- 还有一条不显然的工具：固定一张非零表，让每一条腿的位置各自匀速直线移动，价格随时间是**凸函数**，即两时刻之间的价不高于直线插值。采用原稿[引理 2.1](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L819-L842)；运动途中重合的腿交给同一人。**结论以这些性质为条件**，不在这里重证凸性或存在性。
 
 把一份节目单写成多项式：亮灯集合 I 对应单项式 $x_I=\prod_{i\in I}x_i$，空集对应 1。于是 $D_S=1+x_S$，单灯表 $X_S=\sum_{i\in S}x_i$。普通乘法只在不同标签上用；两张表即使同地也先各用自己的位。令 $F(S)=V(X_S)$。
 
@@ -82,7 +82,7 @@ $$
 
 <details><summary>把标签送到并集其他点，要给它留多少钱？</summary>
 
-重推 [OpenAI 原稿混合引理与命题 3.5](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L1699-L1766) 的二值版。假设 U 已经在一批点 R 明记同一个号 i。所谓新记一份，就是给每一行另附一个按该号选出的基向量。抹掉新号能取回 U，故价不会下降。在已有记录处可直接复制，价不升；在它们的凸包内，靠位置凸性，上述两个界也夹成了等号。**所以在凸包内抄写一定不加价。**
+重推 [OpenAI 原稿混合引理与命题 3.5](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L1846-L1903) 的二值版。假设 U 已经在一批点 R 明记同一个号 i。所谓新记一份，就是给每一行另附一个按该号选出的基向量。抹掉新号能取回 U，故价不会下降。在已有记录处可直接复制，价不升；在它们的凸包内，靠位置凸性，上述两个界也夹成了等号。**所以在凸包内抄写一定不加价。**
 
 反过来，出界就一定要多付吗？试在一条线上把独立的二值号 $m$ 记在 $0,1,3$，把 $n$ 记在 $0,1,4$。只在 $R=\{0,1\}$ 另记 $i=m\oplus n$（相加取奇偶）。点 $2$ 不在 R 的凸包里，却在 m 和 n 各自的记录点的凸包里。分别抄来这两位，在 2 算出 i，再抹掉两份临时记录，还是没加价。只看谁**明记**了 i，会漏掉这种合算的办法。
 
@@ -169,7 +169,9 @@ $$
 w(S)\log 2=P(X_S)\le P(T_{S,N})\le H(T_{S,N})\le w(S)\log 2.
 $$
 
-同一素数、同一尺度、同一次有支撑保证的取样下，损失 $H-P$ 为零。不是说在每个地方都找到了同一组可逆变换。</details>
+同一素数、同一尺度、同一次有支撑保证的取样下，损失 $H-P$ 为零。不是说在每个地方都找到了同一组可逆变换。
+
+</details>
 
 **只改一格，价钱真的会上涨吗？** 取五盏灯，从 $N=0$ 出发，三亮仍填 0，只把五亮那格改成 1。新表是 $T=X_S+x_S$。把两盏放在 $(0,\pm h)$，另三盏放在 $(1,-h),(1,0),(1,h)$。先取 $h=1/4$，原来的单灯表值半周长 $1+2h=3/2$。试猜新表还值这个数吗？
 

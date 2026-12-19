@@ -18,7 +18,7 @@
 
 ## 二、把三笔账相加，为何找不到最贵的一张？
 
-先沿用原稿 [§2 末的直线反例](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L522-L539)。A、B、C 在 0、1、2。每个单位区间取一道竖切，记两次对数秩之和。第一张只接 AB，第二张只接 BC，各有 16 种取值。在三人的空间都划出互不相交的两个块，作**直和**，没接线的人在自己的块里也有一个固定向量。
+先沿用原稿 [§2 末的直线反例](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L561-L581)。A、B、C 在 0、1、2。每个单位区间取一道竖切，记两次对数秩之和。第一张只接 AB，第二张只接 BC，各有 16 种取值。在三人的空间都划出互不相交的两个块，作**直和**，没接线的人在自己的块里也有一个固定向量。
 
 | 对象 | 左切的秩 | 右切的秩 | 两处对数相加 |
 |---|---|---|---|
@@ -34,7 +34,7 @@
 
 ## 三、从原稿的一条不等式算回每位费用
 
-上游 2026-11-24 稿讨论精确变换。12 月 11 日版[原稿 §1.1–1.2，定理 1.1 及其推论](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L152-L284)把目标限定为共享指标的乘积，处理**同一个分解里的两种误差**。先接受原稿的存在性和稳定性结论，以下给出可以自己重推的后半段。此处对数均以 2 为底。
+上游 2026-11-24 稿讨论精确变换。12 月 11 日版[原稿 §1.1–1.2，定理 1.1 及其推论](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L167-L301)把目标限定为共享指标的乘积，处理**同一个分解里的两种误差**。先接受原稿的存在性和稳定性结论，以下给出可以自己重推的后半段。此处对数均以 2 为底。
 
 在点集 S 上记凸包半周长为 $\Delta>0$。一种合用的计价是 $H=\Delta\log\varphi$：局部映射不增价，乘积的价相加，直和时是 **$\varphi$ 相加**。不同点集上的计价还须相容，且每条二值线的价就是其长度。对共享指标乘积 Y，各套计价给出同一值 $w(Y)$；别的表未必，原稿取平面上所有这类复数计价系统在该处的逐点上确界 $\mathcal P$。
 
@@ -74,6 +74,6 @@ $$
 
 可以亲手跨过第一关：[三阶整数例、原稿定理 2.1、Feng 的投影改进与分母的代价](../evidence/tensor-minors.md)。同一批 144 种变动，行列式整除放过 48 种，而真正能降秩的只有 24 种。
 
-[§2](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L401-L482)可以用同一非零子式的大小和整除性守住每一道切割。第二节的账本却说明这还不够。[原稿路线说明](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L365-L392)把允许两错的比较、格点盒内反复收缩和边界恢复、逐维构造这些比较所需的空间分开，最后才回到域迹。没有从切割估计直接跳到一般谱界。
+[§2](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L432-L518)可以用同一非零子式的大小和整除性守住每一道切割。第二节的账本却说明这还不够。[原稿路线说明](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L392-L415)把允许两错的比较、格点盒内反复收缩和边界恢复、逐维构造这些比较所需的空间分开，最后才回到域迹。没有从切割估计直接跳到一般谱界。
 
 2026-12-14 版[同时比较稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L174-L243)关心的是**不同张量与尺度能否用同一次局部选择**，不是给三角形换了个常数，更不是原稿第二版。可继续做[域迹、取整与两处素数的矩阵比较](../evidence/tensor-places.md)。[Feng 的讲解稿 v1 附录 B](https://arxiv.org/html/2612.21913v1)也单列了依赖范围。这里核到定义、引言、切割估计及上述代入；没有重建带误差的谱系统，未复核全部转移定理，未运行 Lean。核验边界和各版链接见[查版记录](../evidence/tensor-status.md)。
