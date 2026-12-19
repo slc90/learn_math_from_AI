@@ -20,7 +20,7 @@ $$
 
 </details>
 
-现在 $0<\beta<1$。让 $m=\lfloor\beta^{-n}\rfloor$，则 $m\beta^n=1-\delta$，$0<\delta<\beta^n$，因为 $\beta^n$ 是无理数。把这个数的两个读数相加，得到
+以下取 $n\ge1$。由于 $0<\beta<1$，$\beta^n$ 也在 0 和 1 之间。让 $m=\lfloor\beta^{-n}\rfloor$，则 $m\beta^n=1-\delta$，$0<\delta<\beta^n$，因为 $\beta^n$ 是无理数。把这个数的两个读数相加，得到
 
 $$
 G=mT_n=(1-\delta)+m\alpha^n,\qquad
