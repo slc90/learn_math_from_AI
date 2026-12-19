@@ -19,7 +19,7 @@
 | 7 李理论及推广 | [转盘](../routes/symmetry.md)的权与[异轴旋转](../routes/rotations.md)的括号、矩阵块：何时只乘标量不够 | 非紧群表示未走 |
 | 8 分析 | [求积](../routes/analysis.md)、[测度](../routes/measure.md)、[单叶映射](../routes/complex.md)、[级数修正](../routes/series.md)、[可和法](../routes/averages.md)、[最近点](../routes/spaces.md)、[交换关系的修复](../routes/operators.md)：逐点表现能否给统一保证；[调和分析与 Kakeya](../routes/kakeya.md)量多方向重叠 | 酉对的提升问题不代表一般算子代数分类 |
 | 9 动力系统 | [带出口的翻倍](../routes/dynamics.md)：存活比例和永不逃逸的集合各怎样变 | 不是一般遍历定理或刚性问题 |
-| 10 偏微分方程 | [热环与细棒](../routes/heat.md)：换边界会抹掉哪种模式，单点能否看见 | 非线性正则性、随机偏微分方程空 |
+| 10 偏微分方程 | [热环与细棒](../routes/heat.md)：换边界会抹掉哪种模式，单点能否看见；[守恒律与激波](../routes/shocks.md)比较弱解和熵解 | 标量熵解不等于一般非线性系统的正则性；随机偏微分方程待补 |
 | 11 数学物理 | [磁铁分界](../routes/physics.md)辨计数漏项、[成对测量](../routes/quantum.md)辨经典与量子界、[光路](../routes/light.md)辨驻定与最快 | 不含量子场论、引力场方程求解 |
 | 12 概率 | [集卡](../routes/probability.md)看相关、[随机游走](../routes/randomwalk.md)分清首返、重访和等待 | 连续时间随机分析空 |
 | 13 组合 | [接桥路](../routes/bridges.md)、[挪砖](../routes/tiles.md)、[偏序排队](../routes/order.md)：局部改动能否完成或排除整份方案 | 不替代随机图与极值结构 |
