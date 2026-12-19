@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 358" width="990" height="358" role="img" aria-labelledby="title desc">
+  <title id="title">用两点相接，把单灯表的下界从长条传给多边形</title>
+  <desc id="desc">三个平行四边形沿相同方向拼成长条；一个平行四边形沿对角线分成两块三角形；一个四边形向外补回三四五三角形，得到大三角形。绿色粗线是两表共用的边。</desc>
+  <style>
+    text { font: 17px 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; fill:#243b53; text-anchor:middle }
+    .head { font-size:19px; font-weight:600 }
+    .body { fill:#dcecf8; stroke:#245980; stroke-width:2.4; stroke-linejoin:round }
+    .extra { fill:#ffe4bd; stroke:#ae5d29; stroke-width:2.4; stroke-linejoin:round }
+    .shared { fill:none; stroke:#007466; stroke-width:4.5; stroke-linecap:round }
+    .line { fill:none; stroke:#47657b; stroke-width:1.6 }
+    .num { font: italic 18px Georgia, serif }
+    .dot { fill:#173e57; stroke:#fff; stroke-width:1.4 }
+  </style>
+  <rect x="1" y="1" width="988" height="356" rx="18" fill="#fcfbf7" stroke="#b4c4ce"/>
+  <path class="line" d="M330 24v308M660 24v308" opacity=".3"/>
+  <g transform="translate(0 0)">
+    <text x="165" y="36" class="head">沿一边接成长条</text>
+    <path class="body" d="M41 220l35-119h213l-35 119Z"/>
+    <path class="extra" d="M112 220l35-119h71l-35 119Z"/>
+    <path class="shared" d="M112 220l35-119M183 220l35-119"/>
+    <path class="line" d="M41 233v29m0-11h213m0-18v29M76 89v-16m0 8h71m0-8v16"/>
+    <text class="num" x="111" y="70">|u|</text><text class="num" x="35" y="157">|v|</text>
+    <text class="num" x="147" y="274">3|u|</text>
+    <circle cx="41" cy="220" r="5.5" class="dot"/><circle cx="254" cy="220" r="5.5" class="dot"/>
+    <text x="165" y="310">中间的点都可以删，</text>
+    <text x="165" y="335">只留底边两端就够。</text>
+  </g>
+  <g transform="translate(330 0)">
+    <text x="165" y="36" class="head">沿对角线拆开</text>
+    <path class="body" d="M39 232L94 89L236 232Z"/>
+    <path class="extra" d="M94 89H291L236 232Z"/>
+    <path class="shared" d="M94 89L236 232"/>
+    <circle cx="94" cy="89" r="5" class="dot"/><circle cx="236" cy="232" r="5" class="dot"/>
+    <text class="num" x="79" y="79">b</text><text class="num" x="249" y="250">c</text>
+    <text class="num" x="110" y="191">A</text><text class="num" x="218" y="143">B</text>
+    <text x="165" y="310">两块半周长相加，</text><text x="165" y="335">恰好多算一条共边。</text>
+  </g>
+  <g transform="translate(660 0)">
+    <text x="165" y="36" class="head">把切去的角补回去</text>
+    <path class="body" d="M93 61L237 253H165L93 157Z"/>
+    <path class="extra" d="M93 253V157L165 253Z"/>
+    <path class="shared" d="M93 157L165 253"/>
+    <g class="dot"><circle cx="93" cy="61" r="4.6"/><circle cx="93" cy="157" r="4.6"/><circle cx="93" cy="253" r="4.6"/><circle cx="165" cy="253" r="4.6"/><circle cx="237" cy="253" r="4.6"/></g>
+    <g class="num"><text x="75" y="66" class="num">d</text><text x="75" y="161" class="num">c</text><text x="75" y="270" class="num">P</text><text x="165" y="274" class="num">b</text><text x="249" y="270" class="num">a</text></g>
+    <text x="129" y="274">3</text><text x="73" y="212">4</text><text x="145" y="200">5</text><text x="197" y="149">10</text>
+    <text x="165" y="310">小三角形半周长 6，</text><text x="165" y="335">补回后只多了 1。</text>
+  </g>
+</svg>
