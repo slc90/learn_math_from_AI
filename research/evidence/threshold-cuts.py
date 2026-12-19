@@ -6,6 +6,23 @@ from itertools import combinations, permutations
 from math import comb, log, log1p, exp, sqrt
 
 
+def pentagon():
+    cycle = {(1, 2), (2, 3), (3, 4), (4, 5), (1, 5)}
+    graph = cycle | {(1, 3)}
+    triangles = [set(combinations(t, 2)) for t in combinations(range(1, 6), 3)]
+    assert sum(face <= graph for face in triangles) == 1
+
+    def proper(edges, red):
+        return all((i in red) != (j in red) for i, j in edges)
+
+    alternative = graph - {(1, 2)}
+    for edges in (cycle, alternative):
+        assert len(edges) == 5 and not any(face <= edges for face in triangles)
+    assert proper(alternative, {1, 2, 4})
+    assert not any(proper(cycle, {i for i in range(1, 6) if mask >> (i-1) & 1})
+                   for mask in range(32))
+
+
 def exhaustive(n):
     edges = list(combinations(range(n), 2))
     bit = {e: 1 << i for i, e in enumerate(edges)}
@@ -104,6 +121,7 @@ def fano():
 
 
 if __name__ == '__main__':
+    pentagon()
     exhaustive(5)
     exhaustive(6)
     strict_example()
