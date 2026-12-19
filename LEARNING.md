@@ -110,6 +110,7 @@
 - [行星明明只遮一格，挡住了多少光](routes/stars.md)
 - [温度计报了 2 和 6，暗流让水升温多少？](routes/filtering.md)
 - [圆环和圆片，外面量得出差别吗？](routes/potential.md)
+- [两颗珠子发出的两个音，能听出弹簧有多硬吗？](routes/spectrum.md)
 
 </details>
 

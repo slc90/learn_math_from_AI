@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="253" viewBox="0 0 816 253" role="img" aria-labelledby="t d">
+  <title id="t">墙间两串弹簧</title>
+  <desc id="d">两侧固定墙间各有两个相同的珠子。甲盒三根弹簧硬度为五五五，乙盒为九四三。</desc>
+  <rect x="1" y="1" width="814" height="251" rx="14" fill="#fcfaf6" stroke="#d6dce5"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#293953">
+    <text x="55" y="92" font-size="24" fill="#086d66">甲</text>
+    <path d="M108 49 V117" stroke="#293953" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 53 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 63 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 73 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 83 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 93 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 103 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 113 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 49 V117" stroke="#293953" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 53 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 63 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 73 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 83 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 93 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 103 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 113 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 83 h33 l6 -12 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l6 -12 H318" stroke="#086d66" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="213" y="58" font-size="22" fill="#086d66">5</text>
+    <path d="M318 83 h33 l6 -12 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l6 -12 H528" stroke="#086d66" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="423" y="58" font-size="22" fill="#086d66">5</text>
+    <path d="M528 83 h33 l6 -12 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l6 -12 H738" stroke="#086d66" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="633" y="58" font-size="22" fill="#086d66">5</text>
+    <circle cx="318" cy="83" r="19" fill="#f8eacc" stroke="#293953" stroke-width="2"/>
+    <circle cx="528" cy="83" r="19" fill="#f8eacc" stroke="#293953" stroke-width="2"/>
+    <text x="55" y="208" font-size="24" fill="#405aa3">乙</text>
+    <path d="M108 165 V233" stroke="#293953" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 169 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 179 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 189 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 199 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 209 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 219 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 229 l-11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 165 V233" stroke="#293953" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 169 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 179 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 189 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 199 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 209 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 219 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M738 229 l11 7" stroke="#293953" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M108 199 h33 l6 -12 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l6 -12 H318" stroke="#405aa3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="213" y="174" font-size="22" fill="#405aa3">9</text>
+    <path d="M318 199 h33 l6 -12 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l6 -12 H528" stroke="#405aa3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="423" y="174" font-size="22" fill="#405aa3">4</text>
+    <path d="M528 199 h33 l6 -12 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -24 l12 24 l6 -12 H738" stroke="#405aa3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="633" y="174" font-size="22" fill="#405aa3">3</text>
+    <circle cx="318" cy="199" r="19" fill="#f8eacc" stroke="#293953" stroke-width="2"/>
+    <circle cx="528" cy="199" r="19" fill="#f8eacc" stroke="#293953" stroke-width="2"/>
+  </g>
+</svg>

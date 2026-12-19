@@ -17,7 +17,7 @@
 | 5 几何 | [剪拼](../routes/geometry.md)、[曲率](../routes/curvature.md)、[凸集覆盖](../routes/convex.md)与[位置和动量的窗口](../routes/symplectic.md)：局部数据能否担保整图，体积能否判嵌入；[几何流](../routes/curves.md)比较面积消耗与奇点；[整体分析](../routes/paths.md)用路径空间读临界点；[接触几何](../routes/contact.md)数 Reeb 弦的端点 | 辛嵌入和接触弦不是同一问题；一致凸的维数与边界条件均不可略 |
 | 6 拓扑 | [邻域与序列](../routes/neighborhoods.md)、[绳结换交叉](../routes/topology.md)、[洞的延续](../routes/persistence.md)、[添一维后消去](../routes/stable.md)；[同伦论](../routes/homotopy.md)追 Hopf 类升维后剩什么 | 向量丛的稳定消去与球面的稳定同伦是两问；算到首个正稳定茎，不是一般分类 |
 | 7 李理论及推广 | [转盘](../routes/symmetry.md)的权与[异轴旋转](../routes/rotations.md)的括号、矩阵块：何时只乘标量不够 | 非紧群表示未走 |
-| 8 分析 | [求积](../routes/analysis.md)、[测度](../routes/measure.md)、[单叶映射](../routes/complex.md)、[级数修正](../routes/series.md)、[可和法](../routes/averages.md)、[最近点](../routes/spaces.md)、[交换关系的修复](../routes/operators.md)：逐点表现能否给统一保证；[调和分析与 Kakeya](../routes/kakeya.md)量多方向重叠；[势论与容量](../routes/potential.md)从外部测量比较集合；[特殊函数](../routes/special.md)用权和递推追零点 | 酉对的提升问题不代表一般算子代数分类 |
+| 8 分析 | [求积](../routes/analysis.md)、[测度](../routes/measure.md)、[单叶映射](../routes/complex.md)、[级数修正](../routes/series.md)、[可和法](../routes/averages.md)、[最近点](../routes/spaces.md)、[交换关系的修复](../routes/operators.md)：逐点表现能否给统一保证；[调和分析与 Kakeya](../routes/kakeya.md)量多方向重叠；[势论与容量](../routes/potential.md)从外部测量比较集合；[特殊函数](../routes/special.md)用权和递推追零点；[谱与逆谱](../routes/spectrum.md)看夹住哪颗珠子才能还原 | 酉对的提升问题不代表一般算子代数分类 |
 | 9 动力系统 | [带出口的翻倍](../routes/dynamics.md)：存活比例和永不逃逸的集合各怎样变 | 不是一般遍历定理或刚性问题 |
 | 10 偏微分方程 | [热环与细棒](../routes/heat.md)：换边界会抹掉哪种模式，单点能否看见；[守恒律与激波](../routes/shocks.md)比较弱解和熵解；[随机热方程](../routes/noise.md)查模式叠加能否逐点读 | 标量熵解不等于一般系统的正则性；随机热方程只及加性例 |
 | 11 数学物理 | [磁铁分界](../routes/physics.md)辨计数漏项、[成对测量](../routes/quantum.md)辨经典与量子界、[光路](../routes/light.md)辨驻定与最快；[格点规范场](../routes/gauge.md)看双环的关联；[动理学极限](../routes/kinetic.md)追从粒子到方程的相关 | 格点问题只开了量子场论的一扇窗；不含一般连续极限和引力场方程求解 |
@@ -52,8 +52,8 @@
 
 [arXiv 分类页](https://arxiv.org/category_taxonomy)的 Mathematics 栏有 32 个入口。下面省去 `math.`；按题找稿，不声称引用论文都投在这些栏。
 
-- **有落点**：LO、CO、NT；AC、AG、CT、GR、QA、RA、RT；AT、DG、GN、GT、KT、MG、SG；AP、CA、CV、DS、FA、OA；IT、MP、NA、OC、PR、ST。这里 AC 包括多项式与局部环的同调，CV 落在一元与二元，KT 是拓扑侧。IT 是 `cs.IT` 的别名，MP 是 `math-ph` 的别名；反过来 `cs.NA`、`stat.TH` 分别指 NA、ST，不能重复计数。
-- **接或旁**：SP 看热棒的特征模式，尚未独立追谱；HO 看史料与教育旁证。GM 是一般入口，不评分。
+- **有落点**：LO、CO、NT；AC、AG、CT、GR、QA、RA、RT；AT、DG、GN、GT、KT、MG、SG；AP、CA、CV、DS、FA、OA、SP；IT、MP、NA、OC、PR、ST。这里 AC 包括多项式与局部环的同调，CV 落在一元与二元，KT 是拓扑侧。IT 是 `cs.IT` 的别名，MP 是 `math-ph` 的别名；反过来 `cs.NA`、`stat.TH` 分别指 NA、ST，不能重复计数。
+- **接或旁**：热棒的特征模式原来只接触 SP，现另有逆谱问题；HO 看史料与教育旁证。GM 是一般入口，不评分。
 - **目录看不见的空白**：只搜 `math.*` 会错过 `stat.ML`、`eess.IV`、`eess.SP`、`physics.geo-ph`、`astro-ph.EP` 等入口；金融数学另从离散鞅找证据，不能靠硬币博弈补上。
 
 <a id="changes"></a>
