@@ -66,6 +66,8 @@ $$
 
 ## 四、原稿在哪一步离开初等论证？
 
+可以亲手跨过第一关：[三阶整数例、原稿定理 2.1、Feng 的投影改进与分母的代价](../evidence/tensor-minors.md)。同一批 144 种变动，行列式整除放过 48 种，而真正能降秩的只有 24 种。
+
 [§2](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L401-L482)可以用同一非零子式的大小和整除性守住每一道切割。第二节的账本却说明这还不够。[原稿路线说明](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L365-L392)把允许两错的比较、格点盒内反复收缩和边界恢复、逐维构造这些比较所需的空间分开，最后才回到域迹。没有从切割估计直接跳到一般谱界。
 
 2026-12-14 版[同时比较稿](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L174-L243)关心的是**不同张量与尺度能否用同一次局部选择**，不是给三角形换了个常数，更不是原稿第二版。[Feng 的讲解稿 v1 附录 B](https://arxiv.org/html/2612.21913v1)也单列了依赖范围。这里核到定义、引言、切割估计及上述代入；没有重建带误差的谱系统，未复核全部转移定理，未运行 Lean。核验边界和各版链接见[查版记录](../evidence/tensor-status.md)。
