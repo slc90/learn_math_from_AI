@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="614" height="232" viewBox="0 0 614 232" role="img" aria-labelledby="t d">
+  <title id="t">两个推出共用中间一列</title>
+  <desc id="d">上排从 K 分别指向 L 和 R，下排从 D 分别指向 X 和 Y，三列各自向下。</desc>
+  <rect x="1" y="1" width="612" height="230" rx="14" fill="#fcfaf6" stroke="#d6dce5"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#293953">
+  <defs><marker id="arr" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#293953"/></marker></defs>
+    <path d="M269 49 L124 49" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M345 49 L490 49" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M86 80 L86 149" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M307 80 L307 149" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M528 80 L528 149" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M269 180 L124 180" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M345 180 L490 180" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <rect x="56" y="25" width="60" height="48" rx="11" fill="#fff" stroke="#405aa3" stroke-width="2"/>
+    <text x="86" y="58" font-size="26" fill="#405aa3">L</text>
+    <rect x="277" y="25" width="60" height="48" rx="11" fill="#fff" stroke="#086d66" stroke-width="2"/>
+    <text x="307" y="58" font-size="26" fill="#086d66">K</text>
+    <rect x="498" y="25" width="60" height="48" rx="11" fill="#fff" stroke="#405aa3" stroke-width="2"/>
+    <text x="528" y="58" font-size="26" fill="#405aa3">R</text>
+    <rect x="56" y="156" width="60" height="48" rx="11" fill="#fff" stroke="#405aa3" stroke-width="2"/>
+    <text x="86" y="189" font-size="26" fill="#405aa3">X</text>
+    <rect x="277" y="156" width="60" height="48" rx="11" fill="#fff" stroke="#086d66" stroke-width="2"/>
+    <text x="307" y="189" font-size="26" fill="#086d66">D</text>
+    <rect x="498" y="156" width="60" height="48" rx="11" fill="#fff" stroke="#405aa3" stroke-width="2"/>
+    <text x="528" y="189" font-size="26" fill="#405aa3">Y</text>
+  </g>
+</svg>

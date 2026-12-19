@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="194" viewBox="0 0 680 194" role="img" aria-labelledby="t d">
+  <title id="t">两张图各有一班去程船</title>
+  <desc id="d">甲图从柳岸到钟楼，乙图从西渡到东渡。两条记录的起点相同，终点也相同。</desc>
+  <rect x="1" y="1" width="678" height="192" rx="14" fill="#fcfaf6" stroke="#d6dce5"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#293953">
+  <defs><marker id="arr" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#293953"/></marker></defs>
+    <text x="56" y="63" font-size="19" fill="#ac4228">甲图</text>
+    <rect x="118" y="32" width="108" height="48" rx="7" fill="#fff" stroke="#ac4228" stroke-width="2"/>
+    <rect x="511" y="32" width="108" height="48" rx="7" fill="#fff" stroke="#ac4228" stroke-width="2"/>
+    <text x="172" y="63" font-size="21" fill="#293953">柳岸</text>
+    <text x="565" y="63" font-size="21" fill="#293953">钟楼</text>
+    <path d="M240 56H496" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="368" y="46" font-size="20" fill="#ac4228">早班</text>
+    <text x="56" y="151" font-size="19" fill="#405aa3">乙图</text>
+    <rect x="118" y="120" width="108" height="48" rx="7" fill="#fff" stroke="#405aa3" stroke-width="2"/>
+    <rect x="511" y="120" width="108" height="48" rx="7" fill="#fff" stroke="#405aa3" stroke-width="2"/>
+    <text x="172" y="151" font-size="21" fill="#293953">西渡</text>
+    <text x="565" y="151" font-size="21" fill="#293953">东渡</text>
+    <path d="M240 144H496" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="368" y="134" font-size="20" fill="#405aa3">晚班</text>
+  </g>
+</svg>

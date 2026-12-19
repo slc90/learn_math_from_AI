@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="232" viewBox="0 0 450 232" role="img" aria-labelledby="t d">
+  <title id="t">沿两路送到合图</title>
+  <desc id="d">从接口 K 向右经 A 或向下经 B，最后都到 P。</desc>
+  <rect x="1" y="1" width="448" height="230" rx="14" fill="#fcfaf6" stroke="#d6dce5"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#293953">
+  <defs><marker id="arr" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#293953"/></marker></defs>
+    <path d="M126 49 L324 49" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="225" y="37" font-size="25" fill="#293953" font-style="italic">i</text>
+    <path d="M88 80 L88 148" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="68" y="120" font-size="25" fill="#293953" font-style="italic">j</text>
+    <path d="M126 179 L324 179" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="225" y="167" font-size="25" fill="#293953" font-style="italic">b</text>
+    <path d="M362 80 L362 148" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="342" y="120" font-size="25" fill="#293953" font-style="italic">a</text>
+    <rect x="58" y="25" width="60" height="48" rx="11" fill="#fff" stroke="#086d66" stroke-width="2"/>
+    <text x="88" y="58" font-size="26" fill="#086d66">K</text>
+    <rect x="332" y="25" width="60" height="48" rx="11" fill="#fff" stroke="#405aa3" stroke-width="2"/>
+    <text x="362" y="58" font-size="26" fill="#405aa3">A</text>
+    <rect x="58" y="155" width="60" height="48" rx="11" fill="#fff" stroke="#405aa3" stroke-width="2"/>
+    <text x="88" y="188" font-size="26" fill="#405aa3">B</text>
+    <rect x="332" y="155" width="60" height="48" rx="11" fill="#fff" stroke="#ac4228" stroke-width="2"/>
+    <text x="362" y="188" font-size="26" fill="#ac4228">P</text>
+  </g>
+</svg>

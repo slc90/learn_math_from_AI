@@ -42,6 +42,7 @@
 - [把点渐渐连起来，这还是刚才的洞吗](routes/persistence.md)
 - [球面上添一根轴，原来的差别还在吗](routes/stable.md)
 - [想解开绳结，换哪一个交叉](routes/topology.md)
+- [两张图合起来，过河的船有几班？](routes/gluing.md)
 
 </details>
 
