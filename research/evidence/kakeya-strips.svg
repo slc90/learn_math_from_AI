@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 432" width="800" height="432" role="img" aria-labelledby="title desc">
+  <title id="title">横带上移一格，三重交叠从菱形变成一个点</title>
+  <desc id="desc">两条斜带的中心线为 y 等于正负 x，横带的中心线在左图为 y 等于零，右图为 y 等于一。所有涂带都沿竖直方向量宽一格，横坐标从负二到二。</desc>
+  <rect width="800" height="432" rx="14" fill="#f8f7f2"/>
+  <defs>
+    <g id="cross">
+      <path d="M-120 -150V150 M-60 -150V150 M0 -150V150 M60 -150V150 M120 -150V150 M-120 -120H120 M-120 -60H120 M-120 0H120 M-120 60H120 M-120 120H120" stroke="#c2cbc9"/>
+      <path d="M-120 90L120 -150V-90L-120 150Z" fill="#258586" fill-opacity=".39" stroke="#146066" stroke-width="2"/>
+      <path d="M-120 -150L120 90V150L-120 -90Z" fill="#7660b0" fill-opacity=".35" stroke="#5d5094" stroke-width="2"/>
+      <path d="M-120 120L120 -120 M-120 -120L120 120" stroke="#293a57" stroke-dasharray="5 5"/>
+      <g font-size="17" fill="#405060"><text x="-140" y="6">0</text><text x="-140" y="-54">1</text><text x="-120" y="174">−2</text><text y="174">0</text><text x="120" y="174">2</text></g>
+    </g>
+    <g id="band">
+      <rect x="-120" y="-30" width="240" height="60" fill="#ffad4d" fill-opacity=".52" stroke="#ae5813" stroke-width="2"/>
+      <path d="M-120 0H120" stroke="#7c451b" stroke-dasharray="5 5"/>
+    </g>
+  </defs>
+  <g text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#25334b" font-size="20">
+    <text x="202" y="32" font-weight="bold">甲 · 三条中线共点</text>
+    <text x="598" y="32" font-weight="bold">乙 · 只把横带上移一格</text>
+    <g transform="translate(202 203)"><use href="#cross"/><use href="#band"/><path d="M0 -30L30 0L0 30L-30 0Z" fill="#293a57" stroke="#fff" stroke-width="2"/></g>
+    <g transform="translate(598 203)"><use href="#cross"/><use href="#band" y="-60"/><circle cy="-30" r="4" fill="#293a57" stroke="#fff"/></g>
+    <text x="400" y="414" font-size="17">虚线为中线　｜　深色标出三条带同时盖到的地方</text>
+  </g>
+</svg>

@@ -17,7 +17,7 @@
 | 5 几何 | [剪拼](../routes/geometry.md)、[曲率](../routes/curvature.md)、[凸集覆盖](../routes/convex.md)与[位置和动量的窗口](../routes/symplectic.md)：局部数据能否担保整图，体积能否判嵌入；[几何流](../routes/curves.md)比较面积消耗与奇点；[整体分析](../routes/paths.md)用路径空间读临界点；[接触几何](../routes/contact.md)数 Reeb 弦的端点 | 辛嵌入和接触弦不是同一问题；一致凸的维数与边界条件均不可略 |
 | 6 拓扑 | [邻域与序列](../routes/neighborhoods.md)、[绳结换交叉](../routes/topology.md)、[洞的延续](../routes/persistence.md)、[添一维后消去](../routes/stable.md)；[同伦论](../routes/homotopy.md)追 Hopf 类升维后剩什么 | 向量丛的稳定消去与球面的稳定同伦是两问；算到首个正稳定茎，不是一般分类 |
 | 7 李理论及推广 | [转盘](../routes/symmetry.md)的权与[异轴旋转](../routes/rotations.md)的括号、矩阵块：何时只乘标量不够 | 非紧群表示未走 |
-| 8 分析 | [求积](../routes/analysis.md)、[测度](../routes/measure.md)、[单叶映射](../routes/complex.md)、[级数修正](../routes/series.md)、[可和法](../routes/averages.md)、[最近点](../routes/spaces.md)、[交换关系的修复](../routes/operators.md)：逐点表现能否给统一保证 | 酉对的提升问题不代表一般算子代数分类 |
+| 8 分析 | [求积](../routes/analysis.md)、[测度](../routes/measure.md)、[单叶映射](../routes/complex.md)、[级数修正](../routes/series.md)、[可和法](../routes/averages.md)、[最近点](../routes/spaces.md)、[交换关系的修复](../routes/operators.md)：逐点表现能否给统一保证；[调和分析与 Kakeya](../routes/kakeya.md)量多方向重叠 | 酉对的提升问题不代表一般算子代数分类 |
 | 9 动力系统 | [带出口的翻倍](../routes/dynamics.md)：存活比例和永不逃逸的集合各怎样变 | 不是一般遍历定理或刚性问题 |
 | 10 偏微分方程 | [热环与细棒](../routes/heat.md)：换边界会抹掉哪种模式，单点能否看见 | 非线性正则性、随机偏微分方程空 |
 | 11 数学物理 | [磁铁分界](../routes/physics.md)辨计数漏项、[成对测量](../routes/quantum.md)辨经典与量子界、[光路](../routes/light.md)辨驻定与最快 | 不含量子场论、引力场方程求解 |
