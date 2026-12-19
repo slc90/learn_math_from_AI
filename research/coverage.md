@@ -11,7 +11,7 @@
 | 节 | 能重做的一个判断 | 不能据此认领的部分 |
 |---|---|---|
 | 1 逻辑 | [冲突卡](../routes/logic.md)的首选能否算出、[盒子](../routes/foundations.md)的名单是否存在、[机器声明](../routes/formalization.md)谁先选界 | 读量词不等于重验整库；模型论薄 |
-| 2 代数 | [消元](../routes/algebra.md)、[恒等式](../routes/identities.md)、[换根](../routes/roots.md)、[配方](../routes/polynomials.md)；[编辫](../routes/braid.md)要两条交叉路径给同一张表；[算术张量几何](../routes/tensor.md)从接线追问逐点线性变换的代价；[范畴论](../routes/gluing.md)合图能否唯一接下相容委托 | 未系统处理模与理想的结构；编辫不替代全部量子群 |
+| 2 代数 | [消元](../routes/algebra.md)、[恒等式](../routes/identities.md)、[换根](../routes/roots.md)、[配方](../routes/polynomials.md)；[编辫](../routes/braid.md)要两条交叉路径给同一张表；[算术张量几何](../routes/tensor.md)从接线追问逐点线性变换的代价；[范畴论](../routes/gluing.md)合图能否唯一接下相容委托；[同调代数](../routes/exactness.md)张量后缺哪一项 | 未系统处理模与理想的结构；编辫不替代全部量子群 |
 | 3 数论 | [单位分数](../routes/fractions.md)的限额、[分拆](../routes/number.md)的余数、[长素数间隙](../routes/primes.md)的覆盖 | 借变换公式不算走通自守形式 |
 | 4 代数与复几何 | [曲面上的直线](../routes/intersections.md)随参数绕圈后是否换位；[双圆盘](../routes/several.md)的孤立缺口能否填 | 只在具体域看函数延拓，不代表一般复流形 |
 | 5 几何 | [剪拼](../routes/geometry.md)、[曲率](../routes/curvature.md)、[凸集覆盖](../routes/convex.md)与[位置和动量的窗口](../routes/symplectic.md)：局部数据能否担保整图，体积能否判嵌入 | 辛容量只做具体凸体；接触几何仍薄 |
@@ -40,7 +40,7 @@
 | 对象 | 实：已有可检验的小题 | 接、旁或空 |
 |---|---|---|
 | 逻辑、离散与史料 | 03 选择与可计算性；05 图与分拆；06 线性扩张；08 恒等式有限基 | 01 旁：档案互证；97 旁：教学实验解读 |
-| 数与代数 | 11 分拆余数与筛；12 三次扩张；13 商环与限定分母；14 曲面直线；15 消元；16 [半环](https://msc2020.org/MSC_2020.pdf#page=46)；17 李括号；18 图的推出与改写；19 [拓扑 K 理论](https://msc2020.org/MSC_2020.pdf#page=56)的稳定消去；20 根的置换；22 旋转群 | 图的推出不自动给出任意接口的删改规则 |
+| 数与代数 | 11 分拆余数与筛；12 三次扩张；13 商环与限定分母；14 曲面直线；15 消元；16 [半环](https://msc2020.org/MSC_2020.pdf#page=46)；17 李括号；18 图的推出、改写与高次 Tor；19 [拓扑 K 理论](https://msc2020.org/MSC_2020.pdf#page=56)的稳定消去；20 根的置换；22 旋转群 | 图的推出不自动给出任意接口的删改规则 |
 | 函数、极限与方程 | 26 光滑度与误差；28 外测度；30 单叶；32 双圆盘与尖角；34 轨道初值；35 热方程；37 开放系统；39 首返差分边值；40 可和性；41 最佳逼近；42 正弦展开；43 群上傅里叶块；44 直线积分变换；45 Abel 方程；46 函数空间与交换关系的提升；47 强收敛与算子范数；49 驻定与极小 | 31 接：灯带的邻居平均已到[离散调和](https://msc2020.org/MSC_2020.pdf#page=73)，未追容量；33 接：[二次球谐](https://msc2020.org/MSC_2020.pdf#page=82)随轴混合，未追特殊函数族的递推 |
 | 空间与形变 | 51 剪拼；52 凸覆盖；53 球面角盈；54 闭包；55 持久同调；57 结 | 58 旁：[绕行类与光路变分](evidence/light-check.md#barrier)确及 [58E10](https://msc2020.org/MSC_2020.pdf#page=157)，尚未从路径空间独立起步 |
 | 随机、计算与决策 | 60 首返；62 未见质量；65 舍入与求积；68 查询；90 最坏步长、离散选取；91 博弈与配额；93 反馈；94 信源编码与信道 | 控制中的可观测性不是统计中的可估性 |
@@ -52,7 +52,7 @@
 
 [arXiv 分类页](https://arxiv.org/category_taxonomy)的 Mathematics 栏有 32 个入口。下面省去 `math.`；按题找稿，不声称引用论文都投在这些栏。
 
-- **有落点**：LO、CO、NT；AC、AG、CT、GR、QA、RA、RT；AT、DG、GN、GT、KT、MG、SG；AP、CA、CV、DS、FA、OA；IT、MP、NA、OC、PR、ST。这里 AC 只落在多项式运算，CV 落在一元与二元，KT 是拓扑侧。IT 是 `cs.IT` 的别名，MP 是 `math-ph` 的别名；反过来 `cs.NA`、`stat.TH` 分别指 NA、ST，不能重复计数。
+- **有落点**：LO、CO、NT；AC、AG、CT、GR、QA、RA、RT；AT、DG、GN、GT、KT、MG、SG；AP、CA、CV、DS、FA、OA；IT、MP、NA、OC、PR、ST。这里 AC 包括多项式与局部环的同调，CV 落在一元与二元，KT 是拓扑侧。IT 是 `cs.IT` 的别名，MP 是 `math-ph` 的别名；反过来 `cs.NA`、`stat.TH` 分别指 NA、ST，不能重复计数。
 - **接或旁**：SP 看热棒的特征模式，尚未独立追谱；HO 看史料与教育旁证。GM 是一般入口，不评分。
 - **目录看不见的空白**：只搜 `math.*` 会错过 `stat.ML`、`eess.IV`、`eess.SP`、`physics.geo-ph`、`astro-ph.EP` 等入口；金融建模亦不能靠硬币博弈补上。
 

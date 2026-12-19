@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="224" viewBox="0 0 780 224" role="img" aria-labelledby="t d">
+  <title id="t">先解消，再张量</title>
+  <desc id="d">上排从零到整数，乘 n 到整数，再到 Cₙ 后到零。下排去掉末项，换成两份 C 和乘 n。</desc>
+  <rect x="1" y="1" width="778" height="222" rx="14" fill="#fcfaf6" stroke="#d6dce5"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#293953">
+  <defs><marker id="arr" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#293953"/></marker></defs>
+    <text x="302" y="35" font-size="19" fill="#086d66">1 次</text>
+    <text x="485" y="35" font-size="19" fill="#086d66">0 次</text>
+    <text x="80" y="94" font-size="20" fill="#293953">自由解消</text>
+    <text x="174" y="95" font-size="25" fill="#293953">0</text>
+    <rect x="269" y="62" width="66" height="48" rx="7" fill="#f0f9f7" stroke="#086d66" stroke-width="2"/>
+    <text x="302" y="95" font-size="25" fill="#293953">ℤ</text>
+    <rect x="452" y="62" width="66" height="48" rx="7" fill="#f0f9f7" stroke="#086d66" stroke-width="2"/>
+    <text x="485" y="95" font-size="25" fill="#293953">ℤ</text>
+    <text x="620" y="95" font-size="25" fill="#293953">Cₙ</text>
+    <text x="728" y="95" font-size="25" fill="#293953">0</text>
+    <path d="M214 86 H262" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M342 86 H445" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M525 86 H580" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M660 86 H688" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="394" y="77" font-size="18" fill="#ac4228">× n</text>
+    <text x="80" y="179" font-size="20" fill="#293953">与 C 张量</text>
+    <text x="174" y="180" font-size="25" fill="#293953">0</text>
+    <rect x="269" y="147" width="66" height="48" rx="7" fill="#f0f9f7" stroke="#086d66" stroke-width="2"/>
+    <text x="302" y="180" font-size="25" fill="#293953">C</text>
+    <rect x="452" y="147" width="66" height="48" rx="7" fill="#f0f9f7" stroke="#086d66" stroke-width="2"/>
+    <text x="485" y="180" font-size="25" fill="#293953">C</text>
+    <text x="620" y="180" font-size="25" fill="#293953">0</text>
+    <path d="M214 171 H262" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M342 171 H445" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <path d="M525 171 H580" stroke="#293953" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="394" y="162" font-size="18" fill="#ac4228">× n</text>
+  </g>
+</svg>
