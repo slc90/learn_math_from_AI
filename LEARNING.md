@@ -117,6 +117,7 @@
 - [三个年级，同一张表能藏住两种未来吗](routes/cohorts.md)
 - [圆和椭圆圈地一样多，谁先缩完？](routes/curves.md)
 - [后面的追上前面的，下一秒怎么画？](routes/shocks.md)
+- [热板上的温度计，能缩成一个点吗？](routes/noise.md)
 
 </details>
 
