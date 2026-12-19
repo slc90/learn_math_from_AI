@@ -53,6 +53,7 @@
 - [穿过圆盘一次，升一维后还能认出来吗？](routes/homotopy.md)
 - [每一站单挪都更费力，一起挪呢？](routes/paths.md)
 - [拆掉所有三角形，最多能留几条边？](routes/threshold.md)
+- [分两箱手套，删掉引理会少写几行？](routes/proofs.md)
 
 </details>
 
