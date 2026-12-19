@@ -22,7 +22,7 @@ python -I -B -S -X utf8 research/checks.py --replay
 python -I -B -S -X utf8 research/checks.py --replay --table 表.txt
 ```
 
-两条只差一份输入。第一条应报告 96 份通过、另跳过[控制证书](evidence/control-certificate.py)。第二条需自行把 [Hao v1 附录 A](https://arxiv.org/html/2612.25952v1#A1) 的两张整数表按原行序录入本地纯文本，先 15 行各 7 个，再 14 行各 10 个，空白分隔，不含表头、页码。最后一项为 110。可单独把表文件名传给该脚本；应有 35 个正主元，行列式模 1000000007 为 642150018。余数只能查抄写，正定来自未取模的符号检查。[原问题和证明范围](../routes/control.md)另看。
+两条只差一份输入。第一条应报告 97 份通过、另跳过[控制证书](evidence/control-certificate.py)。第二条需自行把 [Hao v1 附录 A](https://arxiv.org/html/2612.25952v1#A1) 的两张整数表按原行序录入本地纯文本，先 15 行各 7 个，再 14 行各 10 个，空白分隔，不含表头、页码。最后一项为 110。可单独把表文件名传给该脚本；应有 35 个正主元，行列式模 1000000007 为 642150018。余数只能查抄写，正定来自未取模的符号检查。[原问题和证明范围](../routes/control.md)另看。
 
 ## 2026-12-18 的复验范围
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="335" viewBox="0 0 860 335" role="img" aria-labelledby="t d">
+  <title id="t">补上回边，三次减半恰好抵消一次乘八</title>
+  <desc id="d">左图按一二三四走一圈。前三条边权二分之一，最后一条从四回一，权八。右图每点各有一条自环和一去一回两条边，权全是二分之一。</desc>
+  <rect x="1" y="1" width="858" height="333" rx="14" fill="#fcfaf6" stroke="#d6dce5"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#293953">
+  <defs><marker id="arr" viewBox="0 0 12 12" refX="10.5" refY="6" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#293953"/></marker></defs>
+    <path d="M438 22V312" stroke="#d6dce5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="220" y="39" font-size="22" fill="#293953" font-weight="bold">三条小边，一条大边</text>
+    <text x="650" y="39" font-size="22" fill="#293953" font-weight="bold">把两个小圈挤在一起</text>
+    <circle cx="98" cy="105" r="21" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="98" y="112" font-size="21" fill="#293953">1</text>
+    <circle cx="328" cy="105" r="21" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="328" y="112" font-size="21" fill="#293953">2</text>
+    <circle cx="328" cy="227" r="21" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="328" y="234" font-size="21" fill="#293953">3</text>
+    <circle cx="98" cy="227" r="21" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="98" y="234" font-size="21" fill="#293953">4</text>
+    <circle cx="559" cy="170" r="21" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="559" y="177" font-size="21" fill="#293953">1</text>
+    <circle cx="745" cy="170" r="21" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="745" y="177" font-size="21" fill="#293953">2</text>
+    <path d="M125 105H298" stroke="#086d66" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="212" y="94" font-size="19" fill="#086d66">1/2</text>
+    <path d="M328 132V198" stroke="#086d66" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="364" y="174" font-size="19" fill="#086d66">1/2</text>
+    <path d="M301 227H127" stroke="#086d66" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="212" y="256" font-size="19" fill="#086d66">1/2</text>
+    <path d="M98 200V134" stroke="#ac4228" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="70" y="174" font-size="21" fill="#ac4228">8</text>
+    <text x="219" y="302" font-size="18" fill="#293953">只把绿色的三条算进平方和</text>
+    <path d="M584 157Q650 90 716 157" stroke="#086d66" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="650" y="110" font-size="18" fill="#086d66">1/2</text>
+    <path d="M720 183Q650 249 587 183" stroke="#086d66" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="650" y="244" font-size="18" fill="#086d66">1/2</text>
+    <path d="M540 153C472 91 472 245 537 187" stroke="#086d66" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="493" y="116" font-size="18" fill="#086d66">1/2</text>
+    <path d="M764 187C831 246 831 91 767 153" stroke="#086d66" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+    <text x="806" y="116" font-size="18" fill="#086d66">1/2</text>
+    <text x="650" y="302" font-size="18" fill="#293953">每个编号都碰到三条不同的边</text>
+  </g>
+</svg>
