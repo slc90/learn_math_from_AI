@@ -66,6 +66,7 @@
 - [三盏灯换位置，能拼出所有对称方式吗？](routes/characters.md)
 - [从绳上出发，再碰到它，就一定换了个点吗？](routes/contact.md)
 - [三条线挤在一点，真的最省地方吗？](routes/kakeya.md)
+- [四角各换自己的正负号，绕一圈会变吗？](routes/gauge.md)
 
 </details>
 

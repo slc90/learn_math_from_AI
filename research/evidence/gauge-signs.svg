@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="484" height="250" viewBox="0 0 484 250" role="img" aria-labelledby="t d">
+  <title id="t">四处路口的边号</title>
+  <desc id="d">沿正方形 ABCD 前进，只有上边 AB 是负号，另三边均为正号。</desc>
+  <rect x="1" y="1" width="482" height="248" rx="14" fill="#fcfaf6" stroke="#d6dce5"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#293953">
+    <path d="M120 49H364" stroke="#ac4228" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M120 49V201H364V49" stroke="#086d66" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="120" cy="49" r="22" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="120" y="57" font-size="23" fill="#293953">A</text>
+    <circle cx="364" cy="49" r="22" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="364" y="57" font-size="23" fill="#293953">B</text>
+    <circle cx="364" cy="201" r="22" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="364" y="209" font-size="23" fill="#293953">C</text>
+    <circle cx="120" cy="201" r="22" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="120" y="209" font-size="23" fill="#293953">D</text>
+    <rect x="223" y="31" width="38" height="36" rx="7" fill="#fcfaf6" stroke="#fcfaf6" stroke-width="2"/>
+    <text x="242" y="59" font-size="32" fill="#ac4228">−</text>
+    <rect x="223" y="183" width="38" height="36" rx="7" fill="#fcfaf6" stroke="#fcfaf6" stroke-width="2"/>
+    <text x="242" y="211" font-size="32" fill="#086d66">+</text>
+    <rect x="101" y="107" width="38" height="36" rx="7" fill="#fcfaf6" stroke="#fcfaf6" stroke-width="2"/>
+    <text x="120" y="135" font-size="32" fill="#086d66">+</text>
+    <rect x="345" y="107" width="38" height="36" rx="7" fill="#fcfaf6" stroke="#fcfaf6" stroke-width="2"/>
+    <text x="364" y="135" font-size="32" fill="#086d66">+</text>
+  </g>
+</svg>
