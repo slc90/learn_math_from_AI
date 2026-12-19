@@ -12,7 +12,7 @@
 |---|---|---|
 | 1 逻辑 | [冲突卡](../routes/logic.md)的首选能否算出、[盒子](../routes/foundations.md)的名单是否存在、[机器声明](../routes/formalization.md)谁先选界；[模型论](../routes/definable.md)问可定义曲线的有理点增长 | 读量词不等于重验整库；o-极小性不代表一般模型分类 |
 | 2 代数 | [消元](../routes/algebra.md)、[恒等式](../routes/identities.md)、[换根](../routes/roots.md)、[配方](../routes/polynomials.md)；[编辫](../routes/braid.md)要两条交叉路径给同一张表；[算术张量几何](../routes/tensor.md)从接线追问逐点线性变换的代价；[范畴论](../routes/gluing.md)合图能否唯一接下相容委托；[同调代数](../routes/exactness.md)张量后缺哪一项；[有限群表示](../routes/characters.md)看阶梯张量平方的成分 | 局部环反例不替代一般模的结构理论；编辫不替代全部量子群 |
-| 3 数论 | [单位分数](../routes/fractions.md)的限额、[分拆](../routes/number.md)的余数、[长素数间隙](../routes/primes.md)的覆盖；[算术几何](../routes/heights.md)数有理点投影的像；[代数数论](../routes/ideal.md)从非主理想到类群 | 借变换公式不算走通自守形式 |
+| 3 数论 | [单位分数](../routes/fractions.md)的限额、[分拆](../routes/number.md)的余数、[长素数间隙](../routes/primes.md)的覆盖；[算术几何](../routes/heights.md)数有理点投影的像；[代数数论](../routes/ideal.md)从非主理想到类群；[模形式与基变换](../routes/modular.md)核对 Hecke 作用及素点 | 已算一例局部基变换，未证明一般自守提升和互反律 |
 | 4 代数与复几何 | [曲面上的直线](../routes/intersections.md)随参数绕圈后是否换位；[双圆盘](../routes/several.md)的孤立缺口能否填；[概形与点簇](../routes/scheme.md)看碰撞保留的方向；[层上同调](../routes/sheaf.md)查局部表达能否拼合 | 只在具体域看函数延拓，不代表一般复流形 |
 | 5 几何 | [剪拼](../routes/geometry.md)、[曲率](../routes/curvature.md)、[凸集覆盖](../routes/convex.md)与[位置和动量的窗口](../routes/symplectic.md)：局部数据能否担保整图，体积能否判嵌入 | 辛容量只做具体凸体；接触几何仍薄 |
 | 6 拓扑 | [邻域与序列](../routes/neighborhoods.md)、[绳结换交叉](../routes/topology.md)、[洞的延续](../routes/persistence.md)、[添一维后消去](../routes/stable.md) | 一般拓扑另有入口；稳定等价只及向量丛小例，不含高阶同伦分类 |

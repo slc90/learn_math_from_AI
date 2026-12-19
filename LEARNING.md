@@ -33,6 +33,7 @@
 - [只给总和，猜猜我选了哪几格](routes/formalization.md)
 - [两张图的接缝，哪一项怎么也补不上？](routes/sheaf.md)
 - [棋盘上的黑格，能写成一个数的倍数吗？](routes/ideal.md)
+- [同是 4，为什么会读出三个数？](routes/modular.md)
 
 </details>
 
