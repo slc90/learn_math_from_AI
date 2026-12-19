@@ -88,4 +88,6 @@ $$
 
 **还想让各张表分别挑一刀？** 若目标是一个全员共享的指标，可以改数[两组各报一次的乘积](tensor-partition.md)，不再把同一把刀用在所有图上。
 
+**如果目标有好几个不同的指标，又准许多张图相加呢？** 试试[两头各拿一张牌，中间人拿一对](tensor-stars.md)。把各份目标按离中心的距离排成几层，有时一刀挑出的那张表能管住所有层。
+
 **来路。** 2026-12-19 对读 OpenAI [*Arithmetic tensor geometry* §2，逐刀估计与积分](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L432-L559)。原稿用标准高斯向量投影，把每个方向的宽乘上随机半径。这里改用单位方向；若想核对系数，二维标准高斯的方向均匀、平均半径 $\sqrt{\pi/2}$，乘原稿的 $\sqrt{2\pi}/2$ 再除以半圈的 $\pi$，正好留下 $1/2$。矩阵因子沿用 Feng 的改进；五点题和逐格试算是本页所作。

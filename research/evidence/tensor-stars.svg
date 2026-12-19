@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="355" viewBox="0 0 900 355" role="img" aria-labelledby="t d">
+  <title id="t">用离 B 的距离分层收费</title>
+  <desc id="d">左图 A、B、C 排成一直线，AB 长一，BC 长二，各共享一个独立的四色指标。右图按离 B 的距离画高低，A 高一，B 高零，C 高二。低处一层同时截断两线，顶上一层只截断 BC。</desc>
+  <rect x="1" y="1" width="898" height="353" rx="14" fill="#fcfaf6" stroke="#d6dce5"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#293953">
+    <path d="M426 22V333" stroke="#d6dce5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="213" y="40" font-size="22" fill="#293953" font-weight="bold">桌面上的位置</text>
+    <text x="663" y="40" font-size="22" fill="#293953" font-weight="bold">把离 B 的距离画成高度</text>
+    <path d="M53 174H159" stroke="#086d66" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M159 174H371" stroke="#ac4228" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="53" cy="174" r="20" fill="#fff" stroke="#086d66" stroke-width="2"/>
+    <text x="53" y="181" font-size="20" fill="#086d66">A</text>
+    <text x="53" y="125" font-size="22" fill="#086d66">i</text>
+    <circle cx="159" cy="174" r="20" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="159" y="181" font-size="20" fill="#293953">B</text>
+    <text x="159" y="125" font-size="22" fill="#293953">( i, j )</text>
+    <circle cx="371" cy="174" r="20" fill="#fff" stroke="#ac4228" stroke-width="2"/>
+    <text x="371" y="181" font-size="20" fill="#ac4228">C</text>
+    <text x="371" y="125" font-size="22" fill="#ac4228">j</text>
+    <text x="106" y="224" font-size="19" fill="#086d66">1</text>
+    <text x="265" y="224" font-size="19" fill="#ac4228">2</text>
+    <text x="213" y="306" font-size="18" fill="#293953">A、C 各拿一张，B 拿两张</text>
+    <rect x="479" y="85" width="386" height="90" rx="0" fill="#f9eae1" stroke="#f9eae1" stroke-width="2"/>
+    <rect x="479" y="175" width="386" height="90" rx="0" fill="#e4f1ec" stroke="#e4f1ec" stroke-width="2"/>
+    <text x="457" y="271" font-size="17" fill="#293953">0</text>
+    <path d="M475 265H868" stroke="#98a7bb" stroke-width="1.4" stroke-dasharray="5 5"/>
+    <text x="457" y="181" font-size="17" fill="#293953">1</text>
+    <path d="M475 175H868" stroke="#98a7bb" stroke-width="1.4" stroke-dasharray="5 5"/>
+    <text x="457" y="91" font-size="17" fill="#293953">2</text>
+    <path d="M475 85H868" stroke="#98a7bb" stroke-width="1.4" stroke-dasharray="5 5"/>
+    <path d="M515 175L610 265" stroke="#086d66" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M610 265L800 85" stroke="#ac4228" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="515" cy="175" r="17" fill="#fff" stroke="#086d66" stroke-width="2"/>
+    <text x="515" y="181" font-size="18" fill="#086d66">A</text>
+    <circle cx="610" cy="265" r="17" fill="#fff" stroke="#293953" stroke-width="2"/>
+    <text x="610" y="271" font-size="18" fill="#293953">B</text>
+    <circle cx="800" cy="85" r="17" fill="#fff" stroke="#ac4228" stroke-width="2"/>
+    <text x="800" y="91" font-size="18" fill="#ac4228">C</text>
+    <text x="601" y="131" font-size="18" fill="#ac4228">只截到 BC</text>
+    <text x="767" y="226" font-size="18" fill="#086d66">两条都截到</text>
+    <text x="665" y="311" font-size="18" fill="#293953">每层都用同一张表</text>
+  </g>
+</svg>
