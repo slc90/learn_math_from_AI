@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" role="img" aria-labelledby="title desc">
+  <title id="title">平方余一：只准给旧答案添加一个二进制高位</title>
+  <desc id="desc">模二的根一，模四的一和三都有后代。模八起，每层出现四个根，但每层只有一和负一所在的两个余数可以再升一层。</desc>
+  <defs>
+    <g id="through" fill="#145b60"><circle r="21"/></g>
+    <g id="last" fill="#fff1da" stroke="#a44f1f" stroke-width="2.5"><circle r="20" stroke-dasharray="6 3"/></g>
+  </defs>
+  <rect width="800" height="470" rx="16" fill="#f8f8f1"/>
+  <path d="M55 124H760M55 204H760M55 284H760M55 364H760" stroke="#dee3db" stroke-dasharray="2 5"/>
+  <g stroke-width="3" fill="none">
+    <path d="M430 44L190 124V395M430 44L670 124V395" stroke="#23797b"/>
+    <path d="M190 124l150 80M670 124l-150 80M190 204l150 80M670 204l-150 80M190 284l150 80M670 284l-150 80" stroke="#bb784d"/>
+  </g>
+  <g font-size="20" text-anchor="middle" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+    <g transform="translate(66 7)" fill="#415558"><text y="44">模 2</text><text y="124">模 4</text><text y="204">模 8</text><text y="284">模 16</text><text y="364">模 32</text></g>
+    <g fill="#ffffff" font-weight="bold">
+      <use href="#through" x="430" y="44"/><text x="430" y="51">1</text>
+      <g transform="translate(190 0)">
+        <use href="#through" y="124"/><text y="131">1</text>
+        <use href="#through" y="204"/><text y="211">1</text>
+        <use href="#through" y="284"/><text y="291">1</text>
+        <use href="#through" y="364"/><text y="371">1</text>
+      </g>
+      <g transform="translate(670 0)">
+        <use href="#through" y="124"/><text y="131">3</text>
+        <use href="#through" y="204"/><text y="211">7</text>
+        <use href="#through" y="284"/><text y="291">15</text>
+        <use href="#through" y="364"/><text y="371">31</text>
+      </g>
+    </g>
+    <g fill="#803b18" font-weight="bold">
+      <g transform="translate(340 0)">
+        <use href="#last" y="204"/><text y="211">5</text>
+        <use href="#last" y="284"/><text y="291">9</text>
+        <use href="#last" y="364"/><text y="371">17</text>
+      </g>
+      <g transform="translate(520 0)">
+        <use href="#last" y="204"/><text y="211">3</text>
+        <use href="#last" y="284"/><text y="291">7</text>
+        <use href="#last" y="364"/><text y="371">15</text>
+      </g>
+    </g>
+    <g font-size="18" fill="#374f51">
+      <text x="190" y="415">⋮</text><text x="670" y="415">⋮</text>
+      <use href="#through" transform="translate(205 440) scale(.55)"/><text x="300" y="446">还能接下一位</text>
+      <use href="#last" transform="translate(480 440) scale(.65)"/><text x="576" y="446">下一层没有后代</text>
+    </g>
+  </g>
+</svg>
