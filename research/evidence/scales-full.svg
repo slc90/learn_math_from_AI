@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="424" viewBox="0 0 570 424" role="img" aria-labelledby="t d">
+<title id="t">两间阅览室的每周外借量</title>
+<desc id="d">纵轴从 0 到 90 册，每格 10 册。海棠室上周 60、本周 80；青松室上周 40、本周 50。</desc>
+<rect x="1" y="1" width="568" height="422" rx="16" fill="#fffdf8" stroke="#d7dfdf"/>
+<g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="26" y="36" font-size="21" font-weight="700" fill="#263d4a" text-anchor="start">每周借出册数</text>
+<path d="M66 336H539" fill="none" stroke="#cdd8db"/>
+<text x="54" y="342" font-size="18" font-weight="400" fill="#263d4a" text-anchor="end">0</text>
+<path d="M66 306H539" fill="none" stroke="#cdd8db"/>
+<text x="54" y="312" font-size="18" font-weight="400" fill="#263d4a" text-anchor="end">10</text>
+<path d="M66 276H539" fill="none" stroke="#cdd8db"/>
+<text x="54" y="282" font-size="18" font-weight="400" fill="#263d4a" text-anchor="end">20</text>
+<path d="M66 246H539" fill="none" stroke="#cdd8db"/>
+<text x="54" y="252" font-size="18" font-weight="400" fill="#263d4a" text-anchor="end">30</text>
+<path d="M66 216H539" fill="none" stroke="#cdd8db"/>
+<text x="54" y="222" font-size="18" font-weight="400" fill="#263d4a" text-anchor="end">40</text>
+<path d="M66 186H539" fill="none" stroke="#cdd8db"/>
+<text x="54" y="192" font-size="18" font-weight="400" fill="#263d4a" text-anchor="end">50</text>
+<path d="M66 156H539" fill="none" stroke="#cdd8db"/>
+<text x="54" y="162" font-size="18" font-weight="400" fill="#263d4a" text-anchor="end">60</text>
+<path d="M66 126H539" fill="none" stroke="#cdd8db"/>
+<text x="54" y="132" font-size="18" font-weight="400" fill="#263d4a" text-anchor="end">70</text>
+<path d="M66 96H539" fill="none" stroke="#cdd8db"/>
+<text x="54" y="102" font-size="18" font-weight="400" fill="#263d4a" text-anchor="end">80</text>
+<path d="M66 66H539" fill="none" stroke="#cdd8db"/>
+<text x="54" y="72" font-size="18" font-weight="400" fill="#263d4a" text-anchor="end">90</text>
+<rect id="bar0" x="101" y="156" width="68" height="180" fill="#6489a4"/>
+<text x="135" y="364" font-size="18" font-weight="400" fill="#263d4a" text-anchor="middle">上周</text>
+<rect id="bar1" x="195" y="96" width="68" height="240" fill="#15555a"/>
+<text x="229" y="364" font-size="18" font-weight="400" fill="#263d4a" text-anchor="middle">本周</text>
+<rect id="bar2" x="341" y="216" width="68" height="120" fill="#6489a4"/>
+<text x="375" y="364" font-size="18" font-weight="400" fill="#263d4a" text-anchor="middle">上周</text>
+<rect id="bar3" x="435" y="186" width="68" height="150" fill="#15555a"/>
+<text x="469" y="364" font-size="18" font-weight="400" fill="#263d4a" text-anchor="middle">本周</text>
+<path d="M66 66V336H539" stroke="#49616b" stroke-width="1.5" fill="none"/>
+<path d="M101 377H263M341 377H503" stroke="#a7bcbf"/>
+<text x="182" y="404" font-size="20" font-weight="700" fill="#263d4a" text-anchor="middle">海棠室</text>
+<text x="422" y="404" font-size="20" font-weight="700" fill="#263d4a" text-anchor="middle">青松室</text>
+</g>
+</svg>
