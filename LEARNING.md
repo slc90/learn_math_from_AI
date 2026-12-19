@@ -31,6 +31,7 @@
 - [两张收成单，换哪一张来减](routes/algebra.md)
 - [这条电路的岔路有用吗](routes/identities.md)
 - [只给总和，猜猜我选了哪几格](routes/formalization.md)
+- [两张图的接缝，哪一项怎么也补不上？](routes/sheaf.md)
 
 </details>
 

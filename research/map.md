@@ -59,6 +59,7 @@
 | [两张收成单](../routes/algebra.md) | [消元等价不等于有限精度稳](cases/algebra.md)；先选主元，再用精确算术查增长 | [08-31 v4](refresh/values.md)每行列两项有常数界，三项已有指数增长例 | 固定稀疏图找匹配上界；把舍入误差另算 |
 | [一条开关岔路](../routes/identities.md) | [每张表都能验](cases/identities.md)，仍可能列不完统一的改写规则；直积与有限基 | [10-17 v2](refresh/rules.md)将反向例有限化；12-14 稿只放宽另一因子一支 | 试星形词第一次能改哪儿，反向最小阶未核定 |
 | [按格选分数](../routes/formalization.md) | [有限同值不决定无限尾数](cases/revisions.md)；进位、密度、量词顺序和形式声明 | [08-24 v4 与固定提交](evidence/revisions-audit.md)把长空档要求换成整窗；[零次权复核](refresh/rules.md) | 正次数平移后常数依赖谁？先对照声明再查证明，不用项目状态代答 |
+| [两张图的接缝](../routes/sheaf.md) | [层上同调](cases/sheaf.md)；两端取值、负次幂和射影直线上的线丛 | 19 日核 · Kyomuhangi 等 11-06 v1 定理 1.10、例 1.11，从线丛推进到加厚对角线的特征依赖 | 哪个系数在换特征时消失？一般递推未逐步核对 |
 
 <a id="extend"></a>
 
