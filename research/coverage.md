@@ -22,7 +22,7 @@
 | 10 偏微分方程 | [热环与细棒](../routes/heat.md)：换边界会抹掉哪种模式，单点能否看见；[守恒律与激波](../routes/shocks.md)比较弱解和熵解；[随机热方程](../routes/noise.md)查模式叠加能否逐点读 | 标量熵解不等于一般系统的正则性；随机热方程只及加性例 |
 | 11 数学物理 | [磁铁分界](../routes/physics.md)辨计数漏项、[成对测量](../routes/quantum.md)辨经典与量子界、[光路](../routes/light.md)辨驻定与最快；[格点规范场](../routes/gauge.md)看双环的关联；[动理学极限](../routes/kinetic.md)追从粒子到方程的相关 | 格点问题只开了量子场论的一扇窗；不含一般连续极限和引力场方程求解 |
 | 12 概率 | [集卡](../routes/probability.md)看相关、[随机游走](../routes/randomwalk.md)分清首返、重访和等待；[随机分析](../routes/variation.md)比较分割下的二次变差；[金融数学](../routes/pricing.md)算离散鞅与复制界 | 已有布朗运动与符号桥，不涵盖一般半鞅和跳过程 |
-| 13 组合 | [接桥路](../routes/bridges.md)、[挪砖](../routes/tiles.md)、[偏序排队](../routes/order.md)：局部改动能否完成或排除整份方案 | 不替代随机图与极值结构 |
+| 13 组合 | [接桥路](../routes/bridges.md)、[挪砖](../routes/tiles.md)、[偏序排队](../routes/order.md)：局部改动能否完成或排除整份方案；[极值与随机图](../routes/threshold.md)比较无三角形和最大割 | 已到三角形约束与一类超图；一般随机结构的临界窗未及 |
 | 14 计算机科学的数学 | [翻牌](../routes/queries.md)比查询成本、[编码](../routes/information.md)比可解码与节省 | 查询次数不等于一般运行时间 |
 | 15 数值分析与科学计算 | [支路更新](../routes/numerics.md)：代回去查残差，区分病态与舍入；[自适应有限元](../routes/mesh.md)比较误差指示和真收益 | 不是大规模计算的性能测试 |
 | 16 控制理论与优化 | [光标](../routes/control.md)辨可见信息、[步长](../routes/optimization.md)辨单步与末步保证；[随机控制与强化学习](../routes/policy.md)比知道转移和只能查记录 | 有限状态与离线覆盖有例；未走一般连续时间控制 |
