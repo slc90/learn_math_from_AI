@@ -116,9 +116,12 @@ def polynomials():
             assert (a-c, b-d) == (0, 2*coeff)
     # e0 -> e0+e1 at each position in characteristic two.
     for size in range(2, 11):
-        for mask in range(2**size):
-            coeff = sum((mask >> i) & 1 for i in range(size))
-            assert coeff % 2 == mask.bit_count() % 2
+        # Expand each original row by actually applying the local maps.
+        rows = {1 << i for i in range(size)}
+        for i in range(size):
+            bit = 1 << i
+            rows ^= {mask | bit for mask in rows if not mask & bit}
+        assert rows == {mask for mask in range(2**size) if mask.bit_count() % 2}
     # Direct enumeration of every sum of two simple tensors over F2 in format 2x2x2.
     simple = set()
     for vecs in product(range(4), repeat=3):
@@ -134,7 +137,34 @@ def polynomials():
     print('binary simple tensors including zero:', len(simple), 'sums of at most two:', len(sums))
 
 
+def two_limits():
+    # Both inputs can be copied inside their own intervals, even when the
+    # destination is outside the interval on which their parity is recorded.
+    sites = ({0, 1, 3}, {0, 1, 4})
+    assert max(set.intersection(*sites)) < 2
+    assert all(min(s) < 2 < max(s) for s in sites)
+    tagged = {(m, n, (m + n) % 2) for m, n in product(range(2), repeat=2)}
+    assert {(m, n, i, m ^ n) for m, n, i in tagged} == {(m, n, i, i) for m, n, i in tagged}
+
+    def lamps(h):
+        return ((0, h), (0, -h), (1, -h), (1, 0), (1, h))
+
+    def coeff(row):
+        return int(row.count('1') in (1, 5))
+
+    h = Q(1, 4)
+    assert len(set(lamps(0))) == 2 and half(hull(lamps(h))) == 1.5
+    perm = (1, 0, 4, 3, 2)
+    assert tuple(lamps(h)[i] for i in perm) == lamps(-h)
+    for row in product('01', repeat=5):
+        assert coeff(row) == coeff(tuple(row[i] for i in perm))
+    sub = [[coeff(u+v) for v in ('100', '000', '111')] for u in ('00', '10', '11')]
+    assert sub == [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+    print('five lamps, merged projection:', sub)
+
+
 def check():
+    two_limits()
     for a, b in product(range(9), repeat=2):
         overlap(a, b)
         overlap(a, b, 1)
