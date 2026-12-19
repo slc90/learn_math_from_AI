@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="388" viewBox="0 0 896 388" role="img" aria-labelledby="t d">
+  <title id="t">只量横向和纵向，能分出方形和对角线吗？</title>
+  <desc id="d">单位方形 ABCD 及中心 O；红色对角线 AC。左图沿水平方向量，五个点与对角线的投影同长。右图把尺转到垂直 AC 的方向，五点投影两端由 D 和 B 决定，A、O、C 投在同一点。两图使用同一比例尺。</desc>
+  <rect x="1" y="1" width="894" height="386" rx="14" fill="#fcfaf6" stroke="#d6dce5"/>
+  <g font-family="'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#293953">
+    <path d="M448 25V363" stroke="#d6dce5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="224" y="35" font-size="21" fill="#293953" font-weight="bold">尺沿水平方向</text>
+    <path d="M158 93V323" stroke="#98a7bb" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <path d="M224 159V323" stroke="#98a7bb" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <path d="M290 93V323" stroke="#98a7bb" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <path d="M158 225L158 93L290 93L290 225Z" stroke="#086d66" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M158 225L290 93" stroke="#ac4228" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="158" cy="225" r="4.6" fill="#fff" stroke="#ac4228" stroke-width="2"/>
+    <text x="138" y="232" font-size="19" fill="#ac4228">A</text>
+    <circle cx="158" cy="93" r="4.6" fill="#fff" stroke="#086d66" stroke-width="2"/>
+    <text x="139" y="98" font-size="19" fill="#086d66">B</text>
+    <circle cx="290" cy="93" r="4.6" fill="#fff" stroke="#ac4228" stroke-width="2"/>
+    <text x="309" y="98" font-size="19" fill="#ac4228">C</text>
+    <circle cx="290" cy="225" r="4.6" fill="#fff" stroke="#086d66" stroke-width="2"/>
+    <text x="309" y="232" font-size="19" fill="#086d66">D</text>
+    <circle cx="224" cy="159" r="4.6" fill="white" stroke="#293953" stroke-width="2"/>
+    <text x="204" y="147" font-size="18" fill="#293953">O</text>
+    <path d="M101 286h246" stroke="#d6dce5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M158 286h132" stroke="#086d66" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="290" cy="286" r="4.7" fill="#086d66" stroke="#086d66" stroke-width="2"/>
+    <circle cx="158" cy="286" r="4.7" fill="#086d66" stroke="#086d66" stroke-width="2"/>
+    <text x="61" y="292" font-size="18" fill="#086d66">五点</text>
+    <text x="381" y="293" font-size="20" fill="#086d66">1</text>
+    <path d="M101 322h246" stroke="#d6dce5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M158 322h132" stroke="#ac4228" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="290" cy="322" r="4.7" fill="#ac4228" stroke="#ac4228" stroke-width="2"/>
+    <circle cx="158" cy="322" r="4.7" fill="#ac4228" stroke="#ac4228" stroke-width="2"/>
+    <text x="61" y="328" font-size="18" fill="#ac4228">AC</text>
+    <text x="381" y="329" font-size="20" fill="#ac4228">1</text>
+    <text x="224" y="365" font-size="17" fill="#293953">两段影子同长</text>
+    <text x="672" y="35" font-size="21" fill="#293953" font-weight="bold">尺与 AC 垂直</text>
+    <path d="M578.6619000000001 159V323" stroke="#98a7bb" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <path d="M672 65.6619V323" stroke="#98a7bb" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <path d="M765.3380999999999 159V323" stroke="#98a7bb" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <path d="M672 65.6619L765.3380999999999 159L672 252.3381L578.6619000000001 159Z" stroke="#086d66" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M672 65.6619L672 252.3381" stroke="#ac4228" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="672" cy="65.6619" r="4.6" fill="#fff" stroke="#ac4228" stroke-width="2"/>
+    <text x="693" y="72.6619" font-size="19" fill="#ac4228">A</text>
+    <circle cx="765.3380999999999" cy="159" r="4.6" fill="#fff" stroke="#086d66" stroke-width="2"/>
+    <text x="785.3380999999999" y="166" font-size="19" fill="#086d66">B</text>
+    <circle cx="672" cy="252.3381" r="4.6" fill="#fff" stroke="#ac4228" stroke-width="2"/>
+    <text x="694" y="258.3381" font-size="19" fill="#ac4228">C</text>
+    <circle cx="578.6619000000001" cy="159" r="4.6" fill="#fff" stroke="#086d66" stroke-width="2"/>
+    <text x="558.6619000000001" y="166" font-size="19" fill="#086d66">D</text>
+    <circle cx="672" cy="159" r="4.6" fill="white" stroke="#293953" stroke-width="2"/>
+    <text x="652" y="154" font-size="18" fill="#293953">O</text>
+    <path d="M549 286h246" stroke="#d6dce5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M578.6619000000001 286h186.6762" stroke="#086d66" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="578.6619000000001" cy="286" r="4.7" fill="#086d66" stroke="#086d66" stroke-width="2"/>
+    <circle cx="765.3380999999999" cy="286" r="4.7" fill="#086d66" stroke="#086d66" stroke-width="2"/>
+    <text x="509" y="292" font-size="18" fill="#086d66">五点</text>
+    <text x="829" y="293" font-size="20" fill="#086d66">√2</text>
+    <path d="M549 322h246" stroke="#d6dce5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="672" cy="322" r="4.7" fill="#ac4228" stroke="#ac4228" stroke-width="2"/>
+    <text x="509" y="328" font-size="18" fill="#ac4228">AC</text>
+    <text x="829" y="329" font-size="20" fill="#ac4228">0</text>
+    <text x="672" y="365" font-size="17" fill="#293953">A、O、C 落在尺上同一点</text>
+  </g>
+</svg>
