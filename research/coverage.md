@@ -18,7 +18,7 @@
 | 6 拓扑 | [邻域与序列](../routes/neighborhoods.md)、[绳结换交叉](../routes/topology.md)、[洞的延续](../routes/persistence.md)、[添一维后消去](../routes/stable.md)；[同伦论](../routes/homotopy.md)追 Hopf 类升维后剩什么 | 向量丛的稳定消去与球面的稳定同伦是两问；算到首个正稳定茎，不是一般分类 |
 | 7 李理论及推广 | [转盘](../routes/symmetry.md)的权与[异轴旋转](../routes/rotations.md)的括号、矩阵块：何时只乘标量不够 | 非紧群表示未走 |
 | 8 分析 | [求积](../routes/analysis.md)、[测度](../routes/measure.md)、[单叶映射](../routes/complex.md)、[级数修正](../routes/series.md)、[可和法](../routes/averages.md)、[最近点](../routes/spaces.md)、[交换关系的修复](../routes/operators.md)：逐点表现能否给统一保证；[调和分析与 Kakeya](../routes/kakeya.md)量多方向重叠；[势论与容量](../routes/potential.md)从外部测量比较集合；[特殊函数](../routes/special.md)用权和递推追零点；[谱与逆谱](../routes/spectrum.md)看夹住哪颗珠子才能还原 | 酉对的提升问题不代表一般算子代数分类 |
-| 9 动力系统 | [带出口的翻倍](../routes/dynamics.md)：存活比例和永不逃逸的集合各怎样变 | 不是一般遍历定理或刚性问题 |
+| 9 动力系统 | [带出口的翻倍](../routes/dynamics.md)：存活比例和永不逃逸的集合各怎样变；[遍历论](../routes/ergodic.md)比较时间平均和空间平均 | 无理旋转有具体速率，未走一般遍历分解或刚性理论 |
 | 10 偏微分方程 | [热环与细棒](../routes/heat.md)：换边界会抹掉哪种模式，单点能否看见；[守恒律与激波](../routes/shocks.md)比较弱解和熵解；[随机热方程](../routes/noise.md)查模式叠加能否逐点读 | 标量熵解不等于一般系统的正则性；随机热方程只及加性例 |
 | 11 数学物理 | [磁铁分界](../routes/physics.md)辨计数漏项、[成对测量](../routes/quantum.md)辨经典与量子界、[光路](../routes/light.md)辨驻定与最快；[格点规范场](../routes/gauge.md)看双环的关联；[动理学极限](../routes/kinetic.md)追从粒子到方程的相关 | 格点问题只开了量子场论的一扇窗；不含一般连续极限和引力场方程求解 |
 | 12 概率 | [集卡](../routes/probability.md)看相关、[随机游走](../routes/randomwalk.md)分清首返、重访和等待；[随机分析](../routes/variation.md)比较分割下的二次变差；[金融数学](../routes/pricing.md)算离散鞅与复制界 | 已有布朗运动与符号桥，不涵盖一般半鞅和跳过程 |

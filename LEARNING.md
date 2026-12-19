@@ -54,6 +54,7 @@
 - [每一站单挪都更费力，一起挪呢？](routes/paths.md)
 - [拆掉所有三角形，最多能留几条边？](routes/threshold.md)
 - [分两箱手套，删掉引理会少写几行？](routes/proofs.md)
+- [转盘上四分之一是红色，每秒看一眼也会有四分之一吗？](routes/ergodic.md)
 
 </details>
 
