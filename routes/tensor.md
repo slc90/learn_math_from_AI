@@ -122,6 +122,8 @@ $$
 
 想自己证到哪一步？[让三个人各选一种切法，再把不同方向的片一起数](../research/evidence/tensor-slices.md)。从 64 色开始，分母有界时，连多张表和两种误差都能一起处理。
 
+如果更想试试**不必同色**的玩法，把开头的 B 移到一条直线上，让他同时报出两头的牌。[长线和短线，优先省哪一条？](../research/evidence/tensor-stars.md) 想比较这些变题，查[每个证明到底用了哪些条件](../research/cases/tensor.md#scope)。
+
 还想往数论走？[为什么取一次迹，会同时需要两种误差？](../research/evidence/tensor-places.md) 先算五个整数，再看两处素数怎样给同一个矩阵记账。
 
 [看另一个两色反例、分清原稿与后续稿](../research/evidence/tensor-status.md) · [试走记录](../research/trials.md#table) · [研究地图](../research/map.md#table) · [换个问题](../LEARNING.md#choose)

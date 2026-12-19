@@ -49,7 +49,7 @@
 | [多给一把椅子](../routes/seats.md) | [最佳一张表变成整条调度路径](cases/seats.md)，再查各级实际领到的份额 | [08-05 v2](refresh/choices.md)的梳形界有限期；[重链自推](evidence/seats-height.md)改按固定树形、权重取最坏 | 用中间两叶的配额反例检查「有界」与「精确」；继续查同量词先例 |
 | [把布拼方](../routes/geometry.md) | [面积不排除剪法](cases/geometry.md)，须把接缝、顶点和方向一起计入剖分 | [01-23 刊与 12-13 线索](refresh/shape.md)：不翻面四片下界和翻面后内部连通块数不能互换 | 分离片标签与连通块，核翻面稿的形式目标 |
 | [硬币盖点](../routes/convex.md) | [一片盖三点，三片各管一点未必赢](cases/convex.md)；平移禁区、加权覆盖与几何摆放分家 | [12-08 稿与 12-10 稿](refresh/local.md)的十二点分别用开盘纯平移、闭盘可旋转 | 先核固定方向证书；18 点平移失败可转救，43 点尚未复跑几何淘汰 |
-| [三人同色](../routes/tensor.md) | [算术张量几何](cases/tensor.md)；四种颜色全能区分，仍可能没法同时亮对 | 19 日核 · OpenAI 12-11 稿从精确走到两错下界，12-14 稿另问同时比较；[版本与形式化范围](evidence/tensor-status.md) | 从一次收缩到谱系统还差哪些步骤？ |
+| [三人同色](../routes/tensor.md) | [算术张量几何](cases/tensor.md)；四种颜色全能区分，仍可能没法同时亮对 | 19 日核 · OpenAI 12-11 稿从精确走到两错下界，12-14 稿另问同时比较；[版本与形式化范围](evidence/tensor-status.md) | [哪些特例能自证](cases/tensor.md#scope)？交叉的两条对角线已无法用同一组高度合账，任意共享和多表还差一般论证。 |
 
 <a id="symbols"></a>
 

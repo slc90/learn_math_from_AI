@@ -18,7 +18,8 @@
 | 几何：从不同方向切开一张接线图，怎样合账？ | [在五个点上转动量尺](evidence/tensor-widths.md)。注意每一刀允许重新挑子块；若先把几张图相加，各刀最贵的未必是同一张图。 |
 | 算术：普通距离与整除条件为什么要同时看？ | [三阶单位阵的误差试验](evidence/tensor-minors.md)和[取迹](evidence/tensor-places.md)分别看两种误差怎样限制秩、怎样自然地一起出现。 |
 | 多表相加：每张表能不能各挑一刀？ | [三人切片](evidence/tensor-slices.md)和[挑颜色](evidence/tensor-colors.md)以后，换成[长桌与分割秩](evidence/tensor-partition.md)。这里可以自己证明任意人数共用**一个**颜色的一类下界。 |
-| 读论文：推广到了哪一步？ | [主定理代入与自证范围](cases/tensor.md) · [同是六个元素，换群后怎样变](evidence/tensor-six.md) · [原稿、后续稿与形式核验的界线](evidence/tensor-status.md)。 |
+| 多组人分别拿牌，又准多张表相加呢？ | [两头各四色，中间人拿一对](evidence/tensor-stars.md)。顺着距离逐层计费，[三个半格换掉一行](evidence/tensor-cycles.md)决定最后能不能再省。 |
+| 读论文：推广到了哪一步？ | [主定理代入与自证范围](cases/tensor.md#scope) · [同是六个元素，换群后怎样变](evidence/tensor-six.md) · [原稿、后续稿与形式核验的界线](evidence/tensor-status.md)。 |
 
 若只想试一件反直觉的事：让三盏灯[全亮或全灭，与恰好亮一盏](evidence/tensor-lamps.md)，两张表能否互换？在相容计价规则下给出同价证明后，还可以试着把三角形切去一个角。
 
