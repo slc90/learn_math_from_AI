@@ -29,7 +29,7 @@ Craig Huneke、Liana M. Şega、Adela N. Vraciu，*Vanishing of Ext and Tor over
 [v1 p.2](https://arxiv.org/pdf/1409.1141v1#page=2)说他们在 Artin 情形借对偶改查 Tor，论证提示两个模与环的零化条件有联系。设 $R$ 为交换 Artin 局部环，唯一极大理想为 $\mathfrak m$；可先想有限维的乘法表，$\mathfrak m$ 是所有常数项为零的式子。$M,N$ 是非零有限生成模。$\mathfrak m^2M=0$ 意味着任取两个这样的因子相继作用在 $M$ 都给零。
 
 - **猜想 5.1：** 若 $\mathfrak m^2M=\mathfrak m^2N=0$ 且 $\operatorname{Tor}^R_i(M,N)=0$ 对每个 $i>0$ 成立，是否 $\mathfrak m^3=0$？问题 5.2 还问把两个 2 换成 $p,q$ 能否推出 $\mathfrak m^{p+q-1}=0$。
-- **已证定理 5.4：** 加上 $R$ 标准分次，答案肯定。即 $R=R_0\oplus R_1\oplus\cdots\oplus R_h$，第零层是域 $k$，由第一层生成，乘法把次数相加。假设加在环上。原文经引理 5.5 追踪连接映射，借 Koszul 性及幂级数关系限制维数多项式的次数。没有把标准分次自动赠给每个局部环。
+- **已证定理 5.4：** 加上 $R$ 标准分次，猜想 5.1（$p=q=2$）的答案肯定。下面的短证也只处理两个模都至多有两层的情形，不回答任意 $p,q$ 的问题 5.2。即 $R=R_0\oplus R_1\oplus\cdots\oplus R_h$，第零层是域 $k$，由第一层生成，乘法把次数相加。假设加在环上。原文经引理 5.5 追踪连接映射，借 Koszul 性及幂级数关系限制维数多项式的次数。没有把标准分次自动赠给每个局部环。
 
 <details><summary>后见短证：在这里，按次数记账为什么特别有力？</summary>
 
