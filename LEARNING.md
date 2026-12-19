@@ -36,6 +36,7 @@
 - [同是 4，为什么会读出三个数？](routes/modular.md)
 - [一个零点往左，一个往右，乘积会变大吗？](routes/special.md)
 - [每次多看一位，昨天找到的根还在吗？](routes/local.md)
+- [下圆四寸，能把失传的算额画回来吗？](routes/sangaku.md)
 
 </details>
 

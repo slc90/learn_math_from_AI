@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="528" viewBox="0 0 1120 528" role="img" aria-labelledby="title desc">
+<title id="title">两张符合居中读法的图，和一张放松条件后的反例</title>
+<desc id="desc">甲乙两张图的外圆按相同纸面大小画出，实际直径为十寸与十六寸。梯形的对角线与腰之差都为四寸。丙与甲的外圆和梯形完全一样，下圆偏右，仍与底边、外圆相切。</desc>
+<rect width="1120" height="528" fill="#faf9f4"/>
+<defs>
+ <g id="rim" stroke="#26435b" fill="none">
+  <circle r="160" stroke-width="2.5" fill="#fff"/>
+  <path d="M0 -160V160" stroke="#617488" stroke-width="1.6" stroke-dasharray="4 5"/>
+ </g>
+ <g id="ten">
+  <use href="#rim"/>
+  <path d="M-96 -128H96L156.7673 32H-156.7673Z" fill="#497b8e" fill-opacity="0.09" stroke="#30495a" stroke-width="2.4"/>
+  <circle cy="-144" r="16" fill="#d9efe8" stroke="#18765e" stroke-width="2.3"/>
+  <circle cy="-144" r="2.5" fill="#105640"/>
+  <path d="M-96 -128L-156.7673 32" stroke="#974329" stroke-width="4.5"/>
+  <path d="M-96 -128L156.7673 32" stroke="#225699" stroke-width="3.7"/>
+  <circle r="3" fill="#30495a"/>
+ </g>
+</defs>
+<g fill="#1a374a" font-family="system-ui, Microsoft YaHei, sans-serif" text-anchor="middle">
+<g font-size="22" font-weight="bold">
+ <text x="190" y="38">甲 · 外径 10 寸</text>
+ <text x="560" y="38">乙 · 外径 16 寸</text>
+ <text x="930" y="38">丙 · 沿用甲的梯形</text>
+</g>
+<g transform="translate(190 236)">
+ <use href="#ten"/>
+ <circle cy="96" r="64" fill="#d9efe8" stroke="#18765e" stroke-width="2.3"/>
+ <path d="M0 32V160" stroke="#18765e" stroke-width="2"/>
+ <circle cy="96" r="3" fill="#105640"/>
+ <g font-size="18"><text x="-91" y="-102">A</text><text x="-136" y="24">B</text><text x="133" y="54">C</text>
+ <text x="36" y="-63" font-weight="bold" fill="#225699">内斜</text>
+ <text x="-92" y="-22" font-weight="bold" fill="#974329">旁斜</text>
+ <text x="23" y="102" fill="#105640">y</text><text x="31" y="-138" fill="#105640">x</text></g>
+</g>
+<g transform="translate(560 236)">
+ <use href="#rim"/>
+ <path d="M-77.4597 -140H77.4597L138.5641 80H-138.5641Z" fill="#497b8e" fill-opacity="0.09" stroke="#30495a" stroke-width="2.4"/>
+ <path d="M-77.4597 -140L-138.5641 80" stroke="#974329" stroke-width="4.5"/>
+ <path d="M-77.4597 -140L138.5641 80" stroke="#225699" stroke-width="3.7"/>
+ <g fill="#d9efe8" stroke="#18765e" stroke-width="2.3"><circle cy="-150" r="10"/><circle cy="120" r="40"/></g>
+ <path d="M0 80V160" stroke="#18765e" stroke-width="2"/>
+ <g fill="#105640"><circle cy="-150" r="2.5"/><circle cy="120" r="3"/></g>
+ <circle r="3" fill="#30495a"/>
+</g>
+<g transform="translate(930 236)">
+ <use href="#ten"/>
+ <circle cx="78.3837" cy="80" r="48" fill="#d9efe8" stroke="#18765e" stroke-width="2.3"/>
+ <path d="M0 0L111.9767 114.2857M78.3837 80V32" stroke="#18765e" stroke-width="2" stroke-dasharray="5 3"/>
+ <g fill="#105640"><circle cx="78.3837" cy="80" r="3"/><circle cx="78.3837" cy="32" r="4"/><circle cx="111.9767" cy="114.2857" r="4"/></g>
+ <text x="-39" y="97" font-size="18" fill="#105640">偏心</text>
+</g>
+<g font-size="18"><text x="190" y="434">上圆、下圆都居中</text><text x="560" y="434">仍居中，梯形更高</text><text x="930" y="434">仍两处相切，下圆挪了位置</text></g>
+<path d="M40 460H1080" stroke="#bfc9c9"/>
+<text x="560" y="498" font-size="18">三图均为本页试验。每图内部按比例绘制，图与图之间把外圆缩放到一样大，不能跨图量寸数。</text>
+</g>
+</svg>
