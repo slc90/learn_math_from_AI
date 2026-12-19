@@ -6,9 +6,9 @@
 
 想换一件事做？可以[裁两块棋盘，试着铺砖](tiles.md)，或[替一扇拱窗估料](routes/analysis.md)。三题各自独立。翻到第一个问题就可以停下，不必按顺序读。
 
-**[按兴趣挑题](LEARNING.md#choose)** · [七桥：只问一句](help.md) · [我们怎么一起学](guide.md)
+**[按数学分支找问题](research/fields.md)** · [按手边想做的事挑题](LEARNING.md#choose) · [七桥：只问一句](help.md) · [我们怎么一起学](guide.md)
 
-新专题 · [OpenAI 的算术张量几何：三个人要亮出同一张牌，线该怎么接？](routes/tensor.md) 从四行记录开始，后半段再读原稿。
+新专题 · [OpenAI 的算术张量几何：三个人要亮出同一张牌，线该怎么接？](routes/tensor.md) 从四行记录开始。也可以直接查[有哪些例子、哪些结论能自己证明](research/fields.md#tensor)。
 
 其他题的提示就放在题目下面，想借一点力时再展开。
 

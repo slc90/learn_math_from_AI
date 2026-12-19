@@ -138,9 +138,11 @@ def check_collection():
     for name in sorted(f for f in FILES if f.endswith('.svg')):
         inspect_svg(name)
     require({ALIASES.get(s, s) for s in ROUTES} | ARCHIVES == CASES, 'route/case names differ')
-    for name in ('map', 'coverage', 'trials'):
+    for name in ('fields', 'map', 'coverage', 'trials'):
         found = re.findall(r'\]\(\.\./routes/([\w-]+)\.md', DOCS[f'research/{name}.md'])
-        require(Counter(found) == Counter(ROUTES), f'{name}: one link per route required')
+        actual, expected = Counter(found), Counter(ROUTES)
+        require(actual == expected, f'{name}: missing {sorted((expected-actual).elements())}, '
+                                    f'extra {sorted((actual-expected).elements())}')
     intro, marker, menu = DOCS['LEARNING.md'].partition('<a id="choose"></a>')
     require(intro and marker, 'no choice menu')
     require(Counter(re.findall(r'\]\(routes/([\w-]+)\.md', menu)) == Counter(ROUTES), 'choice menu')
@@ -156,6 +158,8 @@ def check_collection():
                 require(f'](../{back})' in DOCS[f'routes/{s}.md'], f'{s}: return to {back} missing')
     index = re.findall(r'\]\(cases/([\w-]+)\.md', DOCS['research/index.md'])
     require(Counter(index) == Counter(CASES), 'evidence index')
+    require(f'**{len(ROUTES)} 个问题，{len(ARCHIVES)} 份档案。**' in DOCS['research/index.md'],
+            'stale route/archive counts in evidence index')
     for s in ROUTES:
         card = f'research/cases/{ALIASES.get(s, s)}.md'
         route = f'routes/{s}.md'
