@@ -115,6 +115,7 @@
 | [双圆盘缺一个点](../routes/several.md) | [去点与尖角](cases/several.md)允许的负幂不同，转到平方可积和 Bergman 核的零点 | [06-06 刊、11-05 和 11-11 两稿](evidence/several-kernel.md)从有理推广到实参数；指定切片的小盘与整盘不同 | 核固定第二点和变参数的顺序；整盘计数是自推，非总零集分类 |
 | [两只旋钮两张价单](../routes/spaces.md) | [最近距离与最近点](cases/spaces.md)分离；完备性、紧性、投影唯一与连续 | [12-08 稿](refresh/local.md)给无限维 Hilbert 非凸例；[射线复演](evidence/spaces-ray.md)能直接看见跳跃 | 对照纸稿与形式项目第一关，另查可分例全套加权估计 |
 | [擦掉第四格](../routes/heights.md) | [算术几何](cases/heights.md)；射影高度、分歧和二次覆盖的分层计数 | 19 日核 · 01-20 v2 对次数至少四达 Serre 界，至少五去对数；12 月条件稿不补一般低次 | 没有有理直线的曲面还能用这组参数吗？ |
+| [网格加密](../routes/mesh.md) | [自适应有限元](cases/mesh.md)；从刚度矩阵和局部残差到标记与实际细分 | 19 日核 · Diening–Storn 10-29 v1 放宽一类批量标记比例；Li 12-14 v3 区分最大值标记后的细分深度 | 只切一代能否去掉对数因子？指标大是否真值得切？ |
 
 <a id="records"></a>
 

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="454" viewBox="0 0 1000 454" role="img" aria-labelledby="title desc">
+<title id="title">同一正方形的三张真实网格</title>
+<desc id="desc">左图四个三角形，中图每个连续二分两代得到十六个，右图只标右侧三角形，邻接处也要补切，合计十一个。旧的中心至四角线段都保留，圆点表示未被边界锁住的自由度。</desc>
+<rect width="1000" height="454" fill="#faf9f5"/>
+<defs>
+  <g id="base" fill="none" stroke="#233b4c" stroke-width="2.5">
+    <path d="M0 0H256V256H0Z M0 0L256 256 M0 256L256 0"/>
+  </g>
+  <g id="free" fill="#116953" stroke="white" stroke-width="2">
+    <circle cx="128" cy="128" r="7"/>
+  </g>
+  <circle id="node" cx="0" cy="0" r="6" fill="#ab4229" stroke="white" stroke-width="1.8"/>
+</defs>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#233b4c">
+<g font-weight="bold" font-size="22" text-anchor="middle">
+<text x="170" y="40">起点 · 4 块</text>
+<text x="500" y="40">全部二分两代 · 16 块</text>
+<text x="830" y="40">只标右块再补齐 · 11 块</text>
+</g>
+<g transform="translate(42 76)">
+  <use href="#base"/><use href="#free"/><text x="114" y="110" font-size="18">C</text>
+</g>
+<g transform="translate(372 76)">
+  <path d="M128 0V256 M0 128H256 M128 0L256 128L128 256L0 128Z" stroke="#42768a" fill="none" stroke-width="2.5"/>
+  <use href="#base"/><use href="#free"/>
+  <use href="#node" x="64" y="64"/><use href="#node" x="192" y="64"/>
+  <use href="#node" x="64" y="192"/><use href="#node" x="192" y="192"/>
+  <g font-size="17"><text x="112" y="110">C</text><text x="199" y="57">P</text></g>
+</g>
+<g transform="translate(702 76)">
+  <path d="M128 128L256 0V256Z" fill="#ffdfaa"/>
+  <path d="M128 128H256 M192 64L256 128L192 192" fill="none" stroke="#9a481a" stroke-width="2.5"/>
+  <path d="M128 0V256 M128 0L192 64 M128 256L192 192" fill="none" stroke="#42768a" stroke-dasharray="7 4" stroke-width="2.5"/>
+  <use href="#base"/><use href="#free"/>
+  <use href="#node" x="192" y="64"/><use href="#node" x="192" y="192"/>
+</g>
+<g font-size="18" text-anchor="middle"><text x="170" y="369">1 个自由高度</text><text x="500" y="369">5 个自由高度</text><text x="830" y="369">3 个自由高度</text></g>
+<circle cx="46" cy="416" r="6" fill="#116953"/><text x="61" y="422" font-size="17">原中心</text>
+<use href="#node" x="162" y="416"/><text x="177" y="422" font-size="17">新增自由点</text>
+<rect x="306" y="407" width="20" height="17" fill="#ffdfaa"/><text x="339" y="422" font-size="17">局部标记</text>
+<path d="M448 416h40" stroke="#42768a" stroke-dasharray="7 4" stroke-width="2.5"/><text x="498" y="422" font-size="17">为拼合补切的边</text>
+<text x="710" y="422" font-size="17">外框上的点高度固定为 0</text>
+</g>
+</svg>

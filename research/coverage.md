@@ -24,7 +24,7 @@
 | 12 概率 | [集卡](../routes/probability.md)看相关、[随机游走](../routes/randomwalk.md)分清首返、重访和等待；[随机分析](../routes/variation.md)比较分割下的二次变差；[金融数学](../routes/pricing.md)算离散鞅与复制界 | 已有布朗运动与符号桥，不涵盖一般半鞅和跳过程 |
 | 13 组合 | [接桥路](../routes/bridges.md)、[挪砖](../routes/tiles.md)、[偏序排队](../routes/order.md)：局部改动能否完成或排除整份方案 | 不替代随机图与极值结构 |
 | 14 计算机科学的数学 | [翻牌](../routes/queries.md)比查询成本、[编码](../routes/information.md)比可解码与节省 | 查询次数不等于一般运行时间 |
-| 15 数值分析与科学计算 | [支路更新](../routes/numerics.md)：代回去查残差，区分病态与舍入 | 不是大规模计算的性能测试 |
+| 15 数值分析与科学计算 | [支路更新](../routes/numerics.md)：代回去查残差，区分病态与舍入；[自适应有限元](../routes/mesh.md)比较误差指示和真收益 | 不是大规模计算的性能测试 |
 | 16 控制理论与优化 | [光标](../routes/control.md)辨可见信息、[步长](../routes/optimization.md)辨单步与末步保证；[随机控制与强化学习](../routes/policy.md)比知道转移和只能查记录 | 有限状态与离线覆盖有例；未走一般连续时间控制 |
 | 17 统计、机器学习、图像与信号处理 | [未见质量](../routes/statistics.md)比风险、[触摸屏](../routes/prediction.md)比训练与新样本、[墨量反演](../routes/shadows.md)比唯一与稳定；[贝叶斯推断](../routes/bayes.md)区分估计均值与预测下一笔 | 参数估计不保证预测校准；一般含噪信号估计仍薄 |
 | 18 随机与微分建模 | [轨道](../routes/orbits.md)、[水波](../routes/flow.md)、[凌星](../routes/stars.md)、[年级更新](../routes/cohorts.md)、[弹性杆](../routes/elastic.md)：校对观测、离散化或平衡假设；[数据同化](../routes/filtering.md)由两次测温改正未测的量；[数学生态](../routes/population.md)比较正平衡、持久和占时 | 虚构水槽已对接随机预报和同化，不等于核验现场数据或湍流实验 |
