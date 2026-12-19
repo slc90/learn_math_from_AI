@@ -127,6 +127,7 @@
 | [两人猜同异](../routes/games.md) | [过去频数与下一轮策略](cases/games.md)不同；混合均衡、最坏序列遗憾、双方自玩收敛 | [12-14 稿](refresh/choices.md)用非单调表反驳去单调猜想，不推翻旧定理 | [重算四轮](evidence/games-check.md)，问去掉双方协调或让计数误差随历史变化怎么办 |
 | [一串 0 和 1](../routes/information.md) | [独立文件、连续即读和允许失败](cases/information.md)能用的短名不同；熵、有限块长与带噪检验 | [08-31 v6 及 11 月刊录、11-16 稿](refresh/choices.md)分别问非对称压缩与给定平均错率的最短信道块 | 核省位与超限两个目标的匹配界；首次达标不保以后都达标 |
 | [四张小表](../routes/quantum.md) | [每格都行不保能共用一副预填牌](cases/quantum.md)；Bell、CHSH 与反求支持评分 | [11-20 到 12-01 v2](refresh/entry.md)厘清上游的唯一性工作，反向问同一张表可在哪些评分下独胜 | [菱形截面](evidence/quantum-geometry.md)只重走一个角；换极点须再查退化情形 |
+| [往返记分](../routes/variation.md) | [随机分析](cases/variation.md)；从左端、两端均值与时间中点的差到 Itô 积分 | 19 日核 · Cont 09-16 v1 控布朗格的平移；Das–Schied 09-18 v1 分非高斯桥的嵌套与非嵌套阈值 | 每张表预先固定与回看后才挑，哪种能用同一个零测例外？ |
 
 <a id="readings"></a>
 

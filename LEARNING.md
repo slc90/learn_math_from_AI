@@ -91,6 +91,7 @@
 - [两枚硬币，怎么猜才不会被看穿](routes/games.md)
 - [只有一排 0 和 1，在哪里断开](routes/information.md)
 - [两边各看一格，四张小表能共用一副牌吗](routes/quantum.md)
+- [走回原点，为什么还差半格？](routes/variation.md)
 
 </details>
 
