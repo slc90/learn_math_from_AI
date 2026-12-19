@@ -8,7 +8,7 @@
 
 **史料。** Einstein 在 1915-11-25 的报告 [《The Field Equations of Gravitation》英译，Doc. 25，原刊 pp.844–845，式 (1)、(2)、(2a)](https://www.jp-petit.org/papers/cosmo/1915-Einstein-25-nov-en.pdf#page=2) 区分真空和有物质的方程，说明更改物质项不动真空式。原文 $G_{im}$ 是从四阶曲率张量缩并来的二阶张量，不能按今天的字母习惯直接认作下文的 Einstein 张量。原文另作的坐标简化 $\sqrt{-\det g}=1$ 在我们的钟和格子里一般不成立。
 
-Edward Kasner，[《Geometrical Theorems on Einstein’s Cosmological Equations》](https://www.jstor.org/stable/2370192)，*American Journal of Mathematics* 43 (1921), 217–221。核对 [2008 年重印 p.875，§3 式 (9)](https://users.camk.edu.pl/akr/kasneredibiopap.grg.pdf#page=11)：作者研究对角、只依赖一个变量的形式，给出 $a_2+a_3+a_4=a_1+1$ 和 $a_2^2+a_3^2+a_4^2=(a_1+1)^2$。把特殊变量当时间，按现代时空符号另取时间项为负；若 $a_1\ne-1$，用 $dt=x_1^{a_1}dx_1$ 换钟，吸收常数后指数就是后三个 $a$ 分别除以 $1+a_1$。若 $a_1=-1$，后三项全零，换成对数钟得到静止情形。原文还讨论静态表示和光线，没摆这几只盒子。以下按现代记号重算，不把我们的提问归给作者。
+Edward Kasner，[《Geometrical Theorems on Einstein’s Cosmological Equations》](https://www.jstor.org/stable/2370192)，*American Journal of Mathematics* 43 (1921), 217–221。核对 [2008 年重印 p.875，§3 式 (9)](https://users.camk.edu.pl/akr/kasneredibiopap.grg.pdf#page=11)：作者研究对角、只依赖一个变量的形式，给出 $a_2+a_3+a_4=a_1+1$ 和 $a_2^2+a_3^2+a_4^2=(a_1+1)^2$。把特殊变量当时间，按现代时空符号另取时间项为负；若 $a_1\ne-1$，取 $x_1>0$，换成正的时间读数 $t=x_1^{1+a_1}/|1+a_1|$（必要时反转时间方向，仍有 $dt^2=x_1^{2a_1}dx_1^2$），吸收常数后指数就是后三个 $a$ 分别除以 $1+a_1$。若 $a_1=-1$，后三项全零，换成对数钟得到静止情形。原文还讨论静态表示和光线，没摆这几只盒子。以下按现代记号重算，不把我们的提问归给作者。
 
 **我们求的是度规，不是度规给定后的光路。** 在四维时空取光速为 1，宇宙学常数为零。场方程 $G_{\mu\nu}=R_{\mu\nu}-\tfrac12 Rg_{\mu\nu}=8\pi G_{\rm N} T_{\mu\nu}$ 右边描述物质能量。真空取 $T_{\mu\nu}=0$，用逆度规取迹得到 $R-2R=0$，所以等价于所有 $R_{\mu\nu}=0$。这里 $R$ 是标量曲率，$R_{\mu\nu}$ 是 Ricci 曲率，$G_{\rm N}$ 是引力常数。
 
